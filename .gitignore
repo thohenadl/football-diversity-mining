@@ -1,3 +1,4 @@
 data/*
 !data/review/
+!data/README.md
 __pycache__/

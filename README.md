@@ -4,7 +4,8 @@ Normalisierte Datenbank (3NF, SQLite) mit allen Pflichtspielen eines Vereins pro
 Aufstellungen, Positionen, Wechsel, Tore, Karten und Assists. Dazu Spielerdaten mit
 Migrationshintergrund, Marktwertverlauf über die gesamte Karriere und Jugendvereine.
 
-**Stand:** MVP FC Bayern München 2024/25. Ausbaustufen stehen in [ROADMAP.md](ROADMAP.md).
+**Stand:** Stufe 2, alle Bundesliga-Vereine 2024/25. Ausbaustufen stehen in [ROADMAP.md](ROADMAP.md),
+Aufbau und Regeln des Repos in [STRUCTURE.md](STRUCTURE.md).
 
 ## Quellen
 | Daten | Quelle |

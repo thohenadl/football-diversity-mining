@@ -2,7 +2,8 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-Projektsprache ist Deutsch (Doku, Kommentare, Ausgaben). Befehle, Quellen und bekannte Lücken stehen in
+Projektsprache ist Deutsch (Doku, Kommentare, Ausgaben). **Vor Änderungen [STRUCTURE.md](STRUCTURE.md) und die README des
+betroffenen Ordners lesen**: Dort steht verbindlich, was wohin gehört. Neue Ordner bekommen eine README und einen Eintrag in STRUCTURE.md. Befehle, Quellen und bekannte Lücken stehen in
 [README.md](README.md), die Ausbaustufen in [ROADMAP.md](ROADMAP.md).
 
 ## Befehle
