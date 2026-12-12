@@ -1,0 +1,3 @@
+data/*
+!data/review/
+__pycache__/

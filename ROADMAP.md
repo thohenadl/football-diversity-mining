@@ -1,0 +1,39 @@
+# Roadmap
+
+## Stufe 1 – MVP: FC Bayern München 2024/25 ✅
+`python3 etl/load.py --club 27 --season 2024`
+- [x] Pflichtspiele (Bundesliga, DFB-Pokal, Champions League), Aufstellungen, Positionen, Wechsel, Tore, Karten, Assists
+- [x] Marktwertverlauf (gesamte Karriere), Jugendvereine mit Ausbildungsland
+- [x] Migrationshintergrund: Review eingearbeitet (Herkunft der Eltern, Geburtsland, Verbandsnationalität)
+- [ ] Research-Prüfung mit Claude Fable (siehe unten)
+- [ ] Klub-WM 2025 nachtragen (fehlt in transfermarkt-datasets; Quelle z.B. Wikipedia oder FBref)
+
+## Stufe 2 – alle Bundesliga-Vereine
+`python3 etl/load.py --league L1 --season 2024`
+- Lädt alle 18 Vereine samt Pflichtspielen. Der Code bleibt unverändert, die Vereine der Liga
+  stehen in `league_membership`.
+- Aufwand liegt vor allem in der Migrationsprüfung (~500 Kaderspieler) und in der Laufzeit von
+  `enrich_youth.py` wegen der Wikipedia-Drosselung.
+
+## Stufe 3 – Top-5-Ligen Europas
+`python3 etl/load.py --league L1 --league GB1 --league ES1 --league IT1 --league FR1 --season 2024`
+- Der Migrationshintergrund wird je Spieler relativ zum Land seines Vereins bestimmt. Das Schema
+  unterstützt dafür mehrere Bezugsländer.
+- Prüfen: SQLite reicht für das Volumen. Ein Wechsel zu PostgreSQL lohnt sich erst, wenn mehrere
+  Nutzer oder Dienste gleichzeitig schreiben.
+
+## Abschluss jeder Stufe – Research-Prüfung der Spielerliste
+- Die Spielerliste mit Migrationshintergrund, Herkunft der Eltern und Verbandsnationalität
+  (`data/review/migration.csv` bzw. die Sicht `v_player_origin`) einmal von Claude Fable gegen Quellen
+  prüfen lassen.
+- Abweichungen in die CSV übernehmen, belegte Zeilen auf `verified=1` setzen.
+
+## Spätes Arbeitspaket – UI zur Auswertung der Diversitätsdaten
+- Dashboard: Anteil an Spielern mit Migrationshintergrund und Ausbildungsländern je Verein, Liga
+  und Saison; Einsatzminuten und Marktwert nach Herkunft; Entwicklung über Saisons
+- Voraussetzung: Stufe 2 abgeschlossen und Migrationsdaten geprüft
+- Technik offen (z.B. Datasette, Streamlit oder eine Web-App auf der SQLite-Datei)
+
+## Optional
+- Mehrere Saisons je Lauf (`--season` mehrfach), damit Zeitreihen möglich werden
+- Zweitstaatsangehörigkeiten und Nationalmannschaftszugehörigkeit (`player_nationality.is_sporting`) aus Wikidata

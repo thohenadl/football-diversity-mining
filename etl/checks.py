@@ -1,0 +1,69 @@
+"""Konsistenzprüfungen auf data/football.db. Exit-Code 1 bei Fehlern, Hinweise nur informativ."""
+import sys
+
+from common import COUNTRY_ALIASES, connect, read_csv
+
+ERRORS = {
+    "Ergebnis aus Ereignissen weicht vom offiziellen Ergebnis ab": None,  # Sonderfall unten
+    "Team mit ungleich 11 Startern": """
+        SELECT m.match_id, a.club_id, SUM(a.is_starter) FROM match m JOIN appearance a USING (match_id)
+        GROUP BY m.match_id, a.club_id HAVING SUM(a.is_starter) <> 11""",
+    "Einwechselspieler steht in der Startelf": """
+        SELECT s.substitution_id FROM substitution s JOIN appearance a ON a.appearance_id = s.player_on_app_id
+        WHERE a.is_starter = 1""",
+    "Wechsel/Ereignis verweist auf Appearance eines anderen Spiels": """
+        SELECT s.substitution_id FROM substitution s
+        JOIN appearance a1 ON a1.appearance_id = s.player_off_app_id
+        JOIN appearance a2 ON a2.appearance_id = s.player_on_app_id
+        WHERE a1.match_id <> s.match_id OR a2.match_id <> s.match_id
+        UNION ALL
+        SELECT e.event_id FROM match_event e JOIN appearance a ON a.appearance_id = e.appearance_id
+        WHERE a.match_id <> e.match_id""",
+    "Verein spielt nicht in diesem Spiel": """
+        SELECT a.appearance_id FROM appearance a JOIN match m USING (match_id)
+        WHERE a.club_id NOT IN (m.home_club_id, m.away_club_id)""",
+    "Nicht vereinheitlichter Ländername": "SELECT name FROM country WHERE name IN ({})".format(
+        ", ".join("'" + a.replace("'", "''") + "'" for a in COUNTRY_ALIASES if a != COUNTRY_ALIASES[a])),
+    "Migrationseintrag ungeprüft": "SELECT player_id FROM migration_background WHERE verified = 0",
+}
+HINTS = {
+    "Vereine ohne Land": "SELECT name FROM club WHERE country_id IS NULL",
+    "Appearances ohne Position (meist Bank ohne Einsatz)": "SELECT appearance_id FROM appearance WHERE position_id IS NULL",
+    "Land 'United Kingdom' (Landesteil nicht ermittelbar)": "SELECT 1 FROM club c JOIN country co USING (country_id) WHERE co.name = 'United Kingdom'",
+    "Kaderspieler ohne geprüften Migrationseintrag": """
+        SELECT DISTINCT sm.player_id FROM squad_membership sm
+        WHERE sm.player_id NOT IN (SELECT player_id FROM migration_background)""",
+    "Kaderspieler ohne Jugendvereine": """
+        SELECT DISTINCT sm.player_id FROM squad_membership sm
+        WHERE sm.player_id NOT IN (SELECT player_id FROM youth_career)""",
+}
+
+
+def main():
+    con = connect()
+    failed = False
+
+    official = {int(g["game_id"]): (int(g["home_club_goals"]), int(g["away_club_goals"]))
+                for g in read_csv("games")}
+    bad = [mid for mid, tm, h, a in con.execute(
+        "SELECT m.match_id, m.tm_game_id, r.home_goals, r.away_goals FROM match m"
+        " JOIN v_match_result r USING (match_id)") if official.get(tm) != (h, a)]
+
+    for label, sql in ERRORS.items():
+        rows = bad if sql is None else con.execute(sql).fetchall()
+        failed |= bool(rows)
+        print(f"{'FEHLER' if rows else 'ok    '} {label}: {len(rows)}")
+    fk = con.execute("PRAGMA foreign_key_check").fetchall()
+    failed |= bool(fk)
+    print(f"{'FEHLER' if fk else 'ok    '} Fremdschlüssel verletzt: {len(fk)}")
+
+    for label, sql in HINTS.items():
+        print(f"hinweis {label}: {len(con.execute(sql).fetchall())}")
+    for t in ("match", "appearance", "substitution", "match_event", "player", "market_value",
+              "migration_background", "youth_career"):
+        print(f"  {t}: {con.execute(f'SELECT COUNT(*) FROM {t}').fetchone()[0]}")
+    sys.exit(1 if failed else 0)
+
+
+if __name__ == "__main__":
+    main()

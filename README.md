@@ -1,0 +1,71 @@
+# Football Diversity Mining
+
+Normalisierte Datenbank (3NF, SQLite) mit allen Pflichtspielen eines Vereins pro Saison:
+Aufstellungen, Positionen, Wechsel, Tore, Karten und Assists. Dazu Spielerdaten mit
+Migrationshintergrund, Marktwertverlauf über die gesamte Karriere und Jugendvereine.
+
+**Stand:** MVP FC Bayern München 2024/25. Ausbaustufen stehen in [ROADMAP.md](ROADMAP.md).
+
+## Quellen
+| Daten | Quelle |
+|---|---|
+| Spiele, Aufstellungen, Ereignisse, Spieler, Marktwerte | [transfermarkt-datasets](https://github.com/dcaribou/transfermarkt-datasets) (CC0, wöchentlich aktualisiert). Transfermarkt selbst wird nicht gescrapt. |
+| Jugendvereine | englische Wikipedia (Infobox) |
+| Land der Jugendvereine | Wikidata (P17) |
+| Migrationshintergrund | Vorschläge aus den Strukturdaten, jede Zeile manuell geprüft und mit Quelle belegt |
+
+Jede recherchierte Angabe verweist auf einen Eintrag in der Tabelle `source`.
+
+## Setup und Befehle
+Python ≥ 3.10, nur Standardbibliothek. Die Befehle laufen im Repo-Root.
+
+```bash
+python3 etl/download.py                         # Rohdaten nach data/raw/ (~190 MB)
+python3 etl/load.py --club 27 --season 2024     # baut data/football.db neu (FC Bayern = TM-ID 27)
+python3 etl/enrich_youth.py                     # Jugendvereine (Wikipedia, gedrosselt, ~10–20 min)
+python3 etl/suggest_migration.py                # Vorschläge -> data/review/migration.csv
+#   ... CSV prüfen, ergänzen, verified=1 setzen ...
+python3 etl/import_review.py                    # geprüfte Einträge importieren
+python3 etl/checks.py                           # Konsistenzchecks, Exit-Code 1 bei Fehlern
+```
+
+`load.py` baut die Datenbank jedes Mal komplett neu auf. Geprüfte Migrationsdaten bleiben in
+`data/review/migration.csv` erhalten und werden automatisch wieder eingespielt. Jugendvereine
+musst du nach jedem `load.py` mit `enrich_youth.py` neu laden.
+
+Optional: `FDM_CONTACT="name@example.org"` setzt eine Kontaktangabe im User-Agent, wie es die
+Wikimedia-Richtlinie empfiehlt. Das verringert die Drosselung durch Wikipedia.
+
+## Datenmodell (Kurzüberblick, Details in [db/schema.sql](db/schema.sql))
+- **Spiele:** `match` (Saison, Wettbewerb, Heim-/Gastverein) → `appearance` (Spieler je Spiel mit
+  Verein, Startelf/Bank und Position) → `substitution` und `match_event` (Tore, Karten, Assist).
+  Alle Ereignisse verweisen auf eine `appearance`. Dadurch sind Spieler und Verein eindeutig
+  zugeordnet, ohne dass Angaben doppelt gespeichert werden.
+- **Spieler:** `player`, `player_nationality`, `migration_background` (relativ zum Land des
+  Vereins, Definition von Destatis; „kein Migrationshintergrund“ ist eine eigene geprüfte Zeile mit
+  `basis='none'` und Herkunftsland = Vereinsland), `market_value`, `youth_career`, `squad_membership`.
+- **Herkunft in drei Angaben** (Sicht `v_player_origin`):
+  - Geburtsland (`player.birth_country_id`)
+  - Herkunft der Eltern (`migration_background` mit `basis='parent'`)
+  - Verbandsnationalität, also die Nationalität, für die der Spieler spielt
+    (`player_nationality.is_sporting`; laut Transfermarkt die erste Staatsangehörigkeit)
+
+  Im Ausland geborene Spieler haben eine Zeile mit `basis='self'` und zusätzlich eine mit `basis='parent'`,
+  wenn die Familie aus einem anderen Land stammt, zum Beispiel Davies: geboren in Ghana, Eltern aus Liberia.
+- **Abgeleitete Werte werden nicht gespeichert (3NF):** Ergebnis → View `v_match_result`;
+  Spielliste je Verein → `v_club_season_matches`; Ausbildungsland → `v_player_training_country`.
+
+## Bekannte Lücken
+- **Klub-WM 2025 fehlt im Quelldatensatz** (5 Bayern-Spiele). Für 2024/25 sind damit 51 von 56
+  Pflichtspielen enthalten.
+- Die Quelle liefert nur **eine Staatsangehörigkeit** je Spieler. Zweitstaatsangehörigkeiten kommen
+  nur über die manuelle Prüfung des Migrationshintergrunds dazu.
+- Nachspielzeit ist nicht getrennt verfügbar (`stoppage_minute` bleibt leer). Ein Wechsel ohne
+  Einwechselspieler in den Quelldaten wird übersprungen.
+- Ländernamen: Die Transfermarkt-Namen sind Standard, Varianten werden über `COUNTRY_ALIASES` in
+  [etl/common.py](etl/common.py) abgebildet. Bei britischen Vereinen ermittelt das Skript über Wikidata
+  den Landesteil (England, Scotland, Wales, Northern Ireland). Historische Staaten wie UdSSR, ČSSR,
+  DDR und Jugoslawien bleiben als Geburtsland zum Zeitpunkt der Geburt erhalten.
+- Jugendvereine ohne Wikipedia-Link (kleine Amateurvereine) haben kein Land.
+- Für Vereine außerhalb der erfassten Ligen (z.B. frühere Vereine aus dem Marktwertverlauf) ist
+  das Land oft unbekannt.
