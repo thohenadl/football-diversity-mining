@@ -8,8 +8,12 @@
 - [ ] Research-Prüfung mit Claude Fable (siehe unten)
 - [ ] Klub-WM 2025 nachtragen (fehlt in transfermarkt-datasets; Quelle z.B. Wikipedia oder FBref)
 
-## Stufe 2 – alle Bundesliga-Vereine
+## Stufe 2 – alle Bundesliga-Vereine (in Arbeit)
 `python3 etl/load.py --league L1 --season 2024`
+- [x] 18 Vereine, 434 Pflichtspiele (306 Bundesliga, 45 DFB-Pokal, 1 Supercup, 82 europäisch), alle Checks grün
+- [x] Elfmeterschießen und Wertung am grünen Tisch (Union gegen Bochum) als eigene Spalten in `match`
+- [ ] Jugendvereine für ~600 Kaderspieler (`enrich_youth.py`, läuft)
+- [ ] 588 Migrationsvorschläge prüfen → Research-Prüfung mit Claude Fable
 - Lädt alle 18 Vereine samt Pflichtspielen. Der Code bleibt unverändert, die Vereine der Liga
   stehen in `league_membership`.
 - Aufwand liegt vor allem in der Migrationsprüfung (~500 Kaderspieler) und in der Laufzeit von

@@ -27,8 +27,9 @@ COMPETITION_NAMES = {  # Anzeigenamen; sonst wird der Slug aus der Quelle verwen
     "ES1": "LaLiga", "CDR": "Copa del Rey", "SUC": "Supercopa de España",
     "IT1": "Serie A", "CIT": "Coppa Italia", "SCI": "Supercoppa Italiana",
     "FR1": "Ligue 1", "FRCH": "Trophée des Champions",
-    "CL": "UEFA Champions League", "EL": "UEFA Europa League",
-    "UCOL": "UEFA Conference League", "USC": "UEFA Super Cup",
+    "CL": "UEFA Champions League",
+    "UCOL": "UEFA Conference League", "ECLQ": "UEFA Conference League Qualifikation",
+    "EL": "UEFA Europa League", "USC": "UEFA Super Cup",
 }
 TM_PUBLISHER = "transfermarkt (via transfermarkt-datasets)"
 
@@ -108,6 +109,24 @@ def main():
                               "competition_type_id": ctype,
                               "country_id": country(con, c["country_name"])})
 
+    stats = collections.Counter()
+    # Tore je Spiel und begünstigtem Verein (TM: club_id = begünstigter Verein, auch bei Eigentoren)
+    goals = collections.Counter((e["game_id"], e["club_id"]) for e in read_csv("game_events")
+                                if e["type"] == "Goals" and e["game_id"] in games)
+
+    def special_result(g):
+        """Weicht das offizielle Ergebnis von den Toren ab: bei Remis im Pokal ist es ein
+        Elfmeterschießen (TM rechnet es ins Ergebnis ein), sonst eine Wertung am grünen Tisch."""
+        h, a = goals[(g["game_id"], g["home_club_id"])], goals[(g["game_id"], g["away_club_id"])]
+        oh, oa = int(g["home_club_goals"]), int(g["away_club_goals"])
+        if (h, a) == (oh, oa):
+            return None, None, None, None
+        if h == a and g["competition_type"] != "domestic_league" and oh - h >= 0 and oa - a >= 0:
+            stats["Elfmeterschießen"] += 1
+            return oh - h, oa - a, None, None
+        stats["Wertung am grünen Tisch"] += 1
+        return None, None, oh, oa
+
     # ---------- Spiele ----------
     match_id, club_id = {}, {}
     for gid, g in sorted(games.items(), key=lambda kv: kv[1]["date"]):
@@ -121,9 +140,10 @@ def main():
                             (club_id[g[f"{side}_club_id"]], season_id, comp_id))
         match_id[gid] = con.execute(
             "INSERT INTO match (season_id, competition_id, round, kickoff, home_club_id, away_club_id,"
-            " venue, tm_game_id, source_id) VALUES (?,?,?,?,?,?,?,?,?)",
+            " venue, penalties_home, penalties_away, awarded_home, awarded_away, tm_game_id, source_id)"
+            " VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
             (season_id, comp_id, g["round"], g["date"], club_id[g["home_club_id"]],
-             club_id[g["away_club_id"]], g["stadium"] or None, int(gid),
+             club_id[g["away_club_id"]], g["stadium"] or None, *special_result(g), int(gid),
              source(con, g["url"], TM_PUBLISHER))).lastrowid
 
     # ---------- Spieler ----------
@@ -148,7 +168,6 @@ def main():
         return player_id[tm_id]
 
     # ---------- Aufstellungen ----------
-    stats = collections.Counter()
     app_id = {}  # (game_id, tm_player_id) -> appearance_id
     for l in read_csv("game_lineups"):
         gid = l["game_id"]

@@ -45,8 +45,10 @@ def main():
 
     official = {int(g["game_id"]): (int(g["home_club_goals"]), int(g["away_club_goals"]))
                 for g in read_csv("games")}
+    # TM rechnet das Elfmeterschießen ins offizielle Ergebnis ein
     bad = [mid for mid, tm, h, a in con.execute(
-        "SELECT m.match_id, m.tm_game_id, r.home_goals, r.away_goals FROM match m"
+        "SELECT m.match_id, m.tm_game_id, r.final_home + COALESCE(r.penalties_home, 0),"
+        " r.final_away + COALESCE(r.penalties_away, 0) FROM match m"
         " JOIN v_match_result r USING (match_id)") if official.get(tm) != (h, a)]
 
     for label, sql in ERRORS.items():

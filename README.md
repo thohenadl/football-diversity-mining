@@ -52,7 +52,8 @@ Wikimedia-Richtlinie empfiehlt. Das verringert die Drosselung durch Wikipedia.
 
   Im Ausland geborene Spieler haben eine Zeile mit `basis='self'` und zusätzlich eine mit `basis='parent'`,
   wenn die Familie aus einem anderen Land stammt, zum Beispiel Davies: geboren in Ghana, Eltern aus Liberia.
-- **Abgeleitete Werte werden nicht gespeichert (3NF):** Ergebnis → View `v_match_result`;
+- **Abgeleitete Werte werden nicht gespeichert (3NF):** Ergebnis → View `v_match_result`. Elfmeterschießen
+  und Wertungen am grünen Tisch lassen sich nicht aus Toren ableiten und stehen deshalb in `match`;
   Spielliste je Verein → `v_club_season_matches`; Ausbildungsland → `v_player_training_country`.
 
 ## Bekannte Lücken

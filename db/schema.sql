@@ -134,9 +134,16 @@ CREATE TABLE match (
   home_club_id   INTEGER NOT NULL REFERENCES club,
   away_club_id   INTEGER NOT NULL REFERENCES club,
   venue          TEXT,
+  -- Nicht aus Ereignissen ableitbar, daher gespeichert:
+  penalties_home INTEGER,                      -- Elfmeterschießen (NULL = keins)
+  penalties_away INTEGER,
+  awarded_home   INTEGER,                      -- Wertung am grünen Tisch (NULL = keine)
+  awarded_away   INTEGER,
   tm_game_id     INTEGER UNIQUE,
   source_id      INTEGER REFERENCES source,
   CHECK (home_club_id <> away_club_id),
+  CHECK ((penalties_home IS NULL) = (penalties_away IS NULL)),
+  CHECK ((awarded_home IS NULL) = (awarded_away IS NULL)),
   UNIQUE (competition_id, kickoff, home_club_id)
   -- Ergebnis wird NICHT gespeichert: aus match_event ableitbar (siehe View v_match_result)
 );
@@ -180,23 +187,31 @@ CREATE TABLE match_event (
 );
 
 -- ---------- Abgeleitete Sichten ----------
+-- Spielergebnis aus Toren; Elfmeterschießen und Wertung am grünen Tisch separat,
+-- final_* = gewertetes Endergebnis ohne Elfmeterschießen
 CREATE VIEW v_match_result AS
-SELECT m.match_id,
-  SUM(CASE WHEN et.is_goal=1 AND ((et.code<>'OWN_GOAL' AND a.club_id=m.home_club_id)
-                               OR (et.code='OWN_GOAL' AND a.club_id=m.away_club_id)) THEN 1 ELSE 0 END) AS home_goals,
-  SUM(CASE WHEN et.is_goal=1 AND ((et.code<>'OWN_GOAL' AND a.club_id=m.away_club_id)
-                               OR (et.code='OWN_GOAL' AND a.club_id=m.home_club_id)) THEN 1 ELSE 0 END) AS away_goals
-FROM match m
-LEFT JOIN match_event me ON me.match_id = m.match_id
-LEFT JOIN event_type et  ON et.event_type_id = me.event_type_id
-LEFT JOIN appearance a   ON a.appearance_id = me.appearance_id
-GROUP BY m.match_id;
+SELECT g.match_id, g.home_goals, g.away_goals,
+       m.penalties_home, m.penalties_away,
+       COALESCE(m.awarded_home, g.home_goals) AS final_home,
+       COALESCE(m.awarded_away, g.away_goals) AS final_away
+FROM (
+  SELECT m.match_id,
+    SUM(CASE WHEN et.is_goal=1 AND ((et.code<>'OWN_GOAL' AND a.club_id=m.home_club_id)
+                                 OR (et.code='OWN_GOAL' AND a.club_id=m.away_club_id)) THEN 1 ELSE 0 END) AS home_goals,
+    SUM(CASE WHEN et.is_goal=1 AND ((et.code<>'OWN_GOAL' AND a.club_id=m.away_club_id)
+                                 OR (et.code='OWN_GOAL' AND a.club_id=m.home_club_id)) THEN 1 ELSE 0 END) AS away_goals
+  FROM match m
+  LEFT JOIN match_event me ON me.match_id = m.match_id
+  LEFT JOIN event_type et  ON et.event_type_id = me.event_type_id
+  LEFT JOIN appearance a   ON a.appearance_id = me.appearance_id
+  GROUP BY m.match_id
+) g JOIN match m ON m.match_id = g.match_id;
 
 -- Alle Spiele eines Vereins je Saison, sortiert nach Wettbewerb
 CREATE VIEW v_club_season_matches AS
 SELECT c.club_id, c.name AS club, s.label AS season, comp.name AS competition,
        m.match_id, m.round, m.kickoff, hc.name AS home, ac.name AS away,
-       r.home_goals, r.away_goals
+       r.home_goals, r.away_goals, r.penalties_home, r.penalties_away, r.final_home, r.final_away
 FROM match m
 JOIN club c        ON c.club_id IN (m.home_club_id, m.away_club_id)
 JOIN season s      ON s.season_id = m.season_id
