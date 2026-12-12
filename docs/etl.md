@@ -1,6 +1,6 @@
-# etl/ – Skripte für Laden, Anreichern, Review und Prüfen
+# `etl/` – Skripte für Laden, Anreichern, Review und Prüfen
 
-Zurück zu [STRUCTURE.md](../STRUCTURE.md)
+Zurück zur [Übersicht](README.md)
 
 ## Inhalt
 | Datei | Aufgabe | liest | schreibt |
@@ -35,4 +35,4 @@ Reihenfolge: `download` → `load` → `suggest_migration` → `enrich_youth` �
   nennt. Hier in der Tabelle eintragen und den Befehl in die Root-[README](../README.md) aufnehmen.
 - **Neuer Check:** in `checks.py` unter `ERRORS` (bricht ab) oder `HINTS` (nur Hinweis) eintragen.
 - **Neue Review-Daten:** Vorschlags- und Importskript nach dem Muster von `suggest_migration.py` und
-  `import_review.py`; Format siehe [data/review/README.md](../data/review/README.md).
+  `import_review.py`; Format siehe [data-review.md](data-review.md).

@@ -1,6 +1,6 @@
-# data/review/ – Manuell kuratierte Daten
+# `data/review/` – Manuell kuratierte Daten
 
-Zurück zu [STRUCTURE.md](../../STRUCTURE.md) · [data/](../README.md)
+Zurück zur [Übersicht](README.md) · [data/](data.md)
 
 ## Inhalt
 | Datei | Inhalt | Import |

@@ -5,7 +5,7 @@ Aufstellungen, Positionen, Wechsel, Tore, Karten und Assists. Dazu Spielerdaten 
 Migrationshintergrund, Marktwertverlauf über die gesamte Karriere und Jugendvereine.
 
 **Stand:** Stufe 2, alle Bundesliga-Vereine 2024/25. Ausbaustufen stehen in [ROADMAP.md](ROADMAP.md),
-Aufbau und Regeln des Repos in [STRUCTURE.md](STRUCTURE.md).
+Aufbau und Regeln des Repos in [docs/](docs/README.md).
 
 ## Quellen
 | Daten | Quelle |

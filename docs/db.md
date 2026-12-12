@@ -1,6 +1,6 @@
-# db/ – Datenbankschema
+# `db/` – Datenbankschema
 
-Zurück zu [STRUCTURE.md](../STRUCTURE.md)
+Zurück zur [Übersicht](README.md)
 
 ## Inhalt
 | Datei | Inhalt |
