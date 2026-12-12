@@ -91,9 +91,9 @@ def club_country(title):
         return None
     if title not in _country_cache:
         # Wikidata-ID über Wikipedia auflösen (folgt Weiterleitungen, z.B. bei Akademie-Artikeln)
-        pages = api(WIKI_API, action="query", titles=title, redirects=1, prop="pageprops",
-                    ppprop="wikibase_item")["query"]["pages"]
-        item = next(iter(pages.values())).get("pageprops", {}).get("wikibase_item")
+        pages = api(WIKI_API, action="query", titles=title.split("#")[0], redirects=1, prop="pageprops",
+                    ppprop="wikibase_item").get("query", {}).get("pages", {})  # leer bei ungültigem Titel
+        item = next(iter(pages.values()), {}).get("pageprops", {}).get("wikibase_item")
         claims = {}
         if item:
             ent = api(WIKIDATA_API, action="wbgetentities", ids=item, props="claims")
@@ -127,22 +127,33 @@ def main():
         FROM squad_membership sm JOIN player p USING (player_id)
         WHERE p.player_id NOT IN (SELECT player_id FROM youth_career)""").fetchall()
     found = missing = 0
+    failed = 0
     for pid, name, year in players:
-        title, text = find_article(name, year)
+        try:
+            title, text = find_article(name, year)
+        except Exception as ex:  # einzelner Fehler bricht den Lauf nicht ab; Spieler bleibt offen
+            failed += 1
+            print(f"  FEHLER bei {name}: {ex!r}", flush=True)
+            continue
         clubs = youth_clubs(text) if text else []
         if not clubs:
             missing += 1
-            print(f"  ohne Ergebnis: {name}")
+            print(f"  ohne Ergebnis: {name}", flush=True)
             continue
         src = source(con, f"https://en.wikipedia.org/wiki/{urllib.parse.quote(title.replace(' ', '_'))}",
                      "wikipedia")
         for target, label, frm, to in clubs:
-            cid = get_or_create(con, "club", {"name": label}, {"country_id": country(con, club_country(target))})
+            try:
+                land = club_country(target)
+            except Exception as ex:
+                print(f"  Land unbekannt für {label}: {ex!r}", flush=True)
+                land = None
+            cid = get_or_create(con, "club", {"name": label}, {"country_id": country(con, land)})
             con.execute("INSERT OR IGNORE INTO youth_career (player_id, club_id, from_year, to_year, source_id)"
                         " VALUES (?,?,?,?,?)", (pid, cid, frm, to, src))
         con.commit()
         found += 1
-    print(f"{found} Spieler mit Jugendvereinen, {missing} ohne Ergebnis")
+    print(f"{found} Spieler mit Jugendvereinen, {missing} ohne Ergebnis, {failed} mit Fehler (beim nächsten Lauf erneut)")
 
 
 if __name__ == "__main__":
