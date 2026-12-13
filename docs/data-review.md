@@ -7,6 +7,7 @@ Zurück zur [Übersicht](README.md) · [data/](data.md)
 |---|---|---|
 | `migration.csv` | Migrationshintergrund je Spieler und Bezugsland (Destatis-Definition) | `etl/import_review.py`, automatisch bei `load.py` |
 | `player_birth.csv` | Geburtsort/-land und weitere Staatsangehörigkeiten, wo die Quelle sie nicht liefert | `etl/import_review.py`, automatisch bei `load.py` |
+| `wikidata_birth.csv` | Recherchehilfe aus `etl/enrich_wikidata.py`: Geburtsort, Staatsbürgerschaften und Eltern-Staatsbürgerschaften laut Wikidata neben den DB-Werten. Wird bei jedem Lauf überschrieben, nicht von Hand pflegen | wird nicht importiert |
 
 ### `migration.csv`
 | Spalte | Bedeutung |

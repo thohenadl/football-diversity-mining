@@ -7,7 +7,7 @@ ERRORS = {
     "Ergebnis aus Ereignissen weicht vom offiziellen Ergebnis ab": None,  # Sonderfall unten
     "Team mit ungleich 11 Startern": """
         SELECT m.match_id, a.club_id, SUM(a.is_starter) FROM match m JOIN appearance a USING (match_id)
-        GROUP BY m.match_id, a.club_id HAVING SUM(a.is_starter) <> 11""",
+        GROUP BY m.match_id, a.club_id HAVING SUM(a.is_starter) NOT IN (0, 11)""",
     # Ausnahme: Wiedereinwechslung, z.B. bei fortgesetzten Spielen (Fiorentina - Inter 2024/25, ab Minute 16)
     "Einwechselspieler steht in der Startelf (ohne vorherige Auswechslung)": """
         SELECT s.substitution_id FROM substitution s JOIN appearance a ON a.appearance_id = s.player_on_app_id
@@ -34,6 +34,9 @@ ERRORS = {
     "Migrationseintrag ungeprüft": "SELECT player_id FROM migration_background WHERE verified = 0",
 }
 HINTS = {
+    "Team ohne Aufstellung im Datensatz (z.B. Bundesliga 2012/13)": """
+        SELECT m.match_id, a.club_id FROM match m JOIN appearance a USING (match_id)
+        GROUP BY m.match_id, a.club_id HAVING SUM(a.is_starter) = 0""",
     "Vereine ohne Land": "SELECT name FROM club WHERE country_id IS NULL",
     "Appearances ohne Position (meist Bank ohne Einsatz)": "SELECT appearance_id FROM appearance WHERE position_id IS NULL",
     "Land 'United Kingdom' (Landesteil nicht ermittelbar)": "SELECT 1 FROM club c JOIN country co USING (country_id) WHERE co.name = 'United Kingdom'",
@@ -54,6 +57,12 @@ HINTS = {
 }
 
 
+# Bekannte Fehler in transfermarkt-datasets (offizielles Ergebnis stimmt, Ereignis ist falsch zugeordnet)
+KNOWN_SOURCE_ERRORS = {
+    2231441,  # Nürnberg - Hoffenheim 4:2 (2012/13): Tor von Per Nilsson (Nürnberg) im Datensatz Hoffenheim zugeordnet
+}
+
+
 def main():
     con = connect()
     failed = False
@@ -64,7 +73,7 @@ def main():
     bad = [mid for mid, tm, h, a in con.execute(
         "SELECT m.match_id, m.tm_game_id, r.final_home + COALESCE(r.penalties_home, 0),"
         " r.final_away + COALESCE(r.penalties_away, 0) FROM match m"
-        " JOIN v_match_result r USING (match_id)") if official.get(tm) != (h, a)]
+        " JOIN v_match_result r USING (match_id)") if official.get(tm) != (h, a) and tm not in KNOWN_SOURCE_ERRORS]
 
     for label, sql in ERRORS.items():
         rows = bad if sql is None else con.execute(sql).fetchall()

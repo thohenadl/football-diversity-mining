@@ -51,7 +51,10 @@ def event_code(ev):
 
 
 def as_int(v):
-    return int(float(v)) if v not in (None, "") else None
+    try:
+        return int(float(v))
+    except (TypeError, ValueError):
+        return None  # leer oder Platzhalter wie "-"
 
 
 def parse_args():

@@ -309,7 +309,7 @@ tm_player_id,player_name,reference_country,origin_country,basis,description,sour
 303219,Jeff Chabot,Germany,France,parent,Geboren in Hanau als Sohn einer französischen Mutter und eines deutschen Vaters.,https://de.wikipedia.org/wiki/Jeff_Chabot,1
 106405,Jeffrey Gouweleeuw,Germany,Netherlands,self,"Geboren in Heemskerk, Niederlande.",https://en.wikipedia.org/wiki/Jeffrey_Gouweleeuw,1
 40034,Jens Grahl,Germany,Germany,none,PRÜFEN: Biografie ohne Angaben zu den Eltern. Geboren in Stuttgart. Biografie ohne Hinweis auf Migrationshintergrund.,https://de.wikipedia.org/wiki/Jens_Grahl,0
-289835,Jens Stage,Germany,Denmark,self,PRÜFEN: Dänischer Fußballspieler; Geburtsort Højbjerg im Artikel nicht bestätigt.,https://en.wikipedia.org/wiki/Jens_Stage,0
+289835,Jens Stage,Germany,Denmark,self,Geburtsort Aarhus (Denmark) laut Wikidata; keine Staatsbürgerschaft Germany. Dänischer Fußballspieler; Geburtsort Højbjerg im Artikel nicht bestätigt.,https://www.wikidata.org/wiki/Q24901052,1
 484547,Jeremie Frimpong,Germany,Netherlands,self,Geboren in Amsterdam (Niederlande).,https://de.wikipedia.org/wiki/Jeremie_Frimpong,1
 484547,Jeremie Frimpong,Germany,Ghana,parent,Sohn ghanaischer Eltern.,https://de.wikipedia.org/wiki/Jeremie_Frimpong,1
 369674,Joakim Maehle,Germany,Denmark,self,"Geboren in Østervrå (Vendsyssel), dänischer Fußballspieler.",https://en.wikipedia.org/wiki/Joakim_Maehle,1
@@ -591,7 +591,7 @@ tm_player_id,player_name,reference_country,origin_country,basis,description,sour
 127573,Phillipp Mwene,Germany,Austria,self,"Geboren in Wien, Österreich.",https://en.wikipedia.org/wiki/Phillipp_Mwene,1
 127573,Phillipp Mwene,Germany,Kenya,parent,"PRÜFEN: nur Abstammung/Kategorie belegt, Elternteil nicht genannt. Kenianischer Abstammung, besitzt auch die kenianische Staatsbürgerschaft.",https://en.wikipedia.org/wiki/Phillipp_Mwene,0
 659813,Piero Hincapié,Germany,Ecuador,self,Geboren in Esmeraldas (Ecuador).,https://de.wikipedia.org/wiki/Piero_Hincapi%C3%A9,1
-57071,Péter Gulácsi,Germany,Hungary,self,PRÜFEN: Ungarischer Fußballspieler. PRÜFEN: Geburtsort in geöffneter Quelle nicht genannt.,https://en.wikipedia.org/wiki/P%C3%A9ter_Gul%C3%A1csi,0
+57071,Péter Gulácsi,Germany,Hungary,self,Geburtsort Budapest (Hungary) laut Wikidata; keine Staatsbürgerschaft Germany. Ungarischer Fußballspieler. PRÜFEN: Geburtsort in geöffneter Quelle nicht genannt.,https://www.wikidata.org/wiki/Q357507,1
 436064,Ramon Hendriks,Germany,Netherlands,self,"Geboren in Hendrik-Ido-Ambacht (en-Wikipedia-Infobox: Dordrecht), Niederlande.",https://en.wikipedia.org/wiki/Ramon_Hendriks,1
 284732,Ramy Bensebaini,Germany,Algeria,self,"Geboren in Constantine, Algerien.",https://en.wikipedia.org/wiki/Ramy_Bensebaini,1
 124410,Rani Khedira,Germany,Tunisia,parent,Geboren in Stuttgart als Sohn einer deutschen Mutter und eines tunesischen Vaters.,https://en.wikipedia.org/wiki/Rani_Khedira,1
