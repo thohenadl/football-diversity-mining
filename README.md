@@ -53,9 +53,9 @@ Wikimedia-Richtlinie empfiehlt. Das verringert die Drosselung durch Wikipedia.
   zugeordnet, ohne dass Angaben doppelt gespeichert werden.
 - **Spieler:** `player`, `player_nationality`, `migration_background` (relativ zum Land des
   Vereins, Definition von Destatis; „kein Migrationshintergrund“ ist eine eigene geprüfte Zeile mit
+  `basis='none'` und Herkunftsland = Vereinsland), `market_value`, `youth_career`, `squad_membership`.
   Landesteile des Vereinigten Königreichs gelten untereinander als Inland (britische Staatsangehörigkeit),
   siehe Regel in [docs/data-review.md](docs/data-review.md).
-  `basis='none'` und Herkunftsland = Vereinsland), `market_value`, `youth_career`, `squad_membership`.
 - **Herkunft in drei Angaben** (Sicht `v_player_origin`):
   - Geburtsland (`player.birth_country_id`)
   - Herkunft der Eltern (`migration_background` mit `basis='parent'`)
