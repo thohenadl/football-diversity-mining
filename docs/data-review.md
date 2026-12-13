@@ -60,7 +60,8 @@ Zurück zur [Übersicht](README.md) · [data/](data.md)
   Northern Ireland gelten untereinander als Inland, weil Destatis auf die Staatsangehörigkeit abstellt und diese
   überall britisch ist. Ein in Schottland geborener Spieler eines englischen Vereins hat also `basis=none`
   (Herkunftsland = Bezugsland); dasselbe gilt für Eltern aus einem anderen Landesteil. Irland ist ein eigener
-  Staat und bleibt Ausland. Dasselbe gilt für Frankreich und seine Überseedepartements (Guadeloupe, Martinique, Französisch-Guayana,
+  Staat und bleibt Ausland. Britische Überseegebiete und Kronbesitzungen (z.B. Gibraltar, Montserrat, Bermuda,
+  Guernsey, Jersey, Isle of Man) gelten ebenfalls als Inland (Liste `UK_NATIONS` in `etl/common.py`). Dasselbe gilt für Frankreich und seine Überseedepartements (Guadeloupe, Martinique, Französisch-Guayana,
   Réunion, Mayotte). Umgesetzt in `etl/common.py` (`UK_NATIONS`, `FRANCE_PARTS`, `same_state`).
 - **Keine Ableitung aus Name oder Aussehen.**
 - **Vorschlagsskripte hängen nur an** und überschreiben nie bestehende Zeilen.

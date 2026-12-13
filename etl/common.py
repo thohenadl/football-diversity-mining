@@ -105,8 +105,13 @@ HISTORICAL_STATES = {"UdSSR", "CSSR", "Jugoslawien (SFR)", "Yugoslavia (Republic
 # Landesteile eines Staates gelten untereinander als Inland (Regel für den Migrationshintergrund, Destatis
 # stellt auf die Staatsangehörigkeit ab): England, Scotland, Wales und Northern Ireland sind das Vereinigte
 # Königreich mit britischer Staatsangehörigkeit. Irland ist eigener Staat und bleibt Ausland.
+# Britische Überseegebiete und Kronbesitzungen (Gibraltar, Montserrat, Guernsey, Isle of Man …) zählen
+# ebenfalls als Inland (Festlegung des Projekts, Stufe 3).
 # Ebenso sind die französischen Überseedepartements Teil Frankreichs (französische Staatsangehörigkeit).
-UK_NATIONS = {"England", "Scotland", "Wales", "Northern Ireland", "United Kingdom"}
+UK_NATIONS = {"England", "Scotland", "Wales", "Northern Ireland", "United Kingdom",
+              "Gibraltar", "Montserrat", "Guernsey", "Jersey", "Isle of Man", "Bermuda", "Cayman Islands",
+              "British Virgin Islands", "Anguilla", "Turks and Caicos Islands", "Falkland Islands",
+              "Saint Helena", "Pitcairn Islands", "British Indian Ocean Territory"}
 FRANCE_PARTS = {"France", "Guadeloupe", "Martinique", "French Guiana", "Réunion", "Reunion", "Mayotte"}
 STATES = (UK_NATIONS, FRANCE_PARTS)
 
