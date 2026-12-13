@@ -1,43 +1,117 @@
 ol_player_id,ol_name,tm_player_id,player_name,match_method
-42,"Ze Roberto",,"Zé Roberto",ohne_treffer
+30,Pinto,277,"Sérgio da Silva Pinto",manuell
+42,"Ze Roberto",89,"Zé Roberto",manuell
+72,Grafite,37772,Grafite,manuell
+77,Mintal,6239,"Marek Mintál",manuell
+87,Zidan,17275,"Mohamed Zidan",manuell
+91,Colautti,24463,"Roberto Colautti",manuell
+96,Mohamad,21282,"Youssef Mohamad",manuell
+97,Sanou,7908,"Wilfried Sanou",manuell
+109,Amanatidis,583,"Ioannis Amanatidis",manuell
+112,Fenin,21021,"Martin Fenin",manuell
+115,Gunkel,2040,"Daniel Gunkel",manuell
+124,Azaouagh,1749,"TM-Spieler 1749",manuell
+206,Bugera,362,"TM-Spieler 362",manuell
+213,Mijatovic,24617,"Andre Mijatovic",manuell
+215,Wome,3329,"Pierre Womé",manuell
+217,Caio,27410,Caio,manuell
+218,Bunjaku,19194,"Albert Bunjaku",manuell
+220,Stajner,1557,"Jiří Štajner",manuell
 225,Pogrebnijak,15074,"Pavel Pogrebnyak",manuell
+226,Elson,29248,"Élson Falcão da Silva",manuell
+227,Idrissou,1574,"Mohamadou Idrissou",manuell
 233,Eduardo,52406,"Carlos Eduardo",manuell
+263,Ebbers,1051,"Marius Ebbers",manuell
+267,Ballack,63,"Michael Ballack",manuell
 282,Niedermeyer,31570,"Georg Niedermeier",manuell
+303,Funk,40670,"Patrick Funk",manuell
 312,Lucas,58516,"Lucas Barrios",manuell
+373,Klimowicz,1424,"Diego Klimowicz",manuell
+403,Borowski,692,"Tim Borowski",manuell
+409,Chihi,28907,"Adil Chihi",manuell
+423,Tiffert,613,"Christian Tiffert",manuell
+484,Diouf,62049,"Mame Diouf",manuell
 510,Progrebnyak,15074,"Pavel Pogrebnyak",manuell
+519,Nicu,2345,"Maximilian Nicu",manuell
+522,Rodnei,58453,Rodnei,manuell
+717,Banovic,517,"Ivica Banovic",manuell
+720,Brinkmann,18654,"Daniel Brinkmann",manuell
+848,Bruggink,4354,"Arnold Bruggink",manuell
+865,Hashemian,305,"Vahid Haschemian",manuell
+866,Ibertsberger,2970,"Andreas Ibertsberger",manuell
+876,Abdessadki,5618,"Yacine Abdessadki",manuell
+894,Gygax,4951,"Daniel Gygax",manuell
 896,Ragitic,32467,"Ivan Rakitic",manuell
+897,Liberopoulus,9854,"Nikos Liberopoulos",manuell
+898,Nowakowic,16162,"Milivoje Novaković",manuell
+914,Eichner,10893,"Christian Eichner",manuell
+921,Eigler,4089,"Christian Eigler",manuell
+922,Amri,20914,"Chadli Amri",manuell
+926,Sanchez,53060,"Vicente Sánchez",manuell
 934,Kross,31909,"Toni Kroos",manuell
 984,Dejaga,13979,"Ashkan Dejagah",manuell
+992,Grote,26061,"TM-Spieler 26061",manuell
+1020,Rafinha,33947,Rafinha,manuell
+1029,Freier,627,"Paul Freier",manuell
+1033,Geromel,32568,"Pedro Geromel",manuell
+1051,Dedic,28835,"Zlatko Dedic",manuell
+1053,"Fabian Bäcker",51791,"TM-Spieler 51791",manuell
 1061,"Kuranyi, Kevin",1331,"Kevin Kuranyi",manuell
-1062,McKenna,,"Kevin McKenna",ohne_treffer
-1068,Hyypi,,"Sami Hyypiä",ohne_treffer
-1075,"hyypiä",,"Sami Hyypiä",ohne_treffer
-1085,"van Nistelrooy",,"Ruud van Nistelrooy",ohne_treffer
+1062,McKenna,177,"Kevin McKenna",manuell
+1066,Pezzoni,42739,"Kevin Pezzoni",manuell
+1068,Hyypi,3470,"Sami Hyypiä",manuell
+1070,Maniche,9822,Maniche,manuell
+1071,Frings,528,"Torsten Frings",manuell
+1075,"hyypiä",3470,"Sami Hyypiä",manuell
+1085,"van Nistelrooy",3407,"Ruud van Nistelrooy",manuell
 1086,"van Bommeln",3515,"Mark van Bommel",manuell
-1118,"Zeh Roberto",,"Zé Roberto",ohne_treffer
-1130,Simunic,,"Josip Šimunić",ohne_treffer
+1089,Lenz,921,"André Lenz",manuell
+1097,Schorch,36902,"Christopher Schorch",manuell
+1117,"Angelos Charisteas",1519,"Angelos Charisteas",manuell
+1118,"Zeh Roberto",89,"Zé Roberto",manuell
+1126,Petit,13917,Petit,manuell
+1130,Simunic,354,"Josip Šimunić",manuell
 1134,Matuschyk,52830,"Adam Matuszczyk",manuell
-1431,"Mc Kenna",,"Kevin McKenna",ohne_treffer
+1348,Kapllani,18248,"Edmond Kapllani",manuell
+1385,Boll,5249,"TM-Spieler 5249",manuell
+1401,Rasmussen,45219,"Morten Rasmussen",manuell
+1431,"Mc Kenna",177,"Kevin McKenna",manuell
+1436,Vorsah,52151,"Isaac Vorsah",manuell
 1486,"P.D. Cisse",33952,"Papiss Cissé",manuell
 1488,Deams,7028,"Filip Daems",manuell
-1490,Raul,,"Raúl",ohne_treffer
+1490,Raul,7349,"Raúl",manuell
 1600,Hermann,32711,"Patrick Herrmann",manuell
+1609,Dick,4979,"Florian Dick",manuell
+1611,Micanski,32597,"Iliyan Mitsanski",manuell
+1612,Abel,1678,"Mathias Abel",manuell
+1618,Rivic,20284,"Stiven Rivic",manuell
 1619,Vukevic,58163,"Boris Vukcevic",manuell
 1620,Vukevcic,58163,"Boris Vukcevic",manuell
-1628,Nistelroy,,"Ruud van Nistelrooy",ohne_treffer
+1627,Thorandt,2608,"TM-Spieler 2608",manuell
+1628,Nistelroy,3407,"Ruud van Nistelrooy",manuell
+1667,Barth,1811,"Oliver Barth",manuell
 1669,"P,D. Cisse",33952,"Papiss Cissé",manuell
 1675,Gustavo,10471,"Luiz Gustavo",manuell
 1676,Sirgudsson,90466,"Gylfi Sigurdsson",manuell
+1755,"Ruud van Nistelrooy",3407,"Ruud van Nistelrooy",manuell
+1795,Carmargo,13023,"Igor de Camargo",manuell
 1817,"Jan Movarek",63022,"Jan Moravek",manuell
-1872,Hubnik,,"Roman Hubník",ohne_treffer
-1906,Charisteas,,"Angelos Charisteas",ohne_treffer
+1872,Hubnik,24667,"Roman Hubnik",manuell
+1906,Charisteas,1519,"Angelos Charisteas",manuell
 1964,Firmino,131789,"Roberto Firmino",manuell
 1986,Rohde,44466,"Sebastian Rode",manuell
+1999,Eger,6129,"Marcel Eger",manuell
+2004,"Wießmeier",93559,"Julian Wießmeier",manuell
+2477,"Raúl",7349,"Raúl",manuell
 2516,Sakuta-Pasu,53455,"Richard Sukuta-Pasu",manuell
+2605,Wooten,67407,"Andrew Wooten",manuell
+3424,Salihamidzic,214,"Hasan Salihamidžić",manuell
 3486,Santana,54312,"Felipe Santana",manuell
+3568,Sokratis,34322,"Sokratis Papastathopoulos",manuell
 4408,"Koo J C",91841,"Ja-cheol Koo",manuell
+4461,"Biram Diouf",62049,"Mame Diouf",manuell
 4640,Harnic,31159,"Martin Harnik",manuell
 5285,gendner,19112,"Christian Gentner",manuell
 5288,"Cheol Koo",91841,"Ja-cheol Koo",manuell
-5584,Hubnik,,"Roman Hubník",ohne_treffer
+5584,Hubnik,24667,"Roman Hubnik",manuell
 5897,Barios,58516,"Lucas Barrios",manuell

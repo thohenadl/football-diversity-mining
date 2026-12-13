@@ -27,7 +27,8 @@
 - [x] 2006/07–2011/12 aus OpenLigaDB: 1.836 Spiele mit Ergebnis (`match_score`), Torschützen ab 2009/10
 - [x] Zuordnung OpenLigaDB → Transfermarkt: 394 von 522 Torschützen über Saison + Nachname
 - [x] Schreibfehler korrigiert: 29 OpenLigaDB-IDs von Hand Transfermarkt-Spielern zugeordnet, Dubletten zusammengeführt
-- [ ] 99 Torschützen ohne Treffer (meist Spieler, die im Transfermarkt-Datensatz fehlen, z.B. Ballack, Frings)
+- [x] Fehlende Torschützen über Wikidata-Kader der Vereine und Namenssuche recherchiert (Transfermarkt-ID aus P2446)
+- [ ] 13 Torschützen offen: mehrdeutig (Müller, Jung, Rafael, R. Khedira) oder nicht auffindbar
 - [ ] Aufstellungen, Wechsel und Karten vor 2012/13 (keine freie Quelle bekannt)
 - Recherche (Jugendvereine, Migration) nur für den aktuellen Kader (`v_current_squad`)
 
