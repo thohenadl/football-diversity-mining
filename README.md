@@ -31,6 +31,10 @@ python3 etl/import_review.py                    # geprüfte Einträge importiere
 python3 etl/checks.py                           # Konsistenzchecks, Exit-Code 1 bei Fehlern
 ```
 
+**Dashboard** (lokal im Browser, Node ≥ 22.5): `./dashboard/start.sh` im Terminal oder Doppelklick auf
+`dashboard/Dashboard.command`. Die App öffnet den Browser und beendet sich, sobald der Tab
+geschlossen ist. Details in [docs/dashboard.md](docs/dashboard.md).
+
 Die Datenbank ist dauerhaft: `load.py` ergänzt nur neue Spiele, Spieler und Marktwerte, und
 `enrich_youth.py` recherchiert nur Spieler ohne Jugendvereine. Schemaänderungen laufen über
 `db/migrations/` (siehe [docs/db.md](docs/db.md)). Weil die Datenbank Recherchen enthält, die es nur dort
@@ -57,7 +61,9 @@ Wikimedia-Richtlinie empfiehlt. Das verringert die Drosselung durch Wikipedia.
   wenn die Familie aus einem anderen Land stammt, zum Beispiel Davies: geboren in Ghana, Eltern aus Liberia.
 - **Abgeleitete Werte werden nicht gespeichert (3NF):** Ergebnis → View `v_match_result`. Elfmeterschießen
   und Wertungen am grünen Tisch lassen sich nicht aus Toren ableiten und stehen deshalb in `match`;
-  Spielliste je Verein → `v_club_season_matches`; Ausbildungsland → `v_player_training_country`.
+  Spielliste je Verein → `v_club_season_matches`; Ausbildungsland → `v_player_training_country`;
+  Abschlusstabelle → `v_league_table`; Diversität je Kaderspieler, Verein und Saison → `v_squad_diversity`
+  (Grundlage des Dashboards).
 
 ## Bekannte Lücken
 - **Klub-WM 2025 fehlt im Quelldatensatz** (5 Bayern-Spiele). Für 2024/25 sind damit 51 von 56

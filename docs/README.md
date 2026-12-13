@@ -11,6 +11,7 @@ einer eigenen Datei in `docs/`. Neue Ordner werden hier eingetragen und bekommen
 | `etl/` | Python-Skripte: Laden, Anreichern, Review, Checks | [etl.md](etl.md) |
 | `data/` | Erzeugte Daten: Rohdaten, Datenbank, Logs (nicht versioniert) | [data.md](data.md) |
 | `data/review/` | Manuell kuratierte Daten (versioniert) | [data-review.md](data-review.md) |
+| `dashboard/` | Lokale Browser-App zur Auswertung (Node, Vite, React) | [dashboard.md](dashboard.md) |
 | `docs/` | Projektdoku: diese Datei und eine Datei je Ordner | diese Datei |
 
 ## Dateien im Root

@@ -27,6 +27,10 @@ ERRORS = {
         WHERE a.club_id NOT IN (m.home_club_id, m.away_club_id)""",
     "Nicht vereinheitlichter Ländername": "SELECT name FROM country WHERE name IN ({})".format(
         ", ".join("'" + a.replace("'", "''") + "'" for a in COUNTRY_ALIASES if a != COUNTRY_ALIASES[a])),
+    "Ligatabelle: Verein mit abweichender Spielzahl": """
+        SELECT club FROM v_league_table t WHERE played <> (
+            SELECT MAX(played) FROM v_league_table t2
+            WHERE t2.season_id = t.season_id AND t2.competition_id = t.competition_id)""",
     "Migrationseintrag ungeprüft": "SELECT player_id FROM migration_background WHERE verified = 0",
 }
 HINTS = {
@@ -41,6 +45,9 @@ HINTS = {
     "Kaderspieler ohne geprüften Migrationseintrag": """
         SELECT DISTINCT sm.player_id FROM squad_membership sm
         WHERE sm.player_id NOT IN (SELECT player_id FROM migration_background)""",
+    "Ligatabelle: Gleichstand im Rang (Punkte, Tordifferenz, Tore)": """
+        SELECT season_id, competition_id, league_rank FROM v_league_table
+        GROUP BY season_id, competition_id, league_rank HAVING COUNT(*) > 1""",
     "Kaderspieler ohne Jugendvereine": """
         SELECT DISTINCT sm.player_id FROM squad_membership sm
         WHERE sm.player_id NOT IN (SELECT player_id FROM youth_career)""",
