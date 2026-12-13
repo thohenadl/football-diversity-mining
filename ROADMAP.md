@@ -26,7 +26,8 @@
 - [x] 2012/13–2025/26 aus transfermarkt-datasets (alle Pflichtspiele der Bundesliga-Vereine); 2012/13 ohne Aufstellungen
 - [x] 2006/07–2011/12 aus OpenLigaDB: 1.836 Spiele mit Ergebnis (`match_score`), Torschützen ab 2009/10
 - [x] Zuordnung OpenLigaDB → Transfermarkt: 394 von 522 Torschützen über Saison + Nachname
-- [ ] 128 Torschützen ohne Treffer von Hand zuordnen (`match_method = 'manuell'`)
+- [x] Schreibfehler korrigiert: 29 OpenLigaDB-IDs von Hand Transfermarkt-Spielern zugeordnet, Dubletten zusammengeführt
+- [ ] 99 Torschützen ohne Treffer (meist Spieler, die im Transfermarkt-Datensatz fehlen, z.B. Ballack, Frings)
 - [ ] Aufstellungen, Wechsel und Karten vor 2012/13 (keine freie Quelle bekannt)
 - Recherche (Jugendvereine, Migration) nur für den aktuellen Kader (`v_current_squad`)
 
@@ -37,7 +38,8 @@
 - [x] Historische Geburtsstaaten der Serie-A-Kader zugeordnet (18 Spieler)
 - [ ] Jugendvereine Serie A (läuft)
 - [x] Datenbank dauerhaft und inkrementell: kein Neuaufbau, keine erneute Recherche, Migrationen und Backups
-- [ ] 793 Migrationsvorschläge Serie A (Bezugsland Italien) prüfen → Research-Prüfung
+- [x] Research-Prüfung Serie A: 7 Opus-Batches + Wikidata-Sammelabfrage, 537 belegte Zeilen für 454 Spieler
+- [ ] 449 ungeprüfte Serie-A-Zeilen (Eltern unbelegt, Italiener seit Geburt unklar)
 - [ ] Premier League, LaLiga, Ligue 1
 `python3 etl/load.py --league L1 --league GB1 --league ES1 --league IT1 --league FR1 --season 2024`
 - Der Migrationshintergrund wird je Spieler relativ zum Land seines Vereins bestimmt. Das Schema
