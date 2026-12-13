@@ -28,7 +28,8 @@
 - [x] Zuordnung OpenLigaDB → Transfermarkt: 394 von 522 Torschützen über Saison + Nachname
 - [x] Schreibfehler korrigiert: 29 OpenLigaDB-IDs von Hand Transfermarkt-Spielern zugeordnet, Dubletten zusammengeführt
 - [x] Fehlende Torschützen über Wikidata-Kader der Vereine und Namenssuche recherchiert (Transfermarkt-ID aus P2446)
-- [ ] 13 Torschützen offen: mehrdeutig (Müller, Jung, Rafael, R. Khedira) oder nicht auffindbar
+- [x] Letzte 13 Torschützen je Spiel recherchiert (Spielberichte): alle 522 OpenLigaDB-Torschützen zugeordnet.
+  Dabei OpenLigaDB-Fehler korrigiert, z.B. „Benagliu“ = Bunjaku, Epalle-Tor Hannover → Bochum, „Janjic“ = Jiráček
 - [ ] Aufstellungen, Wechsel und Karten vor 2012/13 (keine freie Quelle bekannt)
 - Recherche (Jugendvereine, Migration) nur für den aktuellen Kader (`v_current_squad`)
 

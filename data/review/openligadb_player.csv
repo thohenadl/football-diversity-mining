@@ -21,6 +21,7 @@ ol_player_id,ol_name,tm_player_id,player_name,match_method
 226,Elson,29248,"Élson Falcão da Silva",manuell
 227,Idrissou,1574,"Mohamadou Idrissou",manuell
 233,Eduardo,52406,"Carlos Eduardo",manuell
+250,Janjic,63737,"Petr Jiracek",manuell
 263,Ebbers,1051,"Marius Ebbers",manuell
 267,Ballack,63,"Michael Ballack",manuell
 282,Niedermeyer,31570,"Georg Niedermeier",manuell
@@ -36,6 +37,8 @@ ol_player_id,ol_name,tm_player_id,player_name,match_method
 522,Rodnei,58453,Rodnei,manuell
 717,Banovic,517,"Ivica Banovic",manuell
 720,Brinkmann,18654,"Daniel Brinkmann",manuell
+762,"Müller",58358,"Thomas Müller",manuell
+785,"R. Khedira",29401,"Sami Khedira",manuell
 848,Bruggink,4354,"Arnold Bruggink",manuell
 865,Hashemian,305,"Vahid Haschemian",manuell
 866,Ibertsberger,2970,"Andreas Ibertsberger",manuell
@@ -44,15 +47,19 @@ ol_player_id,ol_name,tm_player_id,player_name,match_method
 896,Ragitic,32467,"Ivan Rakitic",manuell
 897,Liberopoulus,9854,"Nikos Liberopoulos",manuell
 898,Nowakowic,16162,"Milivoje Novaković",manuell
+899,Steiner,1557,"Jiří Štajner",manuell
 914,Eichner,10893,"Christian Eichner",manuell
 921,Eigler,4089,"Christian Eigler",manuell
 922,Amri,20914,"Chadli Amri",manuell
 926,Sanchez,53060,"Vicente Sánchez",manuell
 934,Kross,31909,"Toni Kroos",manuell
+983,Benagliu,19194,"Albert Bunjaku",manuell
 984,Dejaga,13979,"Ashkan Dejagah",manuell
 992,Grote,26061,"TM-Spieler 26061",manuell
+1014,"Gustavo Ramos",73782,"Adrián Ramos",manuell
 1020,Rafinha,33947,Rafinha,manuell
 1029,Freier,627,"Paul Freier",manuell
+1030,"Epallé",9679,"Joël Epalle",manuell
 1033,Geromel,32568,"Pedro Geromel",manuell
 1051,Dedic,28835,"Zlatko Dedic",manuell
 1053,"Fabian Bäcker",51791,"TM-Spieler 51791",manuell
@@ -63,8 +70,10 @@ ol_player_id,ol_name,tm_player_id,player_name,match_method
 1070,Maniche,9822,Maniche,manuell
 1071,Frings,528,"Torsten Frings",manuell
 1075,"hyypiä",3470,"Sami Hyypiä",manuell
+1082,Jung,49730,"Sebastian Jung",manuell
 1085,"van Nistelrooy",3407,"Ruud van Nistelrooy",manuell
 1086,"van Bommeln",3515,"Mark van Bommel",manuell
+1088,Rafael,2712,"Nando Rafael",manuell
 1089,Lenz,921,"André Lenz",manuell
 1097,Schorch,36902,"Christopher Schorch",manuell
 1117,"Angelos Charisteas",1519,"Angelos Charisteas",manuell
@@ -80,6 +89,7 @@ ol_player_id,ol_name,tm_player_id,player_name,match_method
 1486,"P.D. Cisse",33952,"Papiss Cissé",manuell
 1488,Deams,7028,"Filip Daems",manuell
 1490,Raul,7349,"Raúl",manuell
+1560,Wesley,52929,Wesley,manuell
 1600,Hermann,32711,"Patrick Herrmann",manuell
 1609,Dick,4979,"Florian Dick",manuell
 1611,Micanski,32597,"Iliyan Mitsanski",manuell
@@ -102,9 +112,12 @@ ol_player_id,ol_name,tm_player_id,player_name,match_method
 1986,Rohde,44466,"Sebastian Rode",manuell
 1999,Eger,6129,"Marcel Eger",manuell
 2004,"Wießmeier",93559,"Julian Wießmeier",manuell
+2464,Hein,50199,"Stephan Hain",manuell
 2477,"Raúl",7349,"Raúl",manuell
 2516,Sakuta-Pasu,53455,"Richard Sukuta-Pasu",manuell
 2605,Wooten,67407,"Andrew Wooten",manuell
+2937,Maza,28163,"Francisco Rodríguez",manuell
+3217,Podol,15185,"Lukas Podolski",manuell
 3424,Salihamidzic,214,"Hasan Salihamidžić",manuell
 3486,Santana,54312,"Felipe Santana",manuell
 3568,Sokratis,34322,"Sokratis Papastathopoulos",manuell
