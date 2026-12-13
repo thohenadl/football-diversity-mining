@@ -44,6 +44,8 @@
 - [ ] 449 ungeprüfte Serie-A-Zeilen (Eltern unbelegt, Italiener seit Geburt unklar)
 - [x] Premier League 2024/25 geladen (499 Spiele), 725 Migrationsvorschläge (Bezugsland England)
 - [x] Regel: Landesteile des Vereinigten Königreichs gelten untereinander als Inland
+- [x] Wikidata-Methode Premier League: 350 von 368 `self`-Zeilen belegt (Geburtsort im Ausland, keine britische Staatsbürgerschaft)
+- [ ] Premier League offen: 18 `self` (britisch seit Geburt?/widersprüchlich), 313 `none`, 44 `parent` (Eltern unbelegt)
 - [ ] EFL Cup 2024/25 fehlt im Ergebnis (prüfen)
 - [ ] LaLiga, Ligue 1
 `python3 etl/load.py --league L1 --league GB1 --league ES1 --league IT1 --league FR1 --season 2024`
