@@ -73,3 +73,14 @@ thead th { color: var(--text-2); font-weight: 500; font-size: 12px; position: st
 .pivot tfoot td, .pivot tfoot th { font-weight: 600; border-top: 1px solid var(--border); }
 .tooltip { position: fixed; z-index: 10; pointer-events: none; background: var(--surface); color: var(--text); border: 1px solid var(--border);
   border-radius: 6px; padding: 8px 10px; font-size: 13px; box-shadow: 0 4px 16px rgb(0 0 0 / 0.15); max-width: 320px; }
+.total-row td { font-weight: 600; border-top: 1px solid var(--border); }
+.ms { position: relative; display: inline-flex; gap: 6px; align-items: center; }
+.ms-label { color: var(--text-2); }
+.ms-button { min-width: 140px; text-align: left; display: inline-flex; justify-content: space-between; gap: 8px; }
+.ms-caret { color: var(--text-2); }
+.ms-menu { position: absolute; top: calc(100% + 4px); left: 0; z-index: 20; min-width: 200px; max-height: 320px; overflow: auto;
+  background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 6px; box-shadow: 0 6px 20px rgb(0 0 0 / 0.15); }
+.ms-actions { display: flex; gap: 6px; padding: 2px 4px 6px; border-bottom: 1px solid var(--grid); margin-bottom: 4px; }
+.ms-actions button { font-size: 12px; padding: 2px 8px; }
+.ms-option { display: flex; gap: 8px; align-items: center; padding: 4px 6px; border-radius: 4px; cursor: pointer; white-space: nowrap; }
+.ms-option:hover { background: var(--surface-2); }

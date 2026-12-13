@@ -384,3 +384,8 @@ WHERE s.start_date = (
   JOIN club c2 ON c2.club_id = sm2.club_id
   JOIN season s2 ON s2.season_id = sm2.season_id
   WHERE c2.country_id IS c.country_id);
+
+-- ---------- Indizes ----------
+-- Einsätze je Spieler und Verein (v_squad_diversity: Mannschaftsteil, Ligaeinsätze); ohne Index
+-- durchsucht die Sicht für jede Kaderzeile alle Einsätze.
+CREATE INDEX idx_appearance_player_club ON appearance (player_id, club_id);

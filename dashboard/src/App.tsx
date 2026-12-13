@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { FLAGS, LINE_LABEL, groupBy, pct, spearman, stat, type Fact, type Flag, type TableRow } from "./data";
 import { BarList, Legend, Scatter, TooltipLayer } from "./charts";
 import { Pivot } from "./Pivot";
+import { MultiSelect } from "./MultiSelect";
 
 // Kategoriale Farben in fester Reihenfolge; die Liga behält ihre Farbe unabhängig vom Filter
 const SERIES = ["var(--s1)", "var(--s2)", "var(--s3)", "var(--s4)", "var(--s5)", "var(--s6)", "var(--s7)", "var(--s8)"];
@@ -66,15 +67,8 @@ export function App() {
               {seasons.map((s) => <option key={s}>{s}</option>)}
             </select>
           </label>
-          <span className="checks">Liga
-            {allLeagues.map((l) => (
-              <label key={l} className="check">
-                <input type="checkbox" checked={leagues.includes(l)}
-                       onChange={(e) => setLeagues(e.target.checked ? [...leagues, l] : leagues.filter((x) => x !== l))} />
-                <i style={{ background: colorOf(l) }} />{l}
-              </label>
-            ))}
-          </span>
+          <MultiSelect label="Liga" options={allLeagues} selected={leagues} onChange={setLeagues}
+                       swatch={(l) => <i style={{ background: colorOf(l) }} />} />
           <label>Merkmal
             <select value={flag} onChange={(e) => setFlag(e.target.value as Flag)}>
               {FLAGS.map((f) => <option key={f.key} value={f.key}>{f.label}</option>)}
@@ -106,34 +100,8 @@ export function App() {
         )}
 
         {tab === "Platzierung" && (
-          <section>
-            <h2>{fl.label} nach Tabellenplatz</h2>
-            <Legend items={legendItems} />
-            <Scatter
-              yLabel={fl.label}
-              xMax={Math.max(2, ...clubs.map((c) => c.rank ?? 0))}
-              dots={clubs.filter((c) => c.rank !== null && c.s.share !== null).map((c) => ({
-                key: String(c.club_id), x: c.rank!, y: c.s.share!, color: colorOf(c.league), label: c.club,
-                tip: <><b>{c.club}</b><div>{c.league}, Platz {c.rank} · {c.points} Pkt.</div><div>{fl.short}: {pct(c.s.share)} ({c.s.yes} Spieler)</div><div>Abdeckung {pct(c.s.coverage)}</div></>,
-              }))}
-            />
-            <table className="data">
-              <thead><tr><th>Liga</th><th className="num">Spearman ρ (Platz ~ Anteil)</th><th>Lesart</th></tr></thead>
-              <tbody>
-                {legendItems.map(({ label }) => {
-                  const cs = clubs.filter((c) => c.league === label && c.rank !== null && c.s.share !== null);
-                  const r = spearman(cs.map((c) => c.rank!), cs.map((c) => c.s.share!));
-                  return (
-                    <tr key={label}>
-                      <td>{label}</td><td className="num">{r === null ? "–" : r.toFixed(2)}</td>
-                      <td>{r === null ? "zu wenig Daten" : Math.abs(r) < 0.3 ? "kaum Zusammenhang" : r < 0 ? "bessere Plätze diverser" : "schlechtere Plätze diverser"}</td>
-                    </tr>
-                  );
-                })}
-              </tbody>
-            </table>
-            <p className="note">Korrelation, keine Kausalität. Bei geringer Abdeckung des Merkmals nur eingeschränkt aussagekräftig.</p>
-          </section>
+          <Placement facts={facts} seasons={seasons} defaultSeason={season} leagues={leagues} onlyPlayed={onlyPlayed}
+                     flag={flag} colorOf={colorOf} legendItems={legendItems} />
         )}
 
         {tab === "Team-Detail" && (
@@ -275,6 +243,65 @@ function TeamDetail({ clubs, clubId, setClubId, rows }: {
           ))}
         </tbody>
       </table>
+    </section>
+  );
+}
+
+// Diversität gegen Tabellenplatz über mehrere Saisons: ein Punkt je Verein und Saison,
+// Auswertung je Liga und über alle gewählten Ligen zusammen.
+function Placement({ facts, seasons, defaultSeason, leagues, onlyPlayed, flag, colorOf, legendItems }: {
+  facts: Fact[]; seasons: string[]; defaultSeason: string; leagues: string[]; onlyPlayed: boolean; flag: Flag;
+  colorOf: (l: string) => string; legendItems: { label: string; color: string }[];
+}) {
+  const [sel, setSel] = useState<string[]>([defaultSeason]);
+  const fl = FLAGS.find((x) => x.key === flag)!;
+  const points = useMemo(() => {
+    const rows = facts.filter((f) => sel.includes(f.season) && leagues.includes(f.league) && (!onlyPlayed || f.league_games > 0));
+    return [...groupBy(rows, (r) => `${r.club_id}|${r.season}`).values()]
+      .map((list) => ({ ...list[0], s: stat(list, flag) }))
+      .filter((c) => c.league_rank !== null && c.s.share !== null);
+  }, [facts, sel, leagues, onlyPlayed, flag]);
+
+  const summary = (label: string, cs: typeof points) => {
+    const r = spearman(cs.map((c) => c.league_rank!), cs.map((c) => c.s.share!));
+    const mean = (l: typeof points) => (l.length ? l.reduce((a, c) => a + c.s.share!, 0) / l.length : null);
+    const top = cs.filter((c) => c.league_rank! <= 4), rest = cs.filter((c) => c.league_rank! > 4);
+    return (
+      <tr key={label} className={label === "Gesamt" ? "total-row" : ""}>
+        <td>{label}</td><td className="num">{cs.length}</td><td className="num">{new Set(cs.map((c) => c.season)).size}</td>
+        <td className="num">{pct(mean(cs))}</td><td className="num">{pct(mean(top))}</td><td className="num">{pct(mean(rest))}</td>
+        <td className="num">{r === null ? "–" : r.toFixed(2)}</td>
+        <td>{r === null ? "zu wenig Daten" : Math.abs(r) < 0.3 ? "kaum Zusammenhang" : r < 0 ? "bessere Plätze diverser" : "schlechtere Plätze diverser"}</td>
+      </tr>
+    );
+  };
+
+  return (
+    <section>
+      <div className="controls">
+        <MultiSelect label="Saisons" options={seasons} selected={sel} onChange={setSel} />
+        <button onClick={() => setSel([defaultSeason])}>nur {defaultSeason}</button>
+      </div>
+      <h2>{fl.label} nach Tabellenplatz · {sel.length} Saison{sel.length === 1 ? "" : "s"} · {points.length} Vereinssaisons</h2>
+      <Legend items={legendItems} />
+      <Scatter
+        yLabel={fl.label}
+        xMax={Math.max(2, ...points.map((c) => c.league_rank!))}
+        dots={points.map((c) => ({
+          key: `${c.club_id}|${c.season}`, x: c.league_rank!, y: c.s.share!, color: colorOf(c.league), label: c.club,
+          tip: <><b>{c.club} {c.season}</b><div>{c.league}, Platz {c.league_rank} · {c.points} Pkt.</div><div>{fl.short}: {pct(c.s.share)} ({c.s.yes} Spieler)</div><div>Abdeckung {pct(c.s.coverage)}</div></>,
+        }))}
+      />
+      <table className="data">
+        <thead><tr><th>Liga</th><th className="num">Vereinssaisons</th><th className="num">Saisons</th><th className="num">Ø Anteil</th>
+          <th className="num">Ø Platz 1–4</th><th className="num">Ø Platz 5+</th><th className="num">Spearman ρ</th><th>Lesart</th></tr></thead>
+        <tbody>
+          {legendItems.map(({ label }) => summary(label, points.filter((c) => c.league === label)))}
+          {legendItems.length > 1 && summary("Gesamt", points)}
+        </tbody>
+      </table>
+      <p className="note">ρ = Rangkorrelation Platz gegen Anteil (negativ: bessere Plätze diverser). Gesamt mischt Ligen mit
+        unterschiedlicher Vereinszahl. Korrelation, keine Kausalität; bei geringer Abdeckung nur eingeschränkt aussagekräftig.</p>
     </section>
   );
 }

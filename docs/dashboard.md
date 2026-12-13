@@ -24,9 +24,10 @@ Entwicklung: `node server.mjs --no-open --port 5174` und parallel `npm run dev` 
 | `start.sh` | Startskript fürs Terminal: installiert, baut bei Bedarf, startet |
 | `Dashboard.command` | Doppelklick unter macOS, ruft `start.sh` |
 | `src/data.ts` | Typen, Diversitätsmerkmale, Zählung, Pivot-Dimensionen |
-| `src/App.tsx` | Filter und Reiter: Übersicht, Teams, Platzierung, Team-Detail, Pivot, Tabelle |
+| `src/App.tsx` | Filter und Reiter: Übersicht, Teams, Platzierung (mehrere Saisons, Auswertung je Liga und gesamt), Team-Detail, Pivot, Tabelle |
 | `src/Pivot.tsx` | Freie Pivot-Tabelle mit Heatmap und CSV-Export |
 | `src/charts.tsx` | SVG-Diagramme und Tooltip |
+| `src/MultiSelect.tsx` | Dropdown mit Mehrfachauswahl (Ligen, Saisons) |
 
 ## Contracts
 - **Nur lesen.** Der Server öffnet `data/football.db` read-only (`node:sqlite`) und liest ausschließlich
