@@ -1,726 +1,762 @@
 tm_player_id,player_name,wikidata_id,birth_place,birth_place_country,citizenships_wikidata,father_citizenship,mother_citizenship,birth_country_db,citizenships_db,source_url
-1004327,Min-hyeok Yang,Q126684328,Gwangju,"Korea, South","Korea, South",,,"Korea, South","Korea, South",https://www.wikidata.org/wiki/Q126684328
-1004679,Zach Marsh,,,,,,,,England,
-1004708,Josh Acheampong,Q123411792,London,United Kingdom,Ireland;United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q123411792
-1004709,Sam Proctor,,,,,,,England,England,
-1005575,Vitor Reis,Q120277811,São José dos Campos,Brazil,Brazil,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q120277811
-1005649,Murillo,Q118220069,São Paulo,Brazil,Brazil,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q118220069
-1005844,Brayden Clarke,Q126454484,Birmingham,United Kingdom,United Kingdom,,,England,Wales,https://www.wikidata.org/wiki/Q126454484
-1008553,Julian Eyestone,Q133188139,Dallas,United States,United States,,,United States,United States,https://www.wikidata.org/wiki/Q133188139
-1009658,Julio Soler,Q121142176,Asunción,Paraguay,Argentina;Paraguay,,,Paraguay,Argentina,https://www.wikidata.org/wiki/Q121142176
-1010854,Mathis Amougou,Q123458677,Le Blanc-Mesnil,France,France,,,France,France,https://www.wikidata.org/wiki/Q123458677
-1011131,Josh King,Q131518757,London,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q131518757
-1011140,Jack Fletcher,Q129631946,Manchester,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q129631946
-1011147,Mikey Moore,Q119700600,Southwark,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q119700600
-1011152,Trevan Sanusi,Q140633143,,,Nigeria;United Kingdom,,,,England,https://www.wikidata.org/wiki/Q140633143
-1011738,Harry Amass,Q119971486,London,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q119971486
-1012534,Yankuba Minteh,Q115399505,Bakau,The Gambia,The Gambia,,,The Gambia,The Gambia,https://www.wikidata.org/wiki/Q115399505
-1013690,Elyh Harrison,Q132158349,London Borough of Redbridge,United Kingdom,,,,,England,https://www.wikidata.org/wiki/Q132158349
-1016556,Ato Ampah,Q131431658,Accra,Ghana,Ghana,,,Ghana,England,https://www.wikidata.org/wiki/Q131431658
-1018714,Coby Ebere,,,,,,,,Germany,
-1018716,Callum Bates,,,,,,,,England,
-102017,Jorginho,Q3810078,Imbituba,Brazil,Brazil;Italy,,,Brazil,Italy,https://www.wikidata.org/wiki/Q3810078
-1026524,Sam Amissah,Q138842781,London,United Kingdom,United Kingdom,,,,England,https://www.wikidata.org/wiki/Q138842781
-1038173,Ranel Young,Q118725251,Huddersfield Town A.F.C.,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q118725251
-104124,Michail Antonio,Q1966430,Wandsworth,United Kingdom,United Kingdom,,,England,Jamaica,https://www.wikidata.org/wiki/Q1966430
-1042886,Chido Obi,Q123485961,Glostrup,Denmark,Denmark,,,Denmark,Denmark,https://www.wikidata.org/wiki/Q123485961
-1043634,Leon Chiwome,Q118571733,Brighton,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q118571733
-1045121,Genesis Antwi,Q133273246,Stockholm,Sweden,Sweden;United Kingdom,,,Sweden,Sweden,https://www.wikidata.org/wiki/Q133273246
-1045123,Trey Nyoni,Q123367931,Reading,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q123367931
-1045124,Jay Robinson,Q133866377,London Borough of Hounslow,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q133866377
-1047256,Asher Agbinone,Q130608565,Croydon,United Kingdom,,,,England,England,https://www.wikidata.org/wiki/Q130608565
-1047261,Caleb Kporha,Q131109014,Medway,United Kingdom,United Kingdom,,,,England,https://www.wikidata.org/wiki/Q131109014
-1047342,Maeson King,,,,,,,England,England,
-1051146,James Scanlon,Q125064089,Leicester,United Kingdom,United Kingdom,,,England,Gibraltar,https://www.wikidata.org/wiki/Q125064089
-1052892,Jaydan Kamason,Q134017281,England,United Kingdom,United Kingdom,,,,England,https://www.wikidata.org/wiki/Q134017281
-105470,Alisson,Q18237361,Novo Hamburgo,Brazil,Brazil,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q18237361
-1055345,Kieran Morrison,Q118727397,Manchester,United Kingdom,United Kingdom,,,England,Northern Ireland,https://www.wikidata.org/wiki/Q118727397
-1055382,Will Murdock,,,,,,,,Northern Ireland,
-1063329,Andrés García,Q116265572,Villar del Arzobispo,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q116265572
-1065227,Tom Edozie,Q138510273,Lewisham,United Kingdom,England,,,,England,https://www.wikidata.org/wiki/Q138510273
-1067168,Harry Howell,Q134387592,Worthing,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q134387592
-1071138,Benjamin Fredrick,Q118957173,Kaduna,Nigeria,Nigeria,,,,Nigeria,https://www.wikidata.org/wiki/Q118957173
-1071818,Sean Neave,Q132177951,Newcastle upon Tyne,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q132177951
-1078163,Ayden Heaven,Q130319703,London Borough of Islington,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q130319703
-1080903,Spike Brits,Q120745455,Kingston upon Thames,United Kingdom,,,,England,England,https://www.wikidata.org/wiki/Q120745455
-1082283,Max Hudson,Q131428904,Wrexham,United Kingdom,,,,Wales,Wales,https://www.wikidata.org/wiki/Q131428904
-108354,Jordan Ayew,Q367861,Marseille,France,France;Ghana,France;Ghana,,France,Ghana,https://www.wikidata.org/wiki/Q367861
-1085591,Bendito Mantato,Q131385100,Manchester,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q131385100
-1086375,Gustavo Nunes,Q125179502,São Vicente do Sul,Brazil,Brazil,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q125179502
-108725,Chris Wood,Q74548,Auckland,New Zealand,New Zealand,,,New Zealand,New Zealand,https://www.wikidata.org/wiki/Q74548
-1089802,Remy Rees-Dottin,Q131740039,,,United Kingdom,,,,England,https://www.wikidata.org/wiki/Q131740039
-1099929,Tom Taylor,,,,,,,,England,
-1107726,Ezra Mayers,Q137272443,Wanstead,United Kingdom,Germany;United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q137272443
-1107733,Harrison Armstrong,Q129702132,Liverpool,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q129702132
-1108049,Amara Nallo,Q124691152,London Borough of Enfield,United Kingdom,United Kingdom,,,,England,https://www.wikidata.org/wiki/Q124691152
-1108464,Reggie Walsh,Q133443961,Chertsey,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q133443961
-1108465,Malachi Hardy,Q131861649,Watford,United Kingdom,Barbados;England,,,England,England,https://www.wikidata.org/wiki/Q131861649
-1108466,Rio Ngumoha,Q131466230,London Borough of Newham,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q131466230
-1108471,Landon Emenalo,Q132129020,Tucson,United States,United Kingdom;United States,Nigeria,,United States,England,https://www.wikidata.org/wiki/Q132129020
-1108475,Luca Williams-Barnett,Q133455007,Luton,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q133455007
-110864,Sam Johnstone,Q327227,Preston,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q327227
-111195,Joël Veltman,Q129077,IJmuiden,Netherlands,Netherlands,,,Netherlands,Netherlands,https://www.wikidata.org/wiki/Q129077
-1115502,Wesley Okoduwa,Q131860948,New York City,United States,,,,United States,England,https://www.wikidata.org/wiki/Q131860948
-111819,Neto,Q62657,Araxá,Brazil,Brazil,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q62657
-111873,Emiliano Martínez,Q3275904,Mar del Plata,Argentina,Argentina,,,Argentina,Argentina,https://www.wikidata.org/wiki/Q3275904
-1120418,Freddie Simmonds,Q137372560,England,United Kingdom,,,,,England,https://www.wikidata.org/wiki/Q137372560
-1122027,Jayden Moore,,,,,,,,England,
-1131973,Jack Porter,Q130407434,London,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q130407434
-1133978,Sékou Koné,Q123463980,Bamako,Mali,Mali,,,,Mali,https://www.wikidata.org/wiki/Q123463980
-1135364,Olabade Aluko,Q135825279,City of Westminster,United Kingdom,United Kingdom,,,,England,https://www.wikidata.org/wiki/Q135825279
-1141628,Yunus Konak,Q122972260,Batman,Türkiye,Türkiye,,,Türkiye,Türkiye,https://www.wikidata.org/wiki/Q122972260
-1144158,Benjamin Arthur,Q135426296,Warwickshire,United Kingdom,United Kingdom,,,,England,https://www.wikidata.org/wiki/Q135426296
-1145504,Aarón Anselmino,Q123227962,Bernardo Larroudé,Argentina,Argentina,,,Argentina,Argentina,https://www.wikidata.org/wiki/Q123227962
-116648,Marcus Bettinelli,Q16200385,Camberwell,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q16200385
-1171764,Jake Evans,Q133860852,Northampton,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q133860852
-1184841,Godwill Kukonki,Q131395534,Stoke-on-Trent,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q131395534
-118534,Michael Keane,Q80712,Stockport,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q80712
-1193867,Pedro Lima,Q125548367,Cabedelo,Brazil,Brazil,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q125548367
-1202361,Bradley Burrowes,Q136032460,Bristol,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q136032460
-120629,Alphonse Areola,Q2839693,Paris,France,France,,,France,France,https://www.wikidata.org/wiki/Q2839693
-121477,Craig Dawson,Q1705657,Rochdale,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q1705657
-1230661,Mateus Mané,Q134444138,Barreiro,Portugal,Portugal;United Kingdom,,,Portugal,Portugal,https://www.wikidata.org/wiki/Q134444138
-123275,Tom Cairney,Q1061904,Nottingham,United Kingdom,United Kingdom,,,England,Scotland,https://www.wikidata.org/wiki/Q1061904
-123551,Sam Morsy,Q7407943,Wolverhampton,United Kingdom,United Kingdom,,,England,Egypt,https://www.wikidata.org/wiki/Q7407943
-123682,Callum Wilson,Q5022998,Coventry,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q5022998
-124419,Odysseas Vlachodimos,Q91531,Stuttgart,Germany,Germany;Greece,,,Germany,Greece,https://www.wikidata.org/wiki/Q91531
-1245948,Jeremy Monga,Q133832511,Coventry,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q133832511
-125714,Mark Flekken,Q5811691,Kerkrade,Netherlands,Netherlands,,,Netherlands,Netherlands,https://www.wikidata.org/wiki/Q5811691
-126664,Lucas Digne,Q72648,Meaux,France,France,,,France,France,https://www.wikidata.org/wiki/Q72648
-126665,Idrissa Gueye,Q46679,Dakar,Senegal,Senegal,,,Senegal,Senegal,https://www.wikidata.org/wiki/Q46679
-127187,Abdoulaye Doucouré,Q13427925,Meulan-en-Yvelines,France,France;Mali,,,France,Mali,https://www.wikidata.org/wiki/Q13427925
-127202,Matz Sels,Q6792066,Lint,Belgium,Belgium,,,Belgium,Belgium,https://www.wikidata.org/wiki/Q6792066
-128901,Conor Coady,Q723606,St Helens,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q723606
-130164,Jordan Pickford,Q13014035,Washington,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q13014035
-131978,Ross Barkley,Q326240,Liverpool,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q326240
-134270,Dan Burn,Q5213217,Blyth,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q5213217
-134294,Danny Ings,Q5220475,Winchester,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q5220475
-134425,Raheem Sterling,Q312157,Kingston,Jamaica,United Kingdom,,,Jamaica,England,https://www.wikidata.org/wiki/Q312157
-135343,Fabian Schär,Q673691,Wil,Switzerland,Switzerland,,,Switzerland,Switzerland,https://www.wikidata.org/wiki/Q673691
-136401,Daniel Bentley,Q5216541,Basildon,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q5216541
-139208,Virgil van Dijk,Q133903,Breda,Netherlands,Netherlands,,,Netherlands,Netherlands,https://www.wikidata.org/wiki/Q133903
-14086,Ashley Young,Q10602,Stevenage,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q10602
-142310,Willy Boly,Q570983,Melun,France,France,,,France,Cote d'Ivoire,https://www.wikidata.org/wiki/Q570983
-144028,Leandro Trossard,Q6509762,Maasmechelen,Belgium,Belgium,,,Belgium,Belgium,https://www.wikidata.org/wiki/Q6509762
-14555,Scott Carson,Q295627,Whitehaven,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q295627
-146310,Wataru Endo,Q10526787,Totsuka-ku,Japan,Japan,,,Japan,Japan,https://www.wikidata.org/wiki/Q10526787
-146509,Conor Townsend,Q5162304,Kingston upon Hull,Kingdom of England;United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q5162304
-146795,Ryan Fraser,Q44527,Aberdeen,United Kingdom,United Kingdom,,,Scotland,Scotland,https://www.wikidata.org/wiki/Q44527
-148153,Lewis Dunk,Q6536506,Brighton,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q6536506
-148367,Christian Nørgaard,Q5109980,Copenhagen,Denmark,Denmark,,,Denmark,Denmark,https://www.wikidata.org/wiki/Q5109980
-148455,Mohamed Salah,Q1354960,Nagrig,Egypt,Egypt,,,Egypt,Egypt,https://www.wikidata.org/wiki/Q1354960
-157506,Jeffrey Schlupp,Q323046,Hamburg,Germany,Germany;Ghana,,,Germany,Ghana,https://www.wikidata.org/wiki/Q323046
-157672,Vladimír Coufal,Q15113326,Prague,Czech Republic,Czech Republic,,Czech Republic;Czechoslovakia,CSSR,Czech Republic,https://www.wikidata.org/wiki/Q15113326
-16306,Casemiro,Q616664,São José dos Campos,Brazil,Brazil,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q616664
-163744,Jack Stephens,Q6115352,Torpoint,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q6115352
-170527,Timo Werner,Q3529022,Stuttgart,Germany,Germany,Germany,,Germany,Germany,https://www.wikidata.org/wiki/Q3529022
-170934,Mario Lemina,Q13780454,Libreville,Gabon,France;Gabon,,,Gabon,Gabon,https://www.wikidata.org/wiki/Q13780454
-171679,Matt Doherty,Q4167438,Dublin,Ireland,Ireland,,,Ireland,Ireland,https://www.wikidata.org/wiki/Q4167438
-173504,James Tarkowski,Q6144020,Manchester,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q6144020
-177476,Nathan Aké,Q1755683,The Hague,Netherlands,Netherlands,,,Netherlands,Netherlands,https://www.wikidata.org/wiki/Q1755683
-177907,Harry Maguire,Q165772,Sheffield,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q165772
-181579,James Ward-Prowse,Q2643777,Portsmouth,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q2643777
-181687,Massimo Luongo,Q6784737,Sydney,Australia,Australia,,,Australia,Australia,https://www.wikidata.org/wiki/Q6784737
-181778,Emerson,Q5370912,Santos,Brazil,Brazil;Italy,,,Brazil,Italy,https://www.wikidata.org/wiki/Q5370912
-183288,Luke Shaw,Q93563,Kingston upon Thames,United Kingdom,United Kingdom,United Kingdom,,England,England,https://www.wikidata.org/wiki/Q93563
-183318,Jamaal Lascelles,Q1679812,Derby,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q1679812
-184528,Emil Krafth,Q5371332,Ljungby,Sweden,Sweden,,,Sweden,Sweden,https://www.wikidata.org/wiki/Q5371332
-184573,Victor Lindelöf,Q4125587,Västerås,Sweden,Sweden,,,Sweden,Sweden,https://www.wikidata.org/wiki/Q4125587
-186186,Bobby De Cordova-Reid,Q10514792,Bristol,United Kingdom,United Kingdom,,,England,Jamaica,https://www.wikidata.org/wiki/Q10514792
-186590,John Stones,Q2025900,Barnsley,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q2025900
-188077,Ryan Christie,Q16236700,Inverness,United Kingdom,United Kingdom,,,Scotland,Scotland,https://www.wikidata.org/wiki/Q16236700
-192080,Nick Pope,Q15999945,Soham,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q15999945
-192279,Kepa Arrizabalaga,Q3195361,Ondarroa,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q3195361
-192765,Ben Davies,Q93555,Neath,United Kingdom,United Kingdom,,,Wales,Wales,https://www.wikidata.org/wiki/Q93555
-193098,Álex Moreno,Q16235660,Sant Sadurní d'Anoia,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q16235660
-193116,John McGinn,Q10547335,Glasgow,United Kingdom,United Kingdom,,,Scotland,Scotland,https://www.wikidata.org/wiki/Q10547335
-195633,Charlie Taylor,Q5085599,York,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q5085599
-196722,Remi Matthews,Q21061926,Gorleston-on-Sea,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q21061926
-197838,Jamie Vardy,Q6147586,Sheffield,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q6147586
-198516,Harry Toffolo,Q18638102,Welwyn Garden City,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q18638102
-199527,Jacob Murphy,Q15622117,Wembley,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q15622117
-203026,Danny Ward,Q19281946,Wrexham,United Kingdom,United Kingdom,,,Wales,Wales,https://www.wikidata.org/wiki/Q19281946
-203394,Andreas Pereira,Q17619350,Duffel,Belgium,Belgium;Brazil,Brazil,,Belgium,Brazil,https://www.wikidata.org/wiki/Q17619350
-203460,Jack Grealish,Q16056053,Birmingham,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q16056053
-203853,Oleksandr Zinchenko,Q19636859,Radomyshl,Ukraine,Ukraine,,,Ukraine,Ukraine,https://www.wikidata.org/wiki/Q19636859
-204103,Adama Traoré,Q15221199,L'Hospitalet de Llobregat,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q15221199
-206040,Raúl Jiménez,Q1925465,Tepeji del Río de Ocampo Municipality,Mexico,Mexico,,,Mexico,Mexico,https://www.wikidata.org/wiki/Q1925465
-206746,Kenny Tete,Q14495103,Amsterdam,Netherlands,Netherlands,,,Netherlands,Netherlands,https://www.wikidata.org/wiki/Q14495103
-207014,Will Hughes,Q133920,Weybridge,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q133920
-208379,Christian Walton,Q18387424,Truro,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q18387424
-209212,Solly March,Q16236325,Eastbourne,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q16236325
-212847,Adam Webster,Q4679961,Chichester,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q4679961
-215810,Tom King,Q27139397,Plymouth,United Kingdom,United Kingdom,,,England,Wales,https://www.wikidata.org/wiki/Q27139397
-215876,Ricardo Pereira,Q3718523,Lisbon,Portugal,Portugal,,,Portugal,Portugal,https://www.wikidata.org/wiki/Q3718523
-217115,Neal Maupay,Q1101455,Versailles,France,Argentina;France,,,France,France,https://www.wikidata.org/wiki/Q1101455
-225122,Gonçalo Guedes,Q16729477,Benavente,Portugal,Portugal,,,Portugal,Portugal,https://www.wikidata.org/wiki/Q16729477
-226973,Harrison Reed,Q15054978,Worthing,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q15054978
-230784,Thomas Partey,Q15963873,Odumase Krobo,Ghana,Ghana,,,Ghana,Ghana,https://www.wikidata.org/wiki/Q15963873
-231572,Nélson Semedo,Q16235823,Lisbon,Portugal,Portugal,,,Portugal,Portugal,https://www.wikidata.org/wiki/Q16235823
-234509,André Onana,Q19116103,Mbankomo,Cameroon,Cameroon,,,Cameroon,Cameroon,https://www.wikidata.org/wiki/Q19116103
-234781,Maxwel Cornet,Q15081929,Bregbo,Cote d'Ivoire,Cote d'Ivoire;France,,,Cote d'Ivoire,Cote d'Ivoire,https://www.wikidata.org/wiki/Q15081929
-234803,Andrew Robertson,Q15915040,Glasgow,United Kingdom,United Kingdom,,,Scotland,Scotland,https://www.wikidata.org/wiki/Q15915040
-236490,Ola Aina,Q20730338,London Borough of Southwark,United Kingdom,United Kingdom,,,England,Nigeria,https://www.wikidata.org/wiki/Q20730338
-238223,Ederson,Q17074511,Q4035,Brazil,Brazil;Portugal,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q17074511
-240306,Bruno Fernandes,Q4979316,Maia,Portugal,Portugal,,,Portugal,Portugal,https://www.wikidata.org/wiki/Q4979316
-241641,Bernardo Silva,Q15521306,Lisbon,Portugal,Portugal,,,Portugal,Portugal,https://www.wikidata.org/wiki/Q15521306
-242631,Alex Iwobi,Q21091691,Lagos,Nigeria,Nigeria,,,Nigeria,Nigeria,https://www.wikidata.org/wiki/Q21091691
-243028,Jan Bednarek,Q16212492,Słupca,Poland,Poland,,,Poland,Poland,https://www.wikidata.org/wiki/Q16212492
-245056,Saša Lukić,Q19594166,Šabac,Serbia,Serbia,,,Yugoslavia (Republic),Serbia,https://www.wikidata.org/wiki/Q19594166
-245625,Alex Palmer,Q60733809,Kidderminster,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q60733809
-249089,Lewis Cook,Q17496370,York,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q17496370
-249126,Harry Winks,Q18638184,Hemel Hempstead,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q18638184
-249565,Youri Tielemans,Q14327453,Sint-Pieters-Leeuw,Belgium,Belgium,,,Belgium,Belgium,https://www.wikidata.org/wiki/Q14327453
-249994,José Sá,Q6294052,Braga,Portugal,Portugal,,,Portugal,Portugal,https://www.wikidata.org/wiki/Q6294052
-250426,Adam Armstrong,Q16023869,Newcastle upon Tyne,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q16023869
-250478,Matt Targett,Q18128628,Winchester,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q18128628
-251106,Enes Ünal,Q14637461,Osmangazi,Türkiye,Türkiye,,,Türkiye,Türkiye,https://www.wikidata.org/wiki/Q14637461
-253341,Rob Holding,Q21061767,Stalybridge,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q21061767
-253677,Tyrone Mings,Q16235643,Bath,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q16235643
-255731,Wes Burns,Q7983858,Cardiff,United Kingdom,United Kingdom,,,Wales,Wales,https://www.wikidata.org/wiki/Q7983858
-255788,Cameron Burgess,Q17496350,Aberdeen,United Kingdom,United Kingdom,,,Scotland,Australia,https://www.wikidata.org/wiki/Q17496350
-256178,Joe Gomez,Q17505113,Catford,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q17505113
-256977,Daniel Podence,Q5218462,Oeiras,Portugal,Portugal,,,Portugal,Portugal,https://www.wikidata.org/wiki/Q5218462
-258004,Rúben Dias,Q21621168,Amadora,Portugal,Portugal,,,Portugal,Portugal,https://www.wikidata.org/wiki/Q21621168
-258878,Tosin Adarabioyo,Q21620666,Paddington,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q21620666
-258889,Dominic Solanke,Q18336397,Reading,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q18336397
-258919,Dean Henderson,Q28059260,Whitehaven,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q28059260
-258923,Marcus Rashford,Q22951255,Manchester,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q22951255
-260827,Joachim Andersen,Q15943423,Frederiksberg,Denmark,Denmark,,,Denmark,Denmark,https://www.wikidata.org/wiki/Q15943423
-260841,Daniel Iversen,Q38776669,Gørding,Denmark,Denmark,,,Denmark,Denmark,https://www.wikidata.org/wiki/Q38776669
-262226,Timothy Castagne,Q18041089,Arlon,Belgium,Belgium,,,Belgium,Belgium,https://www.wikidata.org/wiki/Q18041089
-262300,Ryan Manning,Q28101945,Galway,Ireland,Ireland,,,Ireland,Ireland,https://www.wikidata.org/wiki/Q28101945
-262749,David Raya,Q19665907,Barcelona,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q19665907
-262980,Jefferson Lerma,Q16300824,El Cerrito,Colombia,Colombia,,,Colombia,Colombia,https://www.wikidata.org/wiki/Q16300824
-263236,Kevin Danso,Q28868192,Voitsberg,Austria,Austria,,,Austria,Austria,https://www.wikidata.org/wiki/Q28868192
-270171,Vitaly Janelt,Q26212017,Hamburg,Germany,Germany,,,Germany,Germany,https://www.wikidata.org/wiki/Q26212017
-272622,Issa Diop,Q21621180,Toulouse,France,France;Morocco,,,France,Morocco,https://www.wikidata.org/wiki/Q21621180
-272855,Paul Onuachu,Q15729123,Owerri,Nigeria,Nigeria,,,Nigeria,Nigeria,https://www.wikidata.org/wiki/Q15729123
-272999,Miguel Almirón,Q16145667,San Pablo,Paraguay,Paraguay,,,Paraguay,Paraguay,https://www.wikidata.org/wiki/Q16145667
-274839,Wilfred Ndidi,Q19587938,Lagos,Nigeria,Nigeria,,,Nigeria,Nigeria,https://www.wikidata.org/wiki/Q19587938
-277033,David Brooks,Q27909737,Warrington,United Kingdom,United Kingdom,,,England,Wales,https://www.wikidata.org/wiki/Q27909737
-279455,Harry Wilson,Q2476368,Wrexham,United Kingdom,United Kingdom,,,Wales,Wales,https://www.wikidata.org/wiki/Q2476368
-282429,Sergio Reguilón,Q24258610,Collado Villalba,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q24258610
-282823,Alfie Whiteman,Q94695648,Tottenham,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q94695648
-283628,Tomáš Souček,Q20860081,Havlíčkův Brod,Czech Republic,Czech Republic,,,Czech Republic,Czech Republic,https://www.wikidata.org/wiki/Q20860081
-284730,Manuel Akanji,Q19938984,Neftenbach,Switzerland,Nigeria;Switzerland,,,Switzerland,Switzerland,https://www.wikidata.org/wiki/Q19938984
-284857,Marc Cucurella,Q22082505,Alella,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q22082505
-286047,Guglielmo Vicario,Q44083681,Udine,Italy,Italy,,,Italy,Italy,https://www.wikidata.org/wiki/Q44083681
-288323,Marcus Harness,Q16245833,Coventry,United Kingdom,United Kingdom,,,England,Ireland,https://www.wikidata.org/wiki/Q16245833
-289592,Orel Mangala,Q26838752,Brussels metropolitan area,Belgium,Belgium,,,Belgium,Belgium,https://www.wikidata.org/wiki/Q26838752
-292139,Sammie Szmodics,Q16237035,Colchester,United Kingdom,United Kingdom,,,England,Ireland,https://www.wikidata.org/wiki/Q16237035
-292246,Hee-chan Hwang,Q18551518,Chuncheon,"Korea, South","Korea, South",,,"Korea, South","Korea, South",https://www.wikidata.org/wiki/Q18551518
-292808,Wout Faes,Q30014588,Mol,Belgium,Belgium,,,Belgium,Belgium,https://www.wikidata.org/wiki/Q30014588
-294057,James Maddison,Q17517177,Coventry,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q17517177
-295313,Taiwo Awoniyi,Q20932574,Ilorin,Nigeria,Nigeria,,,Nigeria,Nigeria,https://www.wikidata.org/wiki/Q20932574
-296622,Marco Asensio,Q16148978,Calvià,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q16148978
-29692,Lukasz Fabianski,Q40596,Kostrzyn nad Odrą,Poland,Poland,,,Poland,Poland,https://www.wikidata.org/wiki/Q40596
-29712,John Ruddy,Q247312,St Ives,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q247312
-300716,Kieran Tierney,Q19888012,Douglas,Isle of Man,United Kingdom,,,Isle of Man,Scotland,https://www.wikidata.org/wiki/Q19888012
-306024,Dominic Calvert-Lewin,Q19956709,Sheffield,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q19956709
-309400,Kai Havertz,Q27310755,Aachen,Germany,Germany,,,Germany,Germany,https://www.wikidata.org/wiki/Q27310755
-314353,Trent Alexander-Arnold,Q27569376,Liverpool,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q27569376
-314875,Jarrod Bowen,Q26704890,Leominster,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q26704890
-315969,Scott McTominay,Q29624459,Lancaster,United Kingdom,United Kingdom,,,England,Scotland,https://www.wikidata.org/wiki/Q29624459
-316125,Ben Chilwell,Q21621029,Milton Keynes,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q21621029
-316264,Martin Ødegaard,Q16902219,Drammen,Norway,Norway,Norway,,Norway,Norway,https://www.wikidata.org/wiki/Q16902219
-319859,Mathias Jensen,Q21264946,Jerslev,Denmark,Denmark,,,Denmark,Denmark,https://www.wikidata.org/wiki/Q21264946
-320411,Philip Billing,Q16727516,Copenhagen,Denmark,Denmark,,,Denmark,Denmark,https://www.wikidata.org/wiki/Q16727516
-321247,Emiliano Buendía,Q18637343,Mar del Plata,Argentina,Argentina,,,Argentina,Argentina,https://www.wikidata.org/wiki/Q18637343
-324223,James Bree,Q16887631,Wakefield,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q16887631
-324358,Ollie Watkins,Q16911979,Torquay,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q16911979
-326029,Donyell Malen,Q24084301,Wieringen,Netherlands,Netherlands,,,Netherlands,Netherlands,https://www.wikidata.org/wiki/Q24084301
-326031,Matthijs de Ligt,Q26259982,Leiderdorp,Netherlands,Netherlands,,,Netherlands,Netherlands,https://www.wikidata.org/wiki/Q26259982
-328658,Kristoffer Ajer,Q18157457,Rælingen,Norway,Norway,,,Norway,Norway,https://www.wikidata.org/wiki/Q18157457
-329145,Diego Carlos,Q15830968,Barra Bonita,Brazil,Brazil,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q15830968
-329813,João Virgínia,Q57315493,Faro,Portugal,Portugal,,,Portugal,Portugal,https://www.wikidata.org/wiki/Q57315493
-330659,Justin Kluivert,Q26934107,Zaandam,Netherlands,Netherlands,Netherlands,,Netherlands,Netherlands,https://www.wikidata.org/wiki/Q26934107
-331560,Takehiro Tomiyasu,Q21286402,Fukuoka,Japan,Japan,,,Japan,Japan,https://www.wikidata.org/wiki/Q21286402
-332705,Tyler Adams,Q19871581,Wappingers Falls,United States,United States,,,United States,United States,https://www.wikidata.org/wiki/Q19871581
-333014,Sander Berge,Q20675980,Bærum Municipality,Norway,Norway,,,Norway,Norway,https://www.wikidata.org/wiki/Q20675980
-333241,Joelinton,Q20047360,Aliança,Brazil,Brazil,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q20047360
-3333,James Milner,Q191136,Leeds,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q191136
-335721,Ben White,Q27839155,Poole,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q27839155
-336077,Altay Bayındır,Q57415806,Osmangazi,Türkiye,Türkiye,,,Türkiye,Türkiye,https://www.wikidata.org/wiki/Q57415806
-336367,Joe Lumley,Q17811744,Harlow,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q17811744
-338070,Konstantinos Tsimikas,Q22005877,Thessaloniki,Greece,Greece,,,Greece,Greece,https://www.wikidata.org/wiki/Q22005877
-338424,Mikel Merino,Q17612631,Pamplona,Spain,Shobra,Spain,,Spain,Spain,https://www.wikidata.org/wiki/Q17612631
-33873,Asmir Begovic,Q431368,Trebinje,Bosnia-Herzegovina,Bosnia-Herzegovina;Canada,,,Jugoslawien (SFR),Bosnia-Herzegovina,https://www.wikidata.org/wiki/Q431368
-339340,Tyrell Malacia,Q44845374,Rotterdam,Netherlands,Netherlands,,,Netherlands,Netherlands,https://www.wikidata.org/wiki/Q44845374
-339556,Rico Henry,Q18637460,Birmingham,United Kingdom,United Kingdom,,,England,Jamaica,https://www.wikidata.org/wiki/Q18637460
-340324,Eddie Nketiah,Q41259115,Lewisham,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q41259115
-340325,Reiss Nelson,Q35039261,Elephant and Castle,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q35039261
-340328,Stephy Mavididi,Q28748037,Derby,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q28748037
-340329,Joe Willock,Q40471152,London Borough of Waltham Forest,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q40471152
-340456,Noussair Mazraoui,Q26266244,Leiderdorp,Netherlands,Morocco;Netherlands,,,Netherlands,Morocco,https://www.wikidata.org/wiki/Q26266244
-340918,Caoimhín Kelleher,Q64627435,Cork,Ireland,Ireland,,,Ireland,Ireland,https://www.wikidata.org/wiki/Q64627435
-340950,Diogo Jota,Q19518278,Massarelos,Portugal,Portugal,,,Portugal,Portugal,https://www.wikidata.org/wiki/Q19518278
-341051,Kyle Walker-Peters,Q30128591,Edmonton,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q30128591
-341092,Federico Chiesa,Q26704703,Genoa,Italy,Italy,Italy,,Italy,Italy,https://www.wikidata.org/wiki/Q26704703
-34130,Tom Heaton,Q357912,Chester,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q357912
-341501,Hamza Choudhury,Q23771218,Loughborough,United Kingdom,Bangladesh;United Kingdom,,,England,Bangladesh,https://www.wikidata.org/wiki/Q23771218
-342046,Axel Tuanzebe,Q27019988,Bunia,DR Congo,DR Congo;United Kingdom,,,DR Congo,DR Congo,https://www.wikidata.org/wiki/Q27019988
-342385,Guido Rodríguez,Q18224850,Sáenz Peña,Argentina,Argentina,,,Argentina,Argentina,https://www.wikidata.org/wiki/Q18224850
-343475,Ben Godfrey,Q20829745,York,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q20829745
-344009,Nathan Broadhead,Q44963860,Bangor,United Kingdom,United Kingdom,,,Wales,Wales,https://www.wikidata.org/wiki/Q44963860
-344152,Odsonne Édouard,Q19963405,Kourou,France,France,,,French Guiana,France,https://www.wikidata.org/wiki/Q19963405
-344381,Christopher Nkunku,Q21693199,Lagny-sur-Marne,France,France,,,France,France,https://www.wikidata.org/wiki/Q21693199
-344605,Boubakary Soumaré,Q43369896,Noisy-le-Sec,France,France,,,France,France,https://www.wikidata.org/wiki/Q43369896
-346314,Trevoh Chalobah,Q36696865,Freetown,Sierra Leone,United Kingdom,,,Sierra Leone,England,https://www.wikidata.org/wiki/Q36696865
-346483,Mason Mount,Q38000669,Portsmouth,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q38000669
-346707,Sean Longstaff,Q28542599,North Shields,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q28542599
-348623,Mason Holgate,Q18921915,Doncaster,United Kingdom,United Kingdom,,,England,Jamaica,https://www.wikidata.org/wiki/Q18921915
-349066,Alexander Isak,Q23759917,Stockholm,Sweden,Sweden,,,Sweden,Sweden,https://www.wikidata.org/wiki/Q23759917
-349503,Conor Chaplin,Q18637246,Worthing,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q18637246
-349599,Pervis Estupiñán,Q20994068,Esmeraldas,Ecuador,Ecuador,,,Ecuador,Ecuador,https://www.wikidata.org/wiki/Q20994068
-349701,Antonee Robinson,Q35778151,Milton Keynes,United Kingdom,United Kingdom;United States,,,England,United States,https://www.wikidata.org/wiki/Q35778151
-351749,Kalvin Phillips,Q20641319,Leeds,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q20641319
-354362,Rodrigo Bentancur,Q18817134,Colonia del Sacramento,Uruguay,Uruguay,,,Uruguay,Uruguay,https://www.wikidata.org/wiki/Q18817134
-355915,Cristian Romero,Q28058687,Córdoba,Argentina,Argentina,,,Argentina,Argentina,https://www.wikidata.org/wiki/Q28058687
-356141,Daichi Kamada,Q20039495,Iyo,Japan,Japan,,,Japan,Japan,https://www.wikidata.org/wiki/Q20039495
-357119,Ibrahima Konaté,Q30301454,Paris,France,France,,,France,France,https://www.wikidata.org/wiki/Q30301454
-357147,Diogo Dalot,Q26255506,Braga,Portugal,Portugal,,,Portugal,Portugal,https://www.wikidata.org/wiki/Q26255506
-357565,Rodri,Q20994118,Madrid,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q20994118
-357658,Mark Travers,Q59913688,West Yorkshire,United Kingdom,Ireland,,,Ireland,Ireland,https://www.wikidata.org/wiki/Q59913688
-357662,Declan Rice,Q30007142,Kingston upon Thames,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q30007142
-361093,Sven Botman,Q56183905,Badhoevedorp,Netherlands,Netherlands,,,Netherlands,Netherlands,https://www.wikidata.org/wiki/Q56183905
-363205,Gabriel Jesus,Q19708656,São Paulo,Brazil,Brazil,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q19708656
-365172,Patson Daka,Q20810726,Kafue,Zambia,Zambia,,,Zambia,Zambia,https://www.wikidata.org/wiki/Q20810726
-369316,Ferdi Kadıoğlu,Q26719541,Arnhem,Netherlands,Canada;Netherlands;Türkiye,,,Netherlands,Türkiye,https://www.wikidata.org/wiki/Q26719541
-371021,Arijanet Murić,Q55956044,Schlieren,Switzerland,Kosovo;Montenegro;Switzerland,,,Switzerland,Kosovo,https://www.wikidata.org/wiki/Q55956044
-372246,Carlos Soler,Q26707913,Valencia,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q26707913
-375885,Ibrahim Sangaré,Q27832634,Koumassi,Cote d'Ivoire,Cote d'Ivoire,,,Cote d'Ivoire,Cote d'Ivoire,https://www.wikidata.org/wiki/Q27832634
-378710,Richarlison,Q20806743,Nova Venécia,Brazil,Brazil,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q20806743
-380350,Igor Julio,Q25983385,Bom Sucesso,Brazil,Brazil,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q25983385
-381469,Steven Benda,Q70276774,Stuttgart,Germany,Germany,,,Germany,Germany,https://www.wikidata.org/wiki/Q70276774
-384461,Jakub Moder,Q52044004,Szczecinek,Poland,Poland,,,Poland,Poland,https://www.wikidata.org/wiki/Q52044004
-385848,George Edmundson,Q21005715,Timperley,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q21005715
-386047,Axel Disasi,Q23887767,Gonesse,France,France,,,France,France,https://www.wikidata.org/wiki/Q23887767
-387626,Leon Bailey,Q20890178,Kingston,Jamaica,Jamaica,,,Jamaica,Jamaica,https://www.wikidata.org/wiki/Q20890178
-388165,Yoane Wissa,Q28101965,Épinay-sous-Sénart,France,France,,,France,DR Congo,https://www.wikidata.org/wiki/Q28101965
-391005,Mads Roerslev,Q29319616,Copenhagen,Denmark,Denmark,,,Denmark,Denmark,https://www.wikidata.org/wiki/Q29319616
-391065,Hamed Traoré,Q43559571,Abidjan,Cote d'Ivoire,Cote d'Ivoire,,,Cote d'Ivoire,Cote d'Ivoire,https://www.wikidata.org/wiki/Q43559571
-392591,Chiedozie Ogbene,Q51727160,Lagos,Nigeria,Ireland;Nigeria,,,Nigeria,Ireland,https://www.wikidata.org/wiki/Q51727160
-392757,Marc Guéhi,Q44737396,Abidjan,Cote d'Ivoire,United Kingdom,,,Cote d'Ivoire,England,https://www.wikidata.org/wiki/Q44737396
-392765,Emile Smith Rowe,Q55820249,Croydon,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q55820249
-392768,Callum Hudson-Odoi,Q42396622,Wandsworth,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q42396622
-392775,Ryan Sessegnon,Q26250297,Roehampton,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q26250297
-394327,Boubacar Kamara,Q29962926,Marseille,France,France;Senegal,,,France,France,https://www.wikidata.org/wiki/Q29962926
-397033,Sandro Tonali,Q43402334,Lodi,Italy,Italy,,,Italy,Italy,https://www.wikidata.org/wiki/Q43402334
-398065,Harvey Barnes,Q27974879,Burnley,United Kingdom,United Kingdom,United Kingdom,,England,England,https://www.wikidata.org/wiki/Q27974879
-399434,Marcus Tavernier,Q37996874,Leeds,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q37996874
-399776,Pau Torres,Q43384100,Vila-real,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q43384100
-400536,Mads Hermansen,Q65229910,Odense,Denmark,Denmark,,,Denmark,Denmark,https://www.wikidata.org/wiki/Q65229910
-401173,Jadon Sancho,Q30148558,Camberwell,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q30148558
-401320,Dara O'Shea,Q56331751,Dublin,Ireland,Ireland,,,Ireland,Ireland,https://www.wikidata.org/wiki/Q56331751
-401356,Edson Álvarez,Q27859514,Tlalnepantla,Mexico,Mexico,,,Mexico,Mexico,https://www.wikidata.org/wiki/Q27859514
-403151,Robert Sánchez,Q56043276,Cartagena,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q56043276
-404842,Vitaliy Mykolenko,Q37875995,Cherkasy,Ukraine,Ukraine,,,Ukraine,Ukraine,https://www.wikidata.org/wiki/Q37875995
-405385,Yukinari Sugawara,Q50073536,Toyokawa,Japan,Japan,,,Japan,Japan,https://www.wikidata.org/wiki/Q50073536
-406556,Tom McGill,Q98925668,Belleville,Canada,Canada;United Kingdom,,,Canada,Canada,https://www.wikidata.org/wiki/Q98925668
-406634,Matt O'Riley,Q35829599,London Borough of Hounslow,United Kingdom,United Kingdom,,,England,Denmark,https://www.wikidata.org/wiki/Q35829599
-406635,Phil Foden,Q30729096,Stockport,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q30729096
-406638,Oliver Skipp,Q55956041,Welwyn Garden City,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q55956041
-410225,Ismaïla Sarr,Q26924482,Saint-Louis,Senegal,Senegal,,,Senegal,Senegal,https://www.wikidata.org/wiki/Q26924482
-410425,Yves Bissouma,Q22683033,Bamako,Mali,Cote d'Ivoire;Mali,,,Cote d'Ivoire,Mali,https://www.wikidata.org/wiki/Q22683033
-413039,Bryan Mbeumo,Q49561427,Avallon,France,Cameroon;France,,,France,Cameroon,https://www.wikidata.org/wiki/Q49561427
-413220,James Justin,Q26251403,Luton,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q26251403
-413403,Ezri Konsa,Q27063854,Silvertown,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q27063854
-413507,Nikola Milenković,Q23887939,Belgrade,Serbia,Serbia,,,Yugoslavia (Republic),Serbia,https://www.wikidata.org/wiki/Q23887939
-414908,Marshall Munetsi,Q24007041,Bulawayo,Zimbabwe,Zimbabwe,,,Zimbabwe,Zimbabwe,https://www.wikidata.org/wiki/Q24007041
-415381,Mats Wieffer,Q58767078,Borne,Netherlands,Netherlands,,,Netherlands,Netherlands,https://www.wikidata.org/wiki/Q58767078
-415912,Konstantinos Mavropanos,Q47015833,Athens,Greece,Greece,,,Greece,Greece,https://www.wikidata.org/wiki/Q47015833
-417346,Jack Harrison,Q22087109,Stoke-on-Trent,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q22087109
-418560,Erling Haaland,Q28967995,Leeds,United Kingdom,Norway,Norway,,England,Norway,https://www.wikidata.org/wiki/Q28967995
-420002,Jean-Philippe Mateta,Q26964668,Sevran,France,France,,,France,France,https://www.wikidata.org/wiki/Q26964668
-420243,Jurriën Timber,Q53952196,Utrecht,Netherlands,Netherlands,,,Netherlands,Netherlands,https://www.wikidata.org/wiki/Q53952196
-420808,George Hirst,Q27914873,Sheffield,United Kingdom,United Kingdom,United Kingdom,,England,Scotland,https://www.wikidata.org/wiki/Q27914873
-421637,Frank Onyeka,Q56292818,Maiduguri,Nigeria,Nigeria,,,Nigeria,Nigeria,https://www.wikidata.org/wiki/Q56292818
-423744,Billy Gilmour,Q42847487,Irvine,United Kingdom,United Kingdom,,,Scotland,Scotland,https://www.wikidata.org/wiki/Q42847487
-424015,Nathan Patterson,Q83264648,Glasgow,United Kingdom,United Kingdom,,,Scotland,Scotland,https://www.wikidata.org/wiki/Q83264648
-42412,Jonny Evans,Q29495,Belfast,United Kingdom,Ireland;United Kingdom,,,Northern Ireland,Northern Ireland,https://www.wikidata.org/wiki/Q29495
-425306,Matt Turner,Q24663885,Park Ridge,United States,Lithuania;United States,,,United States,United States,https://www.wikidata.org/wiki/Q24663885
-425334,Matty Cash,Q23041943,Slough,United Kingdom,Poland;United Kingdom,United Kingdom,,England,Poland,https://www.wikidata.org/wiki/Q23041943
-425902,Ryan Yates,Q28794002,Nottingham,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q28794002
-425918,Jakub Kiwior,Q61744153,Tychy,Poland,Poland,,,Poland,Poland,https://www.wikidata.org/wiki/Q61744153
-426192,Ben Brereton Díaz,Q28606351,Stoke-on-Trent,United Kingdom,Chile;United Kingdom,,,England,Chile,https://www.wikidata.org/wiki/Q28606351
-427568,Aaron Ramsdale,Q27967807,Stoke-on-Trent,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q27967807
-428016,Brandon Austin,Q107316392,Hemel Hempstead,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q107316392
-429014,Morgan Gibbs-White,Q28147578,Stafford,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q28147578
-429983,Jørgen Strand Larsen,Q28933132,Halden,Norway,Norway,,,Norway,Norway,https://www.wikidata.org/wiki/Q28933132
-430310,Andrew Irving,Q47510489,Edinburgh,United Kingdom,United Kingdom,,,Scotland,Scotland,https://www.wikidata.org/wiki/Q47510489
-431755,Dejan Kulusevski,Q59914139,Spånga-Kista församling,Sweden,North Macedonia;Sweden,,,Sweden,Sweden,https://www.wikidata.org/wiki/Q59914139
-433177,Bukayo Saka,Q59306386,Ealing,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q59306386
-433183,Tommy Doyle,Q72922239,Manchester,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q72922239
-433188,Curtis Jones,Q59913917,Liverpool,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q59913917
-434224,Maxence Lacroix,Q60286976,Villeneuve-Saint-Georges,France,France,,,France,France,https://www.wikidata.org/wiki/Q60286976
-434675,Cody Gakpo,Q28801927,Eindhoven,Netherlands,Netherlands,,,Netherlands,Netherlands,https://www.wikidata.org/wiki/Q28801927
-43530,Adam Lallana,Q59719,St Albans,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q59719
-435338,Gabriel,Q25175970,Medellín,Colombia,Brazil,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q25175970
-435648,Joshua Zirkzee,Q65675442,Schiedam,Netherlands,Netherlands,,,Netherlands,Netherlands,https://www.wikidata.org/wiki/Q65675442
-438001,Santiago Bueno,Q25367692,Montevideo,Uruguay,Uruguay,,,Uruguay,Uruguay,https://www.wikidata.org/wiki/Q25367692
-442248,Ethan Pinnock,Q36999329,London,United Kingdom,United Kingdom,,,England,Jamaica,https://www.wikidata.org/wiki/Q36999329
-444211,Will Smallbone,Q80952616,Basingstoke,United Kingdom,United Kingdom,,,England,Ireland,https://www.wikidata.org/wiki/Q80952616
-444523,Lucas Paquetá,Q30089624,Rio de Janeiro,Brazil,Brazil,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q30089624
-445939,Omar Marmoush,Q28065104,Cairo,Egypt,Egypt,,,Egypt,Egypt,https://www.wikidata.org/wiki/Q28065104
-447995,Ross Stewart,Q47126518,Irvine,United Kingdom,United Kingdom,,,Scotland,Scotland,https://www.wikidata.org/wiki/Q47126518
-450050,Jean-Ricner Bellegarde,Q26251607,Colombes,France,France;Haiti,,,France,Haiti,https://www.wikidata.org/wiki/Q26251607
-451276,Dominik Szoboszlai,Q30134278,Székesfehérvár,Austria–Hungary;First Hungarian Republic;Hungarian People's Republic;Hungarian Soviet Republic;Hungary;Kingdom of Hungary;Kingdom of Hungary (1000–1301);Ottoman Empire;Principality of Hungary;Provisional Goverment of the Republic of Hungary;Second Hungarian Republic,Hungary,Hungary,,Hungary,Hungary,https://www.wikidata.org/wiki/Q30134278
-45494,Wayne Hennessey,Q138839,Bangor,United Kingdom,United Kingdom,,,Wales,Wales,https://www.wikidata.org/wiki/Q138839
-458178,Jack Taylor,Q27915090,Hammersmith,United Kingdom,Ireland;United Kingdom,,,England,Ireland,https://www.wikidata.org/wiki/Q27915090
-461833,Caleb Okoli,Q99519583,Vicenza,Italy,Italy,,,Italy,Italy,https://www.wikidata.org/wiki/Q99519583
-461883,Calvin Bassey,Q97059010,Aosta,Italy,Nigeria,,,Italy,Nigeria,https://www.wikidata.org/wiki/Q97059010
-462250,João Félix,Q27049064,Viseu,Portugal,Portugal,,,Portugal,Portugal,https://www.wikidata.org/wiki/Q27049064
-463603,Benoît Badiashile,Q57704058,Limoges,France,France,,,France,France,https://www.wikidata.org/wiki/Q57704058
-466805,Nico González,Q106625792,A Coruña,Spain,Spain,Spain,,Spain,Spain,https://www.wikidata.org/wiki/Q106625792
-467563,Armel Bella-Kotchap,Q63364037,Paris,France,Cameroon;France;Germany,Cameroon,,France,Germany,https://www.wikidata.org/wiki/Q63364037
-468002,Ben Johnson,Q61906182,London Borough of Waltham Forest,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q61906182
-468066,Jens Cajuste,Q42393774,Gothenburg,Sweden,Sweden,,,Sweden,Sweden,https://www.wikidata.org/wiki/Q42393774
-468198,Joe Aribo,Q27469960,Camberwell,United Kingdom,Nigeria;United Kingdom,,,England,Nigeria,https://www.wikidata.org/wiki/Q27469960
-469050,Nathan Collins,Q63067287,Leixlip,Ireland,Ireland,,,Ireland,Ireland,https://www.wikidata.org/wiki/Q63067287
-469781,Marcos Senesi,Q23413053,Concordia,Argentina,Argentina,,,Argentina,Argentina,https://www.wikidata.org/wiki/Q23413053
-470596,Paris Maghoma,Q113359203,Enfield,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q113359203
-470607,Brennan Johnson,Q66108160,Nottingham,United Kingdom,United Kingdom,Jamaica;United Kingdom,,England,Wales,https://www.wikidata.org/wiki/Q66108160
+1000136,Gorka Rivera,Q121767983,Leganés,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q121767983
+1000626,Enric García,,,,,,,,Spain,
+1000630,Pablo López,,,,,,,Spain,Spain,
+100131,William Carvalho,Q304416,Luanda,Q916,Portugal;Q916,,,Angola,Portugal,https://www.wikidata.org/wiki/Q304416
+1009766,David Otorbi,Q124209496,Valencia,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q124209496
+1018563,Marc Aznar,Q140033172,Barcelona,Spain,,,,Spain,Spain,https://www.wikidata.org/wiki/Q140033172
+1018920,Marc Bernal,Q121982284,Berga,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q121982284
+1018938,Jon Martín,Q118876123,Lasarte-Oria,Spain,Spain,Spain,,Spain,Spain,https://www.wikidata.org/wiki/Q118876123
+102423,Leandro Cabrera,Q2299030,Montevideo,Uruguay,Uruguay,,,Uruguay,Uruguay,https://www.wikidata.org/wiki/Q2299030
+1025582,Juan Arango,,,,,,,Spain,Venezuela,
+1030425,Thiago Ojeda,Q113825861,Buenos Aires,Argentina,Argentina,,,Argentina,Argentina,https://www.wikidata.org/wiki/Q113825861
+1032280,Oso,Q123709305,Torrevieja,Spain,Argentina;Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q123709305
+1033005,Coba da Costa,Q129167815,La Mojonera,Spain,Spain,,,Spain,Guinea-Bissau,https://www.wikidata.org/wiki/Q129167815
+1034853,Nobel Mendy,Q116053269,Guédiawaye,Senegal,France,,,Senegal,Senegal,https://www.wikidata.org/wiki/Q116053269
+1036451,Álvaro Killane,,,,,,,Spain,Argentina,
+1038512,Asier Osambela,Q122417337,Subiza,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q122417337
+1038950,Karl Etta Eyong,Q124432224,Douala,Cameroon,Cameroon,,,Cameroon,Cameroon,https://www.wikidata.org/wiki/Q124432224
+1050120,Guille Fernández,Q123053457,Rubí,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q123053457
+1054429,Carlos Guirao,Q131322212,Madrid,Spain,Spain,,,,Spain,https://www.wikidata.org/wiki/Q131322212
+1054909,Pablo Busto,Q124296389,Dos Hermanas,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q124296389
+1054933,Daouda Doumbia,Q136562634,Bamako,Mali,,,,Mali,Mali,https://www.wikidata.org/wiki/Q136562634
+1054934,Maroan Sannadi,Q123439972,Vitoria-Gasteiz,Spain,Morocco,,,Spain,Morocco,https://www.wikidata.org/wiki/Q123439972
+1055220,Fran González,Q122724434,León,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q122724434
+1055833,Alvin Abajas,Q130604381,Madrid,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q130604381
+1055860,Iñaki Rupérez,Q124623840,Ansoáin-Antsoain,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q124623840
+1056966,Peio Canales,Q123825008,Barrika,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q123825008
+1056971,Aingeru Olabarrieta,Q121364134,Luiaondo,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q121364134
+1060454,Omar Janneh,Q128215400,Lleida,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q128215400
+1060821,José Luis Català,,,,,,,Spain,Spain,
+1060845,Ismael Santana,,,,,,,Spain,Spain,
+1061260,Iago Parente,Q134458687,Valladolid,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q134458687
+1061277,Germán García,,,,,,,Spain,Spain,
+1061281,Carlos Reina,,,,,,,Spain,Spain,
+1061282,Assane Diao,Q120509822,Ndangane,Senegal,Senegal;Spain,,,Senegal,Senegal,https://www.wikidata.org/wiki/Q120509822
+1061283,Mateo Flores,Q130569371,Valencina de la Concepción,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q130569371
+1061336,Pau Navarro,Q123644021,La Vilavella,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q123644021
+1061650,Lucas García,,,,,,,Spain,Spain,
+1061656,Iker Almena,Q129176573,L'Hospitalet de Llobregat,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q129176573
+1061660,Selvi Clua,Q121767992,El Pinell de Brai,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q121767992
+1061665,Jastin Garcia,Q124827208,Lleida,Spain,Spain,,,Spain,Portugal,https://www.wikidata.org/wiki/Q124827208
+1062525,Álex Serradell,,,,,,,Spain,Spain,
+1063553,Pau Cabanes,Q126019651,Burriana,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q126019651
+1063574,Jan Salas,Q132017343,Sabadell,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q132017343
+1063990,Grégoire Swiderski,Q127868977,Bruges,France,,,,France,Canada,https://www.wikidata.org/wiki/Q127868977
+1064391,Egoitz Muñoz,Q123467183,Vitoria-Gasteiz,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q123467183
+1064395,Valentino Raca,,,,,,,Spain,Spain,
+1064471,Fer López,Q127962282,Madrid,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q127962282
+1064644,Miguel Benedi,,,,,,,Spain,Spain,
+1064871,Joaquín Panichelli,Q118177624,Córdoba,Argentina,Argentina,,,Argentina,Argentina,https://www.wikidata.org/wiki/Q118177624
+1065256,Adrián Rosell,,,,,,,Spain,Spain,
+1065441,Carlos Lumbreras,Q123943372,Sarriguren,Spain,,,,Spain,Spain,https://www.wikidata.org/wiki/Q123943372
+1065442,Iñigo Arguibide,Q124659098,Huarte,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q124659098
+1066206,Toni Fernández,Q128214524,Rubí,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q128214524
+1076815,Javi Rodríguez,Q123352800,Poio,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q123352800
+1079049,Saliou Mandiang,,,,,,,Spain,Senegal,
+108390,Thibaut Courtois,Q73360,Bree,Belgium,Belgium,Belgium,,Belgium,Belgium,https://www.wikidata.org/wiki/Q73360
+1108203,Min-su Kim,Q130945629,Gwangju,"Korea, South","Korea, South",,,"Korea, South","Korea, South",https://www.wikidata.org/wiki/Q130945629
+111508,Allan Nyom,Q2705713,Neuilly-sur-Seine,France,Cameroon;France,,,France,Cameroon,https://www.wikidata.org/wiki/Q2705713
+111961,Suso,Q247708,Cádiz,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q247708
+1120228,Endika Buján,Q121294885,Barakaldo,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q121294885
+1121298,Juma Bah,Q130457678,Freetown,Sierra Leone,Sierra Leone,,,Sierra Leone,Sierra Leone,https://www.wikidata.org/wiki/Q130457678
+1123335,Hamza Bellari,Q140467412,Nador,Morocco,,,,Morocco,Morocco,https://www.wikidata.org/wiki/Q140467412
+1124005,Christantus Uche,Q125131571,Owerri,Nigeria,Nigeria,,,Nigeria,Nigeria,https://www.wikidata.org/wiki/Q125131571
+112515,Marcos Alonso,Q442838,Madrid,Spain,Spain,Spain,,Spain,Spain,https://www.wikidata.org/wiki/Q442838
+1129175,Raúl Martínez,,,,,,,Spain,Spain,
+1130318,Djordjije Medenica,,,,,,,,Czech Republic,
+1134878,Diego Martín,Q134538923,Los Llanos de Aridane,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q134538923
+1135452,Jorge Benito,,,,,,,,Spain,
+1135665,Aleksandar Andreev,,,,,,,Bulgaria,Bulgaria,
+1141128,Llorenç Serred,,,,,,,Spain,Spain,
+1146029,Juanma Herzog,Q124209495,Santa Cruz de Tenerife,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q124209495
+1146039,Elías Romero,Q141106382,Almería,Spain,,,,Spain,Spain,https://www.wikidata.org/wiki/Q141106382
+115333,Juanpe,Q6300761,Las Palmas,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q6300761
+1158985,Gerónimo Spina,Q125119223,La Plata,Argentina,Argentina,,,Argentina,Argentina,https://www.wikidata.org/wiki/Q125119223
+1164331,Ismael Bekhoucha,Q131820551,Madrid,Spain,Spain,,,Spain,Morocco,https://www.wikidata.org/wiki/Q131820551
+1169436,Vladyslav Krapyvtsov,Q132181636,Kharkiv,Ukraine,Ukraine,,,Ukraine,Ukraine,https://www.wikidata.org/wiki/Q132181636
+1176519,Adrián Arnu,Q125930117,Palencia,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q125930117
+1176520,Mario Rivas,Q132307825,Seville,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q132307825
+1178721,Rafel Bauzà,Q125930120,Sant Llorenç des Cardassar,Spain,,,,Spain,Spain,https://www.wikidata.org/wiki/Q125930120
+1179293,Sergio Ruiz,,,,,,,Spain,Spain,
+1186245,Víctor Valdepeñas,Q133818258,Madrid,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q133818258
+1189292,Ander Izagirre,Q130355668,Amorebieta-Etxano,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q130355668
+118997,Aitor Fernández,Q3754541,Arrasate/Mondragón,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q3754541
+1190411,Jesús Rodríguez,Q128809546,Alcalá de Guadaíra,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q128809546
+1200328,Lucas Núñez,Q140762523,Alicante,Spain,,,,Spain,Spain,https://www.wikidata.org/wiki/Q140762523
+120095,José Campaña,Q2406998,Seville,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q2406998
+1201530,Alex Marchal,Q131295708,Gorraiz,Spain,Spain,Spain,,Spain,Spain,https://www.wikidata.org/wiki/Q131295708
+1204959,Roger Hinojo,Q134285398,Sallent,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q134285398
+120705,Juan Carlos,Q6299319,Guadalajara,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q6299319
+1208520,Diego Aguado,Q131416396,Madrid,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q131416396
+1210422,Aboubacar Bassinga,Q124179501,Abidjan,Cote d'Ivoire,Cote d'Ivoire,,,,Cote d'Ivoire,https://www.wikidata.org/wiki/Q124179501
+121483,Jan Oblak,Q2058682,Kranj,Slovenia,Slovenia,,,Slovenia,Slovenia,https://www.wikidata.org/wiki/Q2058682
+1216529,Guillem Trilla,,,,,,,,Spain,
+1225038,Manu González,Q140602712,Isla Mayor,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q140602712
+12282,Daley Blind,Q128912,Amsterdam,Netherlands,Netherlands,Netherlands,,Netherlands,Netherlands,https://www.wikidata.org/wiki/Q128912
+1230201,Sixtus Ogbuehi,,,,,,,Nigeria,Nigeria,
+1249340,Alassane Diatta,Q137925729,Diouloulou,Senegal,Senegal,,,Senegal,Senegal,https://www.wikidata.org/wiki/Q137925729
+1255616,Alberto Risco,Q125661552,Córdoba,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q125661552
+125781,Antoine Griezmann,Q455462,Mâcon,France,France,,,France,France,https://www.wikidata.org/wiki/Q455462
+1258838,José Ángel López,,,,,,,Spain,Spain,
+126719,Juan Bernat,Q19367,Cullera,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q19367
+126737,Juanmi,Q649788,Coín,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q649788
+126751,Iñigo Ruiz de Galarreta,Q3751255,Eibar,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q3751255
+127048,Cédric Bakambu,Q932982,Vitry-sur-Seine,France,DR Congo;France,,,France,DR Congo,https://www.wikidata.org/wiki/Q932982
+1271065,Valentín Pezzolesi,Q131396231,Tenerife,Spain,Argentina;Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q131396231
+127108,Florian Lejeune,Q2070240,Paris,France,France,,,France,France,https://www.wikidata.org/wiki/Q2070240
+129444,David López,Q3531728,Barcelona,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q3531728
+1296876,Marc Domènech,Q130214634,Llucmajor,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q130214634
+1298885,Diego Ferrer,,,,,,,,Spain,
+1305564,Jean Ives Valou,Q140460486,Abidjan,Cote d'Ivoire,,,,Cote d'Ivoire,Cote d'Ivoire,https://www.wikidata.org/wiki/Q140460486
+1305792,Álvaro García Pascual,,,,,,,Spain,Spain,
+1310075,Victor Puig,,,,,,,Spain,Spain,
+1319440,Jordi Danso,,,,,,,Spain,The Gambia,
+1319442,Pau Funallet,,,,,,,,Spain,
+1322790,Adrián Molina,Q140602711,,,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q140602711
+1337084,Papa Ba,,,,,,,Senegal,Senegal,
+1338488,Suleiman El Haddadi,Q137216361,El Escorial,Spain,,,,Spain,Morocco,https://www.wikidata.org/wiki/Q137216361
+1338984,Sergio Viera,Q134513269,Los Realejos,Spain,Spain,,,,Spain,https://www.wikidata.org/wiki/Q134513269
+135492,Youssouf Sabaly,Q13882431,Le Chesnay,France,France;Senegal,,,France,Senegal,https://www.wikidata.org/wiki/Q13882431
+1360962,Martín Cuéllar,Q134339131,A Coruña,Spain,Spain;Venezuela,,,Spain,Spain,https://www.wikidata.org/wiki/Q134339131
+1361456,Israel Mora,,,,,,,,Spain,
+1365799,Arturo Rodríguez,Q134578187,Mataró,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q134578187
+1367276,Ibrahim Alani,Q134463020,Lagos,Nigeria,Nigeria,,,Nigeria,Nigeria,https://www.wikidata.org/wiki/Q134463020
+1384902,Sergio Lozano,,,,,,,Spain,Spain,
+138927,Daniel Carvajal,Q127452,Leganés,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q127452
+1390649,Yan Diomande,Q133698867,Abidjan,Cote d'Ivoire,Cote d'Ivoire,,,Cote d'Ivoire,Cote d'Ivoire,https://www.wikidata.org/wiki/Q133698867
+139435,Dani Rodríguez,Q12386939,Betanzos,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q12386939
+1411351,Josito González,Q134578149,Caracas,Venezuela,Venezuela,,,,Venezuela,https://www.wikidata.org/wiki/Q134578149
+142021,Sergi Darder,Q6125267,Artà,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q6125267
+142031,Omar Mascarell,Q7089760,Santa Cruz de Tenerife,Spain,Equatorial Guinea;Spain,,,Spain,Equatorial Guinea,https://www.wikidata.org/wiki/Q7089760
+143559,Matija Nastasić,Q455787,Valjevo,Serbia,Serbia,,,Yugoslavia (Republic),Serbia,https://www.wikidata.org/wiki/Q455787
+146227,Jasper Cillessen,Q128719,Nijmegen,Netherlands,Netherlands,,,Netherlands,Netherlands,https://www.wikidata.org/wiki/Q128719
+148928,Saúl Ñíguez,Q912172,Q10509,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q912172
+15452,Raúl Albiol,Q4599,Vilamarxant,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q4599
+158863,Iñigo Martínez,Q1028020,Ondarroa,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q1028020
+15956,Jesús Navas,Q185093,Los Palacios y Villafranca,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q185093
+162029,Javier Manquillo,Q3163157,Madrid,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q3163157
+162038,Raúl de Tomás,Q641387,Madrid,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q641387
+165007,Denis Suárez,Q2092171,Salceda de Caselas,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q2092171
+165467,Stole Dimitrievski,Q3973800,Kumanovo,North Macedonia,North Macedonia,,,North Macedonia,North Macedonia,https://www.wikidata.org/wiki/Q3973800
+166677,Brian Oliván,Q18045246,Barcelona,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q18045246
+166683,Mamadou Sylla,Q19968695,Kédougou,Senegal,Senegal;Spain,,,Senegal,Senegal,https://www.wikidata.org/wiki/Q19968695
+167721,Chimy Ávila,Q19949691,Rosario,Argentina,Argentina,,,Argentina,Argentina,https://www.wikidata.org/wiki/Q19949691
+169497,Juan Cruz,Q6299546,Madrid,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q6299546
+170472,Dimitri Foulquier,Q376902,Sarcelles,France,France,,,France,Guadeloupe,https://www.wikidata.org/wiki/Q376902
+172015,Fernando Pacheco,Q13418257,Badajoz,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q13418257
+175449,Moi Gómez,Q3884280,Rojales,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q3884280
+177452,Abdón Prats,Q4666349,Artà,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q4666349
+177467,Gerard Moreno,Q5550103,Santa Perpètua de Mogoda,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q5550103
+177847,Adnan Januzaj,Q14558450,Brussels,Belgium,Belgium,,,Belgium,Belgium,https://www.wikidata.org/wiki/Q14558450
+181375,Sébastien Haller,Q7665927,Ris-Orangis,France,France,,,France,Cote d'Ivoire,https://www.wikidata.org/wiki/Q7665927
+182904,Clément Lenglet,Q16236859,Beauvais,France,France,,,France,France,https://www.wikidata.org/wiki/Q16236859
+188888,Sheraldo Becker,Q16069260,Amsterdam,Netherlands,Netherlands;Suriname,,,Netherlands,Suriname,https://www.wikidata.org/wiki/Q16069260
+189441,Lucas Ocampos,Q194579,Quilmes,Argentina,Pendejo,,,Argentina,Argentina,https://www.wikidata.org/wiki/Q194579
+191217,Héctor Bellerín,Q14947422,Barcelona,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q14947422
+192009,Unai López,Q17627796,Errenteria,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q17627796
+195488,Paulo Gazzaniga,Q93578,Murphy,Argentina,Argentina,,,Argentina,Argentina,https://www.wikidata.org/wiki/Q93578
+195736,Florian Grillitsch,Q20752635,Neunkirchen,Austria,Austria,,,Austria,Austria,https://www.wikidata.org/wiki/Q20752635
+196948,Andreas Christensen,Q16063229,Lillerød,Denmark,Denmark,,,Denmark,Denmark,https://www.wikidata.org/wiki/Q16063229
+197122,Unai García,Q16234581,Esquíroz,Spain,,,,Spain,Spain,https://www.wikidata.org/wiki/Q16234581
+199369,Sandro Ramírez,Q18112619,Las Palmas,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q18112619
+203496,Nabil Fekir,Q14778629,Lyon,France,France,,,France,France,https://www.wikidata.org/wiki/Q14778629
+204072,Henrique Silva,Q14757828,Rio de Janeiro,Brazil,Brazil,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q14757828
+205562,Thomas Lemar,Q15081905,Baie-Mahault,France,France,,,Guadeloupe,France,https://www.wikidata.org/wiki/Q15081905
+211251,Darwin Machís,Q2758078,Tucupita,Venezuela,Venezuela,,,Venezuela,Venezuela,https://www.wikidata.org/wiki/Q2758078
+212723,Djibril Sow,Q27995699,Zurich,Switzerland,Switzerland,,,Switzerland,Switzerland,https://www.wikidata.org/wiki/Q27995699
+212862,Álex Remiro,Q20492591,Cascante,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q20492591
+213260,Rubén García,Q1438885,Valencia,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q1438885
+213670,Lucas Torró,Q15494540,Cocentaina,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q15494540
+215099,Daley Sinkgraven,Q16014629,Assen,Netherlands,Netherlands,,,Netherlands,Netherlands,https://www.wikidata.org/wiki/Q16014629
+216870,Nacho Vidal,Q37186853,El Campello,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q37186853
+221150,Dakonam Djené,Q3467456,Durum Town,Togo,Togo,,,Togo,Togo,https://www.wikidata.org/wiki/Q3467456
+221311,Iván Sánchez,Q18637500,Campillo de Arenas,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q18637500
+221316,Lucas Vázquez,Q5981954,Curtis,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q5981954
+221322,José Gayà,Q15396247,Pedreguer,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q15396247
+223725,Munir El Haddadi,Q15963931,El Escorial,Spain,Morocco,,,Spain,Morocco,https://www.wikidata.org/wiki/Q15963931
+225593,Pere Milla,Q19664487,Lleida,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q19664487
+226012,David Soria,Q22166596,Madrid,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q22166596
+226261,César de la Hoz,Q5202656,Orejo,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q5202656
+227805,Jaume Doménech,Q18222883,Almenara,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q18222883
+227961,Jaime Mata,Q17000055,Madrid,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q17000055
+229804,Aritz Elustondo,Q16516257,San Sebastián,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q16516257
+234811,Rui Silva,Q16236537,Águas Santas,Portugal,Portugal,,,Portugal,Portugal,https://www.wikidata.org/wiki/Q16236537
+237499,Aleksandar Sedlar,Q21004915,Novi Sad,Serbia,Serbia,,,Jugoslawien (SFR),Serbia,https://www.wikidata.org/wiki/Q21004915
+238407,Alexander Sørloth,Q13784739,Trondheim,Norway,Norway,Norway,,Norway,Norway,https://www.wikidata.org/wiki/Q13784739
+238868,Rubén Peña,Q7376517,Ávila,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q7376517
+240692,Reinildo Mandava,Q24451748,Beira,Mozambique,Mozambique,,,Mozambique,Mozambique,https://www.wikidata.org/wiki/Q24451748
+242359,Juan Musso,Q5951550,San Nicolás de los Arroyos,Argentina,Argentina;Italy,,,Argentina,Argentina,https://www.wikidata.org/wiki/Q5951550
+243760,Álex Muñoz,Q8076647,Alicante,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q8076647
+245744,Takuma Asano,Q11557367,Komono,Japan,Japan,,,Japan,Japan,https://www.wikidata.org/wiki/Q11557367
+246204,Salvi Sánchez,Q23668318,Sanlúcar de Barrameda,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q23668318
+246291,Diego Llorente,Q13382434,Madrid,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q13382434
+246968,Ayoze Pérez,Q15427728,Santa Cruz de Tenerife,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q15427728
+248738,Sergio Herrera,Q24279005,Miranda de Ebro,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q24279005
+249513,Diego Rico,Q15696580,Burgos,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q15696580
+250845,José María Giménez,Q13634114,Toledo,Uruguay,Uruguay,,,Uruguay,Uruguay,https://www.wikidata.org/wiki/Q13634114
+251845,Sergi Canós,Q20977918,Nules,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q20977918
+251876,Pablo Maffeo,Q22694710,Sant Joan Despí,Spain,Spain,,,Spain,Argentina,https://www.wikidata.org/wiki/Q22694710
+251892,Juan Soriano,Q26704640,Benacazón,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q26704640
+251896,Jesús Vallejo,Q17987582,Zaragoza,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q17987582
+251897,Asier Villalibre,Q20492762,Guernica,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q20492762
+255488,Yeray Álvarez,Q20492429,Barakaldo,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q20492429
+255501,Iñigo Lekue,Q20492322,Bilbao,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q20492322
+255508,Iñaki Williams,Q18608497,Bilbao,Spain,Ghana;Spain,,,Spain,Ghana,https://www.wikidata.org/wiki/Q18608497
+255901,Rodrigo De Paul,Q6110670,Sarandí,Argentina,Argentina;Italy,,,Argentina,Argentina,https://www.wikidata.org/wiki/Q6110670
+255906,Scott McKenna,Q24084667,Kirriemuir,United Kingdom,United Kingdom,,,Scotland,Scotland,https://www.wikidata.org/wiki/Q24084667
+256267,Vedat Muriqi,Q15620192,Prizren,Kosovo,Albania;Kosovo;Türkiye,,,Yugoslavia (Republic),Kosovo,https://www.wikidata.org/wiki/Q15620192
+256429,Sergi Guardiola,Q20949568,Manacor,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q20949568
+257062,Álvaro García,Q14777639,Utrera,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q14777639
+257376,Domingos Duarte,Q18205836,Cascais,Portugal,Portugal,,,Portugal,Portugal,https://www.wikidata.org/wiki/Q18205836
+258987,Carl Starfelt,Q16633442,Stockholm,Sweden,Sweden,,,Sweden,Sweden,https://www.wikidata.org/wiki/Q16633442
+262396,Unai Simón,Q23908113,Vitoria-Gasteiz,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q23908113
+262939,Johan Mojica,Q5932872,Cali,Colombia,Colombia,,,Colombia,Colombia,https://www.wikidata.org/wiki/Q5932872
+263727,Joan Jordán,Q17712747,Regencós,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q17712747
+264372,Viktor Tsygankov,Q26267167,Nahariya,Israel,Ukraine,Soviet Union;Ukraine,,Israel,Ukraine,https://www.wikidata.org/wiki/Q26267167
+266807,Ángel Correa,Q10855654,Rosario,Argentina,Argentina,,,Argentina,Argentina,https://www.wikidata.org/wiki/Q10855654
+268670,Gerard Gumbau,Q17593940,Campllong,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q17593940
+271021,Stoichkov,Q55640530,San Roque,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q55640530
+271455,Mihailo Ristic,Q18127546,Bijeljina,Bosnia-Herzegovina,Serbia,,,Bosnia-Herzegovina,Serbia,https://www.wikidata.org/wiki/Q18127546
+27493,Iván Cuéllar,Q2001591,Mérida,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q2001591
+275218,Augusto Batalla,Q17622000,Hurlingham,Argentina,Argentina,,,Argentina,Argentina,https://www.wikidata.org/wiki/Q17622000
+277137,Renato Tapia,Q5478192,Lima,Peru,Peru,,,Peru,Peru,https://www.wikidata.org/wiki/Q5478192
+277384,Martin Valjent,Q14806392,Dubnica nad Váhom,Slovakia,Slovakia,,,Slovakia,Slovakia,https://www.wikidata.org/wiki/Q14806392
+278296,Antonio Raíllo,Q21039370,Córdoba,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q21039370
+278359,Borja Iglesias,Q18719485,Santiago de Compostela,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q18719485
+278837,Luis Rioja,Q56223387,Las Cabezas de San Juan,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q56223387
+27992,Luka Modrić,Q483837,Zadar,Croatia,Croatia,,,Jugoslawien (SFR),Croatia,https://www.wikidata.org/wiki/Q483837
+280730,Álvaro Odriozola,Q19948076,San Sebastián,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q19948076
+281404,Kenedy,Q14755604,Santa Rita do Sapucaí,Brazil,Brazil,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q14755604
+281989,Luis Milla,Q47477260,Madrid,Spain,Spain,Spain,,Spain,Spain,https://www.wikidata.org/wiki/Q47477260
+282411,Marcos Llorente,Q21130285,Barcelona,Spain,Spain,Spain,,Spain,Spain,https://www.wikidata.org/wiki/Q21130285
+282421,Javi Muñoz,Q18654709,Parla,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q18654709
+282672,Benito Ramírez,Q28474402,La Aldea de San Nicolás,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q28474402
+282700,Enric Franquesa,Q66685099,Sant Cugat del Vallès,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q66685099
+282810,Carles Pérez,Q22082452,Granollers,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q22082452
+283170,Iñaki Peña,Q77237821,Alicante,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q77237821
+284854,Carles Aleñá,Q21546191,Mataró,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q21546191
+284884,Óscar Rodríguez,Q27825594,Talavera de la Reina,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q27825594
+286384,Eric Bailly,Q18637352,Bingerville,Cote d'Ivoire,Cote d'Ivoire,,,Cote d'Ivoire,Cote d'Ivoire,https://www.wikidata.org/wiki/Q18637352
+286415,Pau López,Q17466615,Sant Aniol de Finestres,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q17466615
+288255,Donny van de Beek,Q19059840,Nijkerkerveen,Netherlands,Netherlands,,,Netherlands,Netherlands,https://www.wikidata.org/wiki/Q19059840
+288318,Adrián Embarba,Q15222370,Madrid,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q15222370
+289255,Andoni Gorosabel,Q40958022,Arrasate/Mondragón,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q40958022
+289257,Jon Guridi,Q28966437,Azpeitia,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q28966437
+290249,Mauro Arambarri,Q17124713,Salto,Uruguay,Uruguay,,,Uruguay,Uruguay,https://www.wikidata.org/wiki/Q17124713
+290273,Álvaro Tejero,Q21643725,Madrid,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q21643725
+290346,André Ferreira,Q21621289,Vila Nova de Gaia,Portugal,Portugal,,,Portugal,Portugal,https://www.wikidata.org/wiki/Q21621289
+291417,Ferland Mendy,Q23884186,Meulan-en-Yvelines,France,France,,,France,France,https://www.wikidata.org/wiki/Q23884186
+292818,Jonathan Bamba,Q18921387,Alfortville,France,Cote d'Ivoire;France,,,France,Cote d'Ivoire,https://www.wikidata.org/wiki/Q18921387
+293385,Dani Olmo,Q19560313,Terrassa,Spain,Spain,Spain,,Spain,Spain,https://www.wikidata.org/wiki/Q19560313
+295330,Kelechi Iheanacho,Q15506789,Owerri,Nigeria,Nigeria,,,Nigeria,Nigeria,https://www.wikidata.org/wiki/Q15506789
+297070,Hamari Traoré,Q15906939,Bamako,Mali,Mali,,,Mali,Mali,https://www.wikidata.org/wiki/Q15906939
+297194,Iván Villar,Q29943739,Aldán,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q29943739
+298197,Antonio Sivera,Q20683269,Xàtiva,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q20683269
+298477,Oli McBurnie,Q16239659,Leeds,United Kingdom,United Kingdom,,,England,Scotland,https://www.wikidata.org/wiki/Q16239659
+298575,Kike Barja,Q32236556,Valle de Elorz / Elortzibar,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q32236556
+298583,Eray Cömert,Q24052364,Rheinfelden,Switzerland,Switzerland,,,Switzerland,Switzerland,https://www.wikidata.org/wiki/Q24052364
+298976,Borja Mayoral,Q18649709,Parla,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q18649709
+300168,Mikel Vesga,Q20492759,Vitoria-Gasteiz,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q20492759
+302371,Toni Martínez,Q7822898,Barrio del Progreso,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q7822898
+30321,Óscar Trejo,Q167348,Santiago del Estero,Argentina,Argentina,,,Argentina,Argentina,https://www.wikidata.org/wiki/Q167348
+303259,Dodi Lukébakio,Q21281344,Asse,Belgium,Belgium,,,Belgium,Belgium,https://www.wikidata.org/wiki/Q21281344
+308989,Sergio González,Q45321959,Madrid,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q45321959
+309110,Brais Méndez,Q40953842,Mos,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q40953842
+311044,Alfonso Espino,Q16594121,San Jacinto,Uruguay,Uruguay,,,Uruguay,Uruguay,https://www.wikidata.org/wiki/Q16594121
+314678,Brahim Díaz,Q26973015,Málaga,Spain,Morocco;Spain,,,Spain,Morocco,https://www.wikidata.org/wiki/Q26973015
+315762,Luca de la Torre,Q26251807,San Diego,United States,United States,,,United States,United States,https://www.wikidata.org/wiki/Q26251807
+316884,Dominik Greif,Q24254392,Bratislava,Slovakia,Slovakia,,,Slovakia,Slovakia,https://www.wikidata.org/wiki/Q24254392
+318523,Romain Perraud,Q28962661,Toulouse,France,France,,,France,France,https://www.wikidata.org/wiki/Q28962661
+319745,Dani Ceballos,Q16972254,Utrera,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q16972254
+320271,Toni Lato,Q20898221,Valencia,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q20898221
+326330,Frenkie de Jong,Q19898898,Arkel,Netherlands,Netherlands,,,Netherlands,Netherlands,https://www.wikidata.org/wiki/Q19898898
+327126,Anuar,Q18330888,Ceuta,Spain,Morocco;Spain,,,Spain,Morocco,https://www.wikidata.org/wiki/Q18330888
+328480,Pepelu,Q22007369,Dénia,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q22007369
+331496,Valery Fernández,Q58100326,L'Escala,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q58100326
+331505,Óscar Mingueza,Q102292155,Santa Perpètua de Mogoda,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q102292155
+335225,Manu Morlanes,Q45125744,Zaragoza,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q45125744
+336869,Marc Roca,Q26708753,La Granada,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q26708753
+337066,Toni Villa,Q28501370,Lorquí,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q28501370
+337333,Alex Král,Q29963119,Košice,Slovakia,Czech Republic,,,Slovakia,Czech Republic,https://www.wikidata.org/wiki/Q29963119
+337715,Umar Sadiq,Q21584736,Kaduna,Nigeria,Nigeria,,,Nigeria,Nigeria,https://www.wikidata.org/wiki/Q21584736
+338285,Unai Núñez,Q37506695,Portugalete,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q37506695
+338425,Álex Berenguer,Q18022026,Barañáin,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q18022026
+339079,Jiri Letacek,Q123335821,Pardubice,Czech Republic,Czech Republic,,,Czech Republic,Czech Republic,https://www.wikidata.org/wiki/Q123335821
+339820,Amath Ndiaye,Q26714892,Dakar,Senegal,Senegal,,,Senegal,Senegal,https://www.wikidata.org/wiki/Q26714892
+340205,Gorka Guruzeta,Q22004701,San Sebastián,Spain,Spain,Spain,,Spain,Spain,https://www.wikidata.org/wiki/Q22004701
+340339,Jorge Sáenz,Q18808639,Santa Cruz de Tenerife,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q18808639
+340376,Abel Ruiz,Q38103648,Almussafes,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q38103648
+340853,Javi Sánchez,Q58756067,Getafe,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q58756067
+341110,Franco Cervi,Q19341305,San Lorenzo,Argentina,Argentina;Italy,,,Argentina,Argentina,https://www.wikidata.org/wiki/Q19341305
+341264,Fran García,Q98872225,Bolaños de Calatrava,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q98872225
+341278,Iván Martín,Q60667184,Bilbao,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q60667184
+341713,Diego Conde,Q99508995,Madrid,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q99508995
+342226,Irvin Cardona,Q28803295,Nîmes,France,France,,,France,Malta,https://www.wikidata.org/wiki/Q28803295
+342229,Kylian Mbappé,Q21621995,Bondy;Paris,France,France,Cameroon;France,Algeria;France,France,France,https://www.wikidata.org/wiki/Q21621995
+343052,Nicolas Pépé,Q20641306,Mantes-la-Jolie,France,France,,,France,Cote d'Ivoire,https://www.wikidata.org/wiki/Q20641306
+343273,Joni Montiel,Q22006981,Madrid,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q22006981
+343463,Cyle Larin,Q16935084,Brampton,Canada,Canada,,,Canada,Canada,https://www.wikidata.org/wiki/Q16935084
+345886,Rubén Vargas,Q38053896,Adligenswil,Switzerland,Switzerland,,,Switzerland,Switzerland,https://www.wikidata.org/wiki/Q38053896
+345911,Ladislav Krejci,Q27919903,Rosice,Czech Republic,Czech Republic,,,Czech Republic,Czech Republic,https://www.wikidata.org/wiki/Q27919903
+346289,Mouctar Diakhaby,Q26897360,Vendôme,France,France;Guinea,,,France,Guinea,https://www.wikidata.org/wiki/Q26897360
+348795,Giovani Lo Celso,Q20743436,Rosario,Argentina,Argentina;Italy,,,Argentina,Argentina,https://www.wikidata.org/wiki/Q20743436
+35047,Axel Witsel,Q151838,Liège,Belgium,Belgium,Belgium,,Belgium,Belgium,https://www.wikidata.org/wiki/Q151838
+351478,Mikel Oyarzabal,Q21195147,Eibar,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q21195147
+351809,Robin Le Normand,Q27469970,Pabu,France,France;Spain,,,France,Spain,https://www.wikidata.org/wiki/Q27469970
+353032,Omar Alderete,Q41800131,Asunción,Paraguay,Paraguay,,,Paraguay,Paraguay,https://www.wikidata.org/wiki/Q41800131
+355628,Igor Zubeldia,Q23907908,Azkoitia,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q23907908
+355861,Arnaut Danjuma,Q22001795,Lagos,Nigeria,Netherlands;Nigeria,,,Nigeria,Netherlands,https://www.wikidata.org/wiki/Q22001795
+356197,Alfonso Pedraza,Q19871936,San Sebastián de los Ballesteros,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q19871936
+357628,Alfon González,Q104759578,Albacete,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q104759578
+357770,Dinko Horkas,Q60792076,Sisak,Croatia,,,,Croatia,Croatia,https://www.wikidata.org/wiki/Q60792076
+357884,Fernando Calero,Q38681499,Boecillo,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q38681499
+357885,Pablo Fornals,Q21027331,Castellón de la Plana,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q21027331
+358115,Luis Pérez,Q25935566,Utrera,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q25935566
+358250,Joseph Aidoo,Q21042828,Tema,Ghana,Ghana,,,Ghana,Ghana,https://www.wikidata.org/wiki/Q21042828
+361254,Rafa Mir,Q21540971,Cartagena,Spain,Spain,Spain,,Spain,Spain,https://www.wikidata.org/wiki/Q21540971
+361914,Nayef Aguerd,Q28872567,Kenitra,Morocco,Morocco,,,Morocco,Morocco,https://www.wikidata.org/wiki/Q28872567
+362086,Isi Palazón,Q20016464,Q1014709,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q20016464
+362842,Arthur Melo,Q39667548,Goiânia,Brazil,Brazil,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q39667548
+363057,Pedro Díaz,Q38953857,Mieres,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q38953857
+364603,José Manuel Arnáiz,Q21621620,Talavera de la Reina,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q21621620
+366930,Sergio Gómez,Q30346413,Badalona,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q30346413
+366948,Jailson,Q28145562,Caçapava do Sul,Brazil,Brazil,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q28145562
+367466,Thierry Correia,Q59306442,Amadora,Portugal,Portugal,,,Portugal,Portugal,https://www.wikidata.org/wiki/Q59306442
+369081,Federico Valverde,Q19509544,Montevideo,Uruguay,Uruguay,,,Uruguay,Uruguay,https://www.wikidata.org/wiki/Q19509544
+369267,Maximiliano Caufriez,Q24037029,Beveren,Belgium,Belgium,,,Belgium,Belgium,https://www.wikidata.org/wiki/Q24037029
+371371,Marash Kumbulla,Q37282560,Peschiera del Garda,Italy,Albania,,,Italy,Albania,https://www.wikidata.org/wiki/Q37282560
+371998,Vinicius Junior,Q28973866,São Gonçalo,Brazil,Brazil;Spain,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q28973866
+375382,André Almeida,Q26704452,Guimarães,Portugal,Portugal,,,Portugal,Portugal,https://www.wikidata.org/wiki/Q26704452
+377219,Selim Amallah,Q22003119,Hautrage,Belgium,Belgium;Morocco,,,Belgium,Morocco,https://www.wikidata.org/wiki/Q22003119
+378139,Aitor Ruibal,Q46748781,Sallent,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q46748781
+378293,Yangel Herrera,Q20994432,La Guaira,Venezuela,Venezuela,,,Venezuela,Venezuela,https://www.wikidata.org/wiki/Q20994432
+380598,Santi Comesaña,Q26743343,Vigo,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q26743343
+381967,Albert Sambi Lokonga,Q46694474,Verviers,Belgium,Belgium,,,Belgium,Belgium,https://www.wikidata.org/wiki/Q46694474
+38253,Robert Lewandowski,Q151269,Warsaw,Poland,Poland,,,Poland,Poland,https://www.wikidata.org/wiki/Q151269
+388125,Stanko Juric,Q55956332,Split,Croatia,Croatia,,,Croatia,Croatia,https://www.wikidata.org/wiki/Q55956332
+388513,Mateu Morey,Q42427279,Petra,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q42427279
+390688,Juan Iglesias,Q104602884,Valladolid,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q104602884
+39125,Borna Barisic,Q20767912,Osijek,Croatia,Croatia,,,Croatia,Croatia,https://www.wikidata.org/wiki/Q20767912
+392881,Antonio Candela,Q35028569,La Spezia,Italy,Italy,,,Italy,Italy,https://www.wikidata.org/wiki/Q35028569
+397676,Dani Cárdenas,Q98815421,Terrassa,Spain,,,,Spain,Spain,https://www.wikidata.org/wiki/Q98815421
+398184,Ferran Torres,Q44297797,Foios,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q44297797
+400131,Siebe Van der Heyden,Q56193635,Denderleeuw,Belgium,Belgium,,,Belgium,Belgium,https://www.wikidata.org/wiki/Q56193635
+401530,Éder Militão,Q29950055,Sertãozinho,Brazil,Brazil,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q29950055
+401571,Tomás Conechny,Q19343196,Comodoro Rivadavia,Argentina,Argentina,,,Argentina,Argentina,https://www.wikidata.org/wiki/Q19343196
+401583,Julián Chicco,Q19340595,Brinkmann,Argentina,Argentina,,,Argentina,Argentina,https://www.wikidata.org/wiki/Q19340595
+402733,Gonzalo Montiel,Q26255087,Virrey del Pino,Argentina,Argentina,,,Argentina,Argentina,https://www.wikidata.org/wiki/Q26255087
+404839,Andriy Lunin,Q27342447,Berestyn,Ukraine,Ukraine,,,Ukraine,Ukraine,https://www.wikidata.org/wiki/Q27342447
+405398,Takefusa Kubo,Q27067753,Asao-ku,Japan,Japan,,,Japan,Japan,https://www.wikidata.org/wiki/Q27067753
+408471,Javi Puado,Q56198582,Barcelona,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q56198582
+411295,Raphinha,Q28861547,Porto Alegre,Brazil,Brazil,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q28861547
+411975,Jules Koundé,Q47170176,14th arrondissement of Paris,France,France,,,France,France,https://www.wikidata.org/wiki/Q47170176
+412045,Pol Lozano,Q52192222,Spain,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q52192222
+412363,Rodrygo,Q42728914,Q4035,Brazil,Brazil;Spain,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q42728914
+413112,Aurélien Tchouaméni,Q46951844,Rouen,France,France,,,France,France,https://www.wikidata.org/wiki/Q46951844
+413262,Dani Raba,Q42332999,Santander,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q42332999
+422460,Dani Gómez,Q66584157,Alcorcón,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q66584157
+422466,Javi Hernández,Q56600240,Jerez de la Frontera,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q56600240
+423440,Martín Zubimendi,Q63384759,San Sebastián,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q63384759
+423444,Fran Beltrán,Q26475869,Madrid,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q26475869
+424042,Nahuel Molina,Q22082590,Embalse,Argentina,Argentina,,,Argentina,Argentina,https://www.wikidata.org/wiki/Q22082590
+431190,Carlos Protesoni,Q24258613,Montevideo,Uruguay,Uruguay,,,Uruguay,Uruguay,https://www.wikidata.org/wiki/Q24258613
+434602,Aritz Arambarri,Q101074194,Azkoitia,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q101074194
+434990,Álex Sola,Q61746657,San Sebastián,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q61746657
+438971,Viti Rozada,Q24451672,La Pola Llaviana,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q24451672
+439022,Marcão,Q27825292,Londrina,Brazil,Brazil,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q27825292
+44058,Wojciech Szczesny,Q188997,Warsaw,Poland,Poland,Poland,,Poland,Poland,https://www.wikidata.org/wiki/Q188997
+441170,Valentin Rosier,Q30317774,Montauban,France,France,,,France,France,https://www.wikidata.org/wiki/Q30317774
+443222,Marc Cardona,Q26837681,Cádiz,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q26837681
+448628,Javi Galán,Q27662868,Badajoz,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q27662868
+449496,Álvaro Aguado,Q46354119,Jaén,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q46354119
+449796,Alejandro Catena,Q55640535,Móstoles,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q55640535
+451801,Abdul Mumin,Q27064119,Accra,Ghana,Ghana,,,Ghana,Ghana,https://www.wikidata.org/wiki/Q27064119
+453704,Álvaro Fernández,Q27899245,Arnedo,Argentina;Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q27899245
+455181,Jorge de Frutos,Q65159565,Navares de Enmedio,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q65159565
+459463,Cucho Hernández,Q27037962,Pereira,Colombia,Colombia,,,Colombia,Colombia,https://www.wikidata.org/wiki/Q27037962
+461617,Rodrigo Riquelme,Q67085348,Madrid,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q67085348
+461843,Juan Berrocal,Q39189395,Jerez de la Frontera,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q39189395
+46413,Ante Budimir,Q17505049,Zenica,Bosnia-Herzegovina,Croatia,,,Jugoslawien (SFR),Croatia,https://www.wikidata.org/wiki/Q17505049
+465967,Ander Guevara,Q42383726,Vitoria-Gasteiz,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q42383726
+466794,Eric García,Q59938996,Martorell,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q59938996
+466801,Sergi Altimira,Q113675439,Cardedeu,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q113675439
+466807,Adrià Altimira,Q112265111,Cardedeu,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q112265111
+466810,Ansu Fati,Q66743376,Bissau,Guinea-Bissau,Guinea-Bissau;Spain,,,Guinea-Bissau,Spain,https://www.wikidata.org/wiki/Q66743376
+468309,Lucas Rosa,Q86849563,Ribeirão Preto,Brazil,Brazil,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q86849563
+469669,Yvan Neyou,Q28962314,Douala,Cameroon,Cameroon;France,,,Cameroon,Cameroon,https://www.wikidata.org/wiki/Q28962314
+471474,Javi Martínez,Q64218838,Ólvega,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q64218838
 471690,Max Aarons,Q56641599,London,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q56641599
-472423,Reece James,Q39076401,Redbridge,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q39076401
-473050,Kevin Schade,Q103845834,Potsdam,Germany,Germany,,,Germany,Germany,https://www.wikidata.org/wiki/Q103845834
-474701,Crysencio Summerville,Q60664537,Rotterdam,Netherlands,Netherlands,,,Netherlands,Netherlands,https://www.wikidata.org/wiki/Q60664537
-475188,Kiernan Dewsbury-Hall,Q83632882,Nottingham,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q83632882
-475411,Wesley Fofana,Q65029821,Marseille,France,France,,,France,France,https://www.wikidata.org/wiki/Q65029821
-475959,Josko Gvardiol,Q73400656,Zagreb,Croatia,Croatia,,,Croatia,Croatia,https://www.wikidata.org/wiki/Q73400656
-476701,Manuel Ugarte,Q27960175,Montevideo,Uruguay,Uruguay,,,Uruguay,Uruguay,https://www.wikidata.org/wiki/Q27960175
-477758,Aaron Wan-Bissaka,Q50137347,Croydon,United Kingdom,DR Congo;United Kingdom,,,England,DR Congo,https://www.wikidata.org/wiki/Q50137347
-478573,Ryan Gravenberch,Q56257870,Amsterdam,Netherlands,Netherlands,,,Netherlands,Netherlands,https://www.wikidata.org/wiki/Q56257870
-479999,Eberechi Eze,Q28445512,Greenwich,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q28445512
-480116,Lloyd Kelly,Q35851317,Bristol,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q35851317
-480692,Luis Díaz,Q28531111,Barrancas,Colombia,Israel,,,Colombia,Colombia,https://www.wikidata.org/wiki/Q28531111
-480762,Lisandro Martínez,Q30881092,Gualeguay,Argentina,Argentina,,,Argentina,Argentina,https://www.wikidata.org/wiki/Q30881092
-483348,Djed Spence,Q56222532,London,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q56222532
-485585,Ian Maatsen,Q69495231,Vlaardingen,Netherlands,Netherlands,,,Netherlands,Netherlands,https://www.wikidata.org/wiki/Q69495231
-485706,Amadou Onana,Q99328435,Dakar,Senegal,Belgium,,,Senegal,Belgium,https://www.wikidata.org/wiki/Q99328435
-486049,Jérémy Doku,Q59209505,Borgerhout,Belgium,Belgium,,,Belgium,Belgium,https://www.wikidata.org/wiki/Q59209505
-486144,Jakub Stolarczyk,Q113584837,Kielce,Poland,Poland,,,Poland,Poland,https://www.wikidata.org/wiki/Q113584837
-486604,Vitezslav Jaros,Q112503285,Příbram,Czech Republic,Czech Republic,,,Czech Republic,Czech Republic,https://www.wikidata.org/wiki/Q112503285
-487465,Pedro Neto,Q30036972,Viana do Castelo,Portugal,Portugal,,,Portugal,Portugal,https://www.wikidata.org/wiki/Q30036972
-488935,Hákon Valdimarsson,Q107863326,Iceland,Iceland,Iceland,,,Iceland,Iceland,https://www.wikidata.org/wiki/Q107863326
-490606,Lucas Bergström,Q108044559,Pargas,Finland,Finland,,,Finland,Finland,https://www.wikidata.org/wiki/Q108044559
-493003,Daniel Muñoz,Q56703599,Amalfi,Colombia,Colombia,,,Colombia,Colombia,https://www.wikidata.org/wiki/Q56703599
-494880,Jorge Cuenca,Q28972640,Madrid,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q28972640
-495666,William Saliba,Q56868118,Bondy,France,France,,,France,France,https://www.wikidata.org/wiki/Q56868118
-497291,Nicolás Domínguez,Q29419531,Haedo,Argentina,Argentina,,,Argentina,Argentina,https://www.wikidata.org/wiki/Q29419531
-502821,Riccardo Calafiori,Q97999586,Rome,Italy,Italy,,,Italy,Italy,https://www.wikidata.org/wiki/Q97999586
-503680,Neco Williams,Q72921909,Wrexham,United Kingdom,United Kingdom,,,Wales,Wales,https://www.wikidata.org/wiki/Q72921909
-503733,Anthony Gordon,Q45179405,Liverpool,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q45179405
-503743,Morgan Rogers,Q61598452,Halesowen,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q61598452
-503749,Jacob Ramsey,Q63228677,Birmingham,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q63228677
-503866,Albert Grønbaek,Q98479427,Risskov,Denmark,Denmark,,,Denmark,Denmark,https://www.wikidata.org/wiki/Q98479427
-503977,Taylor Harwood-Bellis,Q68485418,Stockport,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q68485418
-503981,Tino Livramento,Q107930811,Croydon,United Kingdom,Portugal;United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q107930811
-503987,Noni Madueke,Q66801705,Barnet,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q66801705
-503990,Nathan Wood,Q56091615,Middlesbrough,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q56091615
-504148,Tariq Lamptey,Q80197171,Hillingdon,United Kingdom,Nigeria;United Kingdom,,,England,Ghana,https://www.wikidata.org/wiki/Q80197171
-504849,Kaoru Mitoma,Q44395063,Hita;Kawasaki,Japan,Japan,,,Japan,Japan,https://www.wikidata.org/wiki/Q44395063
-505194,Luke Thomas,Q97452620,Syston,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q97452620
-505219,James Garner,Q61908191,Birkenhead,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q61908191
-506189,Flynn Downes,Q34994628,Brentwood,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q34994628
-512385,Luis Sinisterra,Q26838145,Santander de Quilichao,Colombia,Colombia,,,Colombia,Colombia,https://www.wikidata.org/wiki/Q26838145
-513245,Jesper Lindstrøm,Q65967193,Taastrup,Denmark,Denmark,,,Denmark,Denmark,https://www.wikidata.org/wiki/Q65967193
-513970,Julián Araujo,Q57242266,Lompoc,United States,Mexico;United States,,,United States,Mexico,https://www.wikidata.org/wiki/Q57242266
-51471,Mateo Kovacic,Q701297,Linz,Austria,Croatia,,,Austria,Croatia,https://www.wikidata.org/wiki/Q701297
-517894,Matheus Cunha,Q35831063,João Pessoa,Brazil,Brazil,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q35831063
-520624,Bruno Guimarães,Q58323172,Rio de Janeiro,Brazil,Brazil;Spain,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q58323172
-525247,Maximilian Kilman,Q64028217,Chelsea,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q64028217
-525287,Carlos Vinícius,Q35694605,São Paulo,Brazil,Brazil,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q35694605
-52570,Fraser Forster,Q348813,Hexham,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q348813
-527425,Luke Woolfenden,Q35554570,Ipswich,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q35554570
-52769,Willian,Q73480,Ribeirão Pires,Brazil,Brazil,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q73480
-528892,Harry Clarke,Q104833835,Ipswich,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q104833835
-532541,Luke Cundle,Q68608132,Warrington,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q68608132
-533662,Cameron Archer,Q66779547,Walsall,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q66779547
-534033,Alexis Mac Allister,Q33297140,Santa Rosa,Argentina,Argentina,Argentina,,Argentina,Argentina,https://www.wikidata.org/wiki/Q33297140
-53622,İlkay Gündoğan,Q161089,Gelsenkirchen,Germany,Germany,,,Germany,Germany,https://www.wikidata.org/wiki/Q161089
-536835,Amad Diallo,Q72603655,Abidjan,Cote d'Ivoire,Cote d'Ivoire,,,Cote d'Ivoire,Cote d'Ivoire,https://www.wikidata.org/wiki/Q72603655
-537860,Mykhaylo Mudryk,Q58494476,Berestyn,Ukraine,Ukraine,,,Ukraine,Ukraine,https://www.wikidata.org/wiki/Q58494476
-538971,Naouirou Ahamada,Q74050891,Marseille,France,France,,,France,France,https://www.wikidata.org/wiki/Q74050891
-538977,Georginio Rutter,Q74051767,Plescop,France,France,,,France,France,https://www.wikidata.org/wiki/Q74051767
-540941,Mikkel Damsgaard,Q45034698,Jyllinge,Denmark,Denmark,,,Denmark,Denmark,https://www.wikidata.org/wiki/Q45034698
-541231,Sepp van den Berg,Q50398907,Zwolle,Netherlands,Netherlands,,,Netherlands,Netherlands,https://www.wikidata.org/wiki/Q50398907
-543387,Cheick Doucouré,Q47490408,Bamako,Mali,Mali,,,Mali,Mali,https://www.wikidata.org/wiki/Q47490408
-543499,Mohammed Kudus,Q56877051,Accra,Ghana,Ghana,,,Ghana,Ghana,https://www.wikidata.org/wiki/Q56877051
-546543,Darwin Núñez,Q46372260,Artigas,Uruguay,Uruguay,,,Uruguay,Uruguay,https://www.wikidata.org/wiki/Q46372260
-553875,Pedro Porro,Q44080929,Don Benito,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q44080929
-555074,Oliwier Zych,Q105104357,Gdańsk,Poland,Poland,,,Poland,Poland,https://www.wikidata.org/wiki/Q105104357
-556385,Destiny Udogie,Q73825355,Verona,Italy,Italy;Nigeria,,,Italy,Italy,https://www.wikidata.org/wiki/Q73825355
-557459,Micky van de Ven,Q69812902,Wormer,Netherlands,Netherlands,,,Netherlands,Netherlands,https://www.wikidata.org/wiki/Q69812902
-559263,Fábio Carvalho,Q104784711,Torres Vedras,Portugal,Portugal,,,Portugal,Portugal,https://www.wikidata.org/wiki/Q104784711
-559330,Salah Oulad,Q113459677,The Hague,Netherlands,Netherlands,,,Netherlands,Netherlands,https://www.wikidata.org/wiki/Q113459677
-559794,Jack Clarke,Q57078908,York,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q57078908
-564529,Victor Kristiansen,Q104773462,Copenhagen,Denmark,Denmark,,,Denmark,Denmark,https://www.wikidata.org/wiki/Q104773462
-565093,Bart Verbruggen,Q98682558,Zwolle,Netherlands,Netherlands,,,Netherlands,Netherlands,https://www.wikidata.org/wiki/Q98682558
-565822,Harvey Elliott,Q56752774,Chertsey,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q56752774
-565846,Imari Samuels,Q118470954,London,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q118470954
-567576,Elliot Anderson,Q104762954,Whitley Bay,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q104762954
-568005,Jeremy Sarmiento,Q108659564,Madrid,Spain,Ecuador,,,Spain,Ecuador,https://www.wikidata.org/wiki/Q108659564
-568177,Cole Palmer,Q99760796,Wythenshawe,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q99760796
-568559,Radu Drăgușin,Q86835512,Bucharest,Romania,Romania,,,Romania,Romania,https://www.wikidata.org/wiki/Q86835512
-568693,Pape Matar Sarr,Q104877690,Thiaroye,Senegal,Senegal,,,Senegal,Senegal,https://www.wikidata.org/wiki/Q104877690
-571743,Armando Broja,Q87347516,Slough,United Kingdom,Albania;United Kingdom,,,England,Albania,https://www.wikidata.org/wiki/Q87347516
-576121,Josh Wilson-Esbrand,Q105477902,Hackney,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q105477902
-576314,Jan Paul van Hecke,Q66828825,Arnemuiden,Netherlands,Netherlands,,,Netherlands,Netherlands,https://www.wikidata.org/wiki/Q66828825
-578391,Rayan Aït-Nouri,Q50825738,Montreuil,France,Algeria;France,,,France,Algeria,https://www.wikidata.org/wiki/Q50825738
-578539,Chris Richards,Q60839691,Birmingham,United States,United States,,,United States,United States,https://www.wikidata.org/wiki/Q60839691
-580809,Ed Turns,Q108659755,Brighton,United Kingdom,United Kingdom,,,England,Wales,https://www.wikidata.org/wiki/Q108659755
-581330,Eiran Cashin,Q110062925,Mansfield,United Kingdom,United Kingdom,,,England,Ireland,https://www.wikidata.org/wiki/Q110062925
-581675,Harvey Vale,Q110242738,Haywards Heath,United Kingdom,Ireland;United Kingdom,,,England,Ireland,https://www.wikidata.org/wiki/Q110242738
-582078,Will Dennis,Q97059231,Bedford,United Kingdom,United Kingdom,,,,England,https://www.wikidata.org/wiki/Q97059231
-583189,Anthony Elanga,Q106805131,Hyllie,Sweden,Sweden,Cameroon,,Sweden,Sweden,https://www.wikidata.org/wiki/Q106805131
-583199,James McAtee,Q108653498,Salford,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q108653498
-583255,Antoine Semenyo,Q52990659,London,United Kingdom,Ghana;United Kingdom,,,England,Ghana,https://www.wikidata.org/wiki/Q52990659
-584769,Dwight McNeil,Q53652291,Rochdale,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q53652291
-585323,Filip Jørgensen,Q108776426,Lomma,Sweden,Denmark;Sweden,,,Sweden,Denmark,https://www.wikidata.org/wiki/Q108776426
-586981,Zane Monlouis,Q124534958,Lewisham,United Kingdom,United Kingdom,,,England,Jamaica,https://www.wikidata.org/wiki/Q124534958
-587002,Myles Peart-Harris,Q108653513,Isleworth,United Kingdom,United Kingdom,,,England,Jamaica,https://www.wikidata.org/wiki/Q108653513
-587018,Hubert Graczyk,Q131831148,Skwierzyna,Poland,,,,Poland,Poland,https://www.wikidata.org/wiki/Q131831148
-591844,Joe Gauci,Q105944501,Adelaide,Australia,Australia,,,Australia,Australia,https://www.wikidata.org/wiki/Q105944501
-591949,Aaron Hickey,Q64010525,Glasgow,United Kingdom,United Kingdom,,,Scotland,Scotland,https://www.wikidata.org/wiki/Q64010525
-592975,Woyo Coulibaly,Q66093660,Gonesse,France,Mali,,,France,Mali,https://www.wikidata.org/wiki/Q66093660
-595809,Beto,Q66363735,Lisbon,Portugal,Portugal,,,Portugal,Guinea-Bissau,https://www.wikidata.org/wiki/Q66363735
-596446,Leif Davis,Q60194671,Newcastle upon Tyne,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q60194671
-601883,Matheus Nunes,Q96211488,Rio de Janeiro,Brazil,Brazil;Portugal,,,Brazil,Portugal,https://www.wikidata.org/wiki/Q96211488
+476219,Bojan Miovski,Q100383588,Štip,North Macedonia,North Macedonia,,,North Macedonia,North Macedonia,https://www.wikidata.org/wiki/Q100383588
+480267,Ronald Araujo,Q56332606,Rivera,Uruguay,Uruguay,,,Uruguay,Uruguay,https://www.wikidata.org/wiki/Q56332606
+480763,Juan Foyth,Q29841260,La Plata,Argentina,Argentina,,,Argentina,Argentina,https://www.wikidata.org/wiki/Q29841260
+480883,Miguel de la Fuente,Q58007990,Tudela de Duero,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q58007990
+481084,Marcos André,Q66973697,São Luís,Brazil,Brazil,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q66973697
+484988,Logan Costa,Q110184199,Saint-Denis,France,Cape Verde;France,,,France,Cape Verde,https://www.wikidata.org/wiki/Q110184199
+485963,Pape Gueye,Q45935395,Montreuil,France,France;Senegal,,,France,Senegal,https://www.wikidata.org/wiki/Q45935395
+488362,Conor Gallagher,Q44737408,Epsom,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q44737408
+488626,Jesús Areso,Q64006699,Cascante,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q64006699
+491616,Jackson Porozo,Q60842110,San Lorenzo,Ecuador,Ecuador,,,Ecuador,Ecuador,https://www.wikidata.org/wiki/Q60842110
+493513,Karl Hein,Q98918607,Põlva,Estonia,Estonia,,,Estonia,Estonia,https://www.wikidata.org/wiki/Q98918607
+494236,Andy Pelmard,Q61838926,Nice,France,France,,,France,Madagascar,https://www.wikidata.org/wiki/Q61838926
+495621,Antonio Blanco,Q30346565,Montalbán de Córdoba,Spain,,,,Spain,Spain,https://www.wikidata.org/wiki/Q30346565
+495629,Hugo Guillamón,Q30346426,San Sebastián,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q30346426
+500067,Chidera Ejuke,Q37850911,Zaria,Nigeria,Nigeria,,,Nigeria,Nigeria,https://www.wikidata.org/wiki/Q37850911
+501418,Adrià Pedrosa,Q58174944,Barcelona,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q58174944
+502676,Giorgi Mamardashvili,Q99529077,Tbilisi,Georgia,Georgia,,,Georgia,Georgia,https://www.wikidata.org/wiki/Q99529077
+502722,Luka Sucic,Q67999144,Linz,Austria,Croatia,,,Austria,Croatia,https://www.wikidata.org/wiki/Q67999144
+505653,Fábio Silva,Q66738004,Gondomar,Portugal,Portugal,Portugal,,Portugal,Portugal,https://www.wikidata.org/wiki/Q66738004
+505674,Sergio Camello,Q63928290,Madrid,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q63928290
+506248,Edu Expósito,Q29855603,Cubelles,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q29855603
+508639,Naci Ünüvar,Q64224438,Zaandam,Netherlands,Netherlands;Türkiye,,,Netherlands,Türkiye,https://www.wikidata.org/wiki/Q64224438
+510396,Álex Suárez,Q64877117,Las Palmas,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q64877117
+511021,Manu Fuster,Q67888419,Valencia,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q67888419
+513031,Antonio Sánchez,Q67199049,Palma de Mallorca,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q67199049
+517753,Óscar Valentín,Q56224005,Ajofrín,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q56224005
+517842,Aihen Muñoz,Q60466652,Etxauri,Spain,Spain,Spain,,Spain,Spain,https://www.wikidata.org/wiki/Q60466652
+520840,José Copete,Q107585778,Écija,Spain,,,,Spain,Spain,https://www.wikidata.org/wiki/Q107585778
+521407,Walid Cheddira,Q69580745,Loreto,Italy,Morocco,,,Italy,Morocco,https://www.wikidata.org/wiki/Q69580745
+523318,Anastasios Douvikas,Q55357101,Athens;Tripoli,Greece,Greece,,,Greece,Greece,https://www.wikidata.org/wiki/Q55357101
+524000,Dani Vivian,Q63368196,Vitoria-Gasteiz,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q63368196
+525299,Miguel Gutiérrez,Q85713553,Madrid,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q85713553
+525438,Horațiu Moldovan,Q64733000,Cluj-Napoca,Romania,Romania,,,Romania,Romania,https://www.wikidata.org/wiki/Q64733000
+525578,Pathé Ciss,Q67089591,Dakar,Senegal,Senegal,,,Senegal,Senegal,https://www.wikidata.org/wiki/Q67089591
+527698,Kike Pérez,Q42909631,Gálvez,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q42909631
+527966,Andrei Rațiu,Q63226171,Aiud,Romania,Romania,,,Romania,Romania,https://www.wikidata.org/wiki/Q63226171
+531062,Fabio González,Q38008310,Ingenio,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q38008310
+533354,Facundo Garcés,Q103838851,Santa Fe,Argentina,Argentina;Malaysia,,,Argentina,Malaysia,https://www.wikidata.org/wiki/Q103838851
+533568,Nahuel Tenaglia,Q37777275,Saladillo,Argentina,Argentina,,,Argentina,Argentina,https://www.wikidata.org/wiki/Q37777275
+534379,Pejiño,Q47769891,Barbate,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q47769891
+535959,Duk,Q104839626,Lisbon,Portugal,Cape Verde;Portugal,,,Portugal,Cape Verde,https://www.wikidata.org/wiki/Q104839626
+537382,Bryan Gil,Q60687576,Barbate,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q60687576
+538996,Tanguy Nianzou,Q67070943,Paris,France,France,,,France,France,https://www.wikidata.org/wiki/Q67070943
+540536,Carlos Vicente,Q117006377,Zaragoza,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q117006377
+541555,Enzo Boyomo,Q99659218,Toulouse,France,Cameroon;France,,,France,Cameroon,https://www.wikidata.org/wiki/Q99659218
+541621,Marc Vidal,Q113169811,Vila-real,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q113169811
+543537,Seydouba Cissé,Q108515126,Dabola,Guinea,Guinea,,,Guinea,Guinea,https://www.wikidata.org/wiki/Q108515126
+545647,Sergio Carreira,Q100529585,Vigo,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q100529585
+547248,Iker Álvarez,Q98930559,Andorra la Vella,Andorra,Andorra,Andorra;Spain,,Andorra,Andorra,https://www.wikidata.org/wiki/Q98930559
+548111,Álex Baena,Q97404267,Roquetas de Mar,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q97404267
+548188,Germán Valera,Q80968148,Murcia,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q80968148
+551182,Fran Vieites,Q98998042,Pontecesures,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q98998042
+552425,Jon Moncayola,Q66528894,Garínoain,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q66528894
+555143,Arsen Zakharyan,Q101073917,Samara,Russia,Russia,,,Russia,Russia,https://www.wikidata.org/wiki/Q101073917
+555500,Jorge Herrando,Q114136986,Q12254145,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q114136986
+557147,José Gragera,Q64748380,Gijón,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q64748380
+559979,Abdel Abqar,Q56600183,Settat,Morocco,Morocco,,,Morocco,Morocco,https://www.wikidata.org/wiki/Q56600183
+560483,Randy Nteka,Q65160117,Paris,France,France,,,France,Angola,https://www.wikidata.org/wiki/Q65160117
+561613,Joan García,Q110258306,Sallent,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q110258306
+562742,Leo Román,Q110234646,Ibiza,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q110234646
+563137,Robert Navarro,Q60050053,Barcelona,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q60050053
+566574,Kirian Rodríguez,Q64745093,Candelaria,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q64745093
+567504,Guilherme Fernandes,Q135264640,Lisbon,Portugal,Portugal,,,Portugal,Portugal,https://www.wikidata.org/wiki/Q135264640
+568157,Yéremy Pino,Q100735281,Las Palmas,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q100735281
+568158,Javi López,Q96483893,Santa Cruz de Tenerife,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q96483893
+569384,Lucien Agoumé,Q58494963,Yaoundé,Cameroon,France,,,Cameroon,France,https://www.wikidata.org/wiki/Q58494963
+569866,Roberto López,Q59915061,Zaragoza,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q59915061
+571020,Oihan Sancet,Q66466886,Pamplona,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q66466886
+573775,Hugo Duro,Q42332208,Getafe,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q42332208
+57500,César Azpilicueta,Q294806,Zizur Mayor/Zizur Nagusia,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q294806
+576024,Julián Alvarez,Q59381180,Calchín,Argentina,Argentina;Italy,,,Argentina,Argentina,https://www.wikidata.org/wiki/Q59381180
+580560,Jon Pacheco,Q96757612,Elizondo,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q96757612
+581640,Coke Carrillo,Q132727479,Poio,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q132727479
+581678,Jude Bellingham,Q66241169,Stourbridge,United Kingdom,England,,United Kingdom,England,England,https://www.wikidata.org/wiki/Q66241169
+581781,Enzo Loiodice,Q52730245,12th arrondissement of Paris,France,France,,,France,France,https://www.wikidata.org/wiki/Q52730245
+585700,Juan Cruz,Q53855510,Quilmes,Argentina,Spain,,,Argentina,Spain,https://www.wikidata.org/wiki/Q53855510
+587520,Stipe Biuk,Q106906124,Split,Croatia,Croatia,,,Croatia,Croatia,https://www.wikidata.org/wiki/Q106906124
+59016,David Alaba,Q31981,Vienna,Austria,Austria,Austria,,Austria,Austria,https://www.wikidata.org/wiki/Q31981
+591916,Aitor Paredes,Q100386793,Arrigorriaga,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q100386793
+59323,Cristhian Stuani,Q2608851,Tala,Uruguay,Italy;Uruguay,,,Uruguay,Uruguay,https://www.wikidata.org/wiki/Q2608851
+59561,Dani Parejo,Q19388,Coslada,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q19388
+596122,Pep Chavarría,Q96040600,Figueres,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q96040600
 602105,Antony,Q59205608,Q4035,Brazil,Brazil,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q59205608
-605184,Jean-Clair Todibo,Q56223972,Cayenne,France,France,,,French Guiana,France,https://www.wikidata.org/wiki/Q56223972
-605757,Zan-Luk Leban,Q117706523,Trbovlje,Slovenia,Slovenia,,,Slovenia,Slovenia,https://www.wikidata.org/wiki/Q117706523
-606718,Toti,Q64747505,Bissau,Guinea-Bissau,Guinea-Bissau;Portugal,,,Guinea-Bissau,Portugal,https://www.wikidata.org/wiki/Q64747505
-609556,William Osula,Q111464601,Aarhus,Denmark,Denmark,,,Denmark,Denmark,https://www.wikidata.org/wiki/Q111464601
-610442,Rasmus Højlund,Q66467324,Copenhagen,Denmark,Denmark,Denmark,,Denmark,Denmark,https://www.wikidata.org/wiki/Q66467324
-610581,Ali Al-Hamadi,Q80661874,Amarah,Iraq,Iraq;United Kingdom,,,Iraq,Iraq,https://www.wikidata.org/wiki/Q80661874
-610849,Liam Delap,Q99584177,Winchester,United Kingdom,United Kingdom,Ireland,,England,England,https://www.wikidata.org/wiki/Q99584177
-611793,James Hill,Q60734582,Bristol,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q60734582
-614258,Levi Colwill,Q107766903,Southampton,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q107766903
-61697,Wes Foderingham,Q7983684,Hammersmith,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q7983684
-61841,Adam Smith,Q59065,London,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q59065
-618494,Tyler Morton,Q108653507,Wallasey,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q108653507
-618495,James Norris,Q78919073,Liverpool,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q78919073
-620322,Malo Gusto,Q78752401,Décines-Charpieu,France,France,,,France,France,https://www.wikidata.org/wiki/Q78752401
-620362,Dermot Mee,Q134080600,Birmingham,United Kingdom,United Kingdom,,,England,Northern Ireland,https://www.wikidata.org/wiki/Q134080600
-621193,Kasey McAteer,Q110086287,Northampton,United Kingdom,United Kingdom,,,England,Ireland,https://www.wikidata.org/wiki/Q110086287
-621993,Andrew Omobamidele,Q104849454,Leixlip,Ireland,Ireland,,,Ireland,Ireland,https://www.wikidata.org/wiki/Q104849454
-621997,Cieran Slicker,Q105477368,Oldham,United Kingdom,United Kingdom,,,England,Scotland,https://www.wikidata.org/wiki/Q105477368
-622380,Cesare Casadei,Q112081015,Ravenna,Italy,Italy,,,Italy,Italy,https://www.wikidata.org/wiki/Q112081015
-623570,Iliman Ndiaye,Q105956269,Rouen,France,France;Senegal,,,France,Senegal,https://www.wikidata.org/wiki/Q105956269
-624258,Conor Bradley,Q107031318,Castlederg,United Kingdom,United Kingdom,,,Northern Ireland,Northern Ireland,https://www.wikidata.org/wiki/Q107031318
-626724,João Pedro,Q64005114,Ribeirão Preto,Brazil,Brazil,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q64005114
-628451,Roméo Lavia,Q108649714,Brussels,Belgium,Belgium,,,Belgium,Belgium,https://www.wikidata.org/wiki/Q108649714
-632349,Jarell Quansah,Q112813857,Warrington,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q112813857
-638964,Nathan Butler-Oyedeji,Q116687539,London Borough of Waltham Forest,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q116687539
-641458,Carlos Miguel,Q115518500,Rio das Ostras,Brazil,Brazil,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q115518500
-644401,Keane Lewis-Potter,Q62269289,Kingston upon Hull,Kingdom of England;United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q62269289
-645686,Lamare Bogarde,Q104737263,Rotterdam,Netherlands,Netherlands,,,Netherlands,Netherlands,https://www.wikidata.org/wiki/Q104737263
-646353,Carl Rushworth,Q107985580,Halifax,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q107985580
-646710,Sil Swinkels,Q101627158,Sint-Oedenrode,Netherlands,Netherlands,,,Netherlands,Netherlands,https://www.wikidata.org/wiki/Q101627158
-648046,Evan Ferguson,Q68650133,Dublin,Ireland,Ireland,,,Ireland,Ireland,https://www.wikidata.org/wiki/Q68650133
-648195,Enzo Fernández,Q96105248,General San Martín,Argentina,Argentina,,,Argentina,Argentina,https://www.wikidata.org/wiki/Q96105248
-649020,Boubacar Traoré,Q99732733,Bamako,Mali,Mali,,,Mali,Mali,https://www.wikidata.org/wiki/Q99732733
-649317,Jhon Durán,Q64748320,Medellín,Colombia,Colombia,,,Colombia,Colombia,https://www.wikidata.org/wiki/Q64748320
-649452,Issa Kaboré,Q67175861,Bobo-Dioulasso,Burkina Faso,Burkina Faso,,,Burkina Faso,Burkina Faso,https://www.wikidata.org/wiki/Q67175861
-652635,Luke Butterfield,Q137864004,Yorkshire,United Kingdom,,,,,Scotland,https://www.wikidata.org/wiki/Q137864004
-654253,Toby Collyer,Q121437419,Worthing,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q121437419
-654982,Bilal El Khannouss,Q105955374,Strombeek-Bever,Belgium,Belgium;Morocco,,,Belgium,Morocco,https://www.wikidata.org/wiki/Q105955374
-655488,Gabriel Martinelli,Q61460651,Guarulhos,Brazil,Brazil,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q61460651
-655986,Reece Welch,Q111088405,Huddersfield,United Kingdom,,,,England,England,https://www.wikidata.org/wiki/Q111088405
-658536,Simon Adingra,Q107742783,Yamoussoukro,Cote d'Ivoire,Cote d'Ivoire,,,Cote d'Ivoire,Cote d'Ivoire,https://www.wikidata.org/wiki/Q107742783
-659089,Ilya Zabarnyi,Q99360090,Kyiv,Ukraine,Ukraine,,,Ukraine,Ukraine,https://www.wikidata.org/wiki/Q99360090
-659459,Carney Chukwuemeka,Q106915801,Eisenstadt,Austria,Austria,,,Austria,Austria,https://www.wikidata.org/wiki/Q106915801
-660867,Julio Enciso,Q85872272,Caaguazú District,Paraguay,Paraguay,,,Paraguay,Paraguay,https://www.wikidata.org/wiki/Q85872272
-661053,Jarrad Branthwaite,Q70780349,Carlisle,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q70780349
-661207,Oscar Bobb,Q110466658,Q585,Norway,Norway,,Norway,Norway,Norway,https://www.wikidata.org/wiki/Q110466658
-663244,Jota Silva,Q105945662,Gondomar,Portugal,Portugal,,,Portugal,Portugal,https://www.wikidata.org/wiki/Q105945662
-665390,Jaden Philogene,Q106916429,Hammersmith,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q106916429
-667121,Rodrigo Gomes,Q100716088,Póvoa de Varzim,Portugal,Portugal,,,Portugal,Portugal,https://www.wikidata.org/wiki/Q100716088
-667287,Yasin Ayari,Q103979811,Solna,Sweden,Sweden;Tunisia,,,Sweden,Sweden,https://www.wikidata.org/wiki/Q103979811
-669366,Tom Cannon,Q115208158,Aintree,United Kingdom,Ireland,,,England,Ireland,https://www.wikidata.org/wiki/Q115208158
-67063,Danny Welbeck,Q188457,Manchester,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q188457
-670688,Youssef Chermiti,Q116213349,Santa Maria Island,Portugal,Portugal,,,Portugal,Portugal,https://www.wikidata.org/wiki/Q116213349
-670843,Isaac Mabaya,Q113434149,Preston,United Kingdom,United Kingdom,,,England,Zimbabwe,https://www.wikidata.org/wiki/Q113434149
-670848,Divin Mubama,Q115044761,London Borough of Newham,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q115044761
-670858,Lewis Hall,Q110487162,Slough,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q110487162
-670883,Dane Scarlett,Q102362241,Hillingdon,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q102362241
-673492,Morato,Q85786276,Francisco Morato,Brazil,Brazil,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q85786276
-676318,Facundo Pellistri,Q72091732,Montevideo,Uruguay,Uruguay,,,Uruguay,Uruguay,https://www.wikidata.org/wiki/Q72091732
-680806,Samuel Edozie,Q105478432,London,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q105478432
-683895,Emmanuel Agbadou,Q69523791,Abidjan,Cote d'Ivoire,Cote d'Ivoire,,,Cote d'Ivoire,Cote d'Ivoire,https://www.wikidata.org/wiki/Q69523791
-68390,Séamus Coleman,Q316724,Donegal,Ireland,Ireland,,,Ireland,Ireland,https://www.wikidata.org/wiki/Q316724
-684210,Jaidon Anthony,Q103417114,London Borough of Hackney,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q103417114
-687626,Moisés Caicedo,Q87715532,Santo Domingo,Ecuador,Ecuador,,,Ecuador,Ecuador,https://www.wikidata.org/wiki/Q87715532
-689637,Chadi Riad,Q104784108,Palma de Mallorca,Spain,Morocco,,,Spain,Morocco,https://www.wikidata.org/wiki/Q104784108
-693095,Jacob Greaves,Q66685109,Cottingham,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q66685109
+603940,Marvin Park,Q99518956,Palma de Mallorca,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q99518956
+605528,Pol Tristán,,,,,,,Spain,Spain,
+607034,Akor Adams,Q62059870,Benue State,Nigeria,Nigeria,,,Nigeria,Nigeria,https://www.wikidata.org/wiki/Q62059870
+607780,Miguel Ángel Morro,Q59914958,Alcalá de Henares,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q59914958
+608382,Adrián Rodríguez,Q126361159,Palma de Mallorca,Spain,Argentina;Spain,,,Spain,Argentina,https://www.wikidata.org/wiki/Q126361159
+610238,Pedro Ortiz,Q66621961,Palma de Mallorca,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q66621961
+610335,Iván Jaime,Q56600185,Málaga,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q56600185
+611075,Iván Gil,Q112263915,Sant Boi de Llobregat,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q112263915
+614988,Ilias Kostis,Q114060649,Thessaloniki,Greece,Cyprus;Greece,,,Greece,Greece,https://www.wikidata.org/wiki/Q114060649
+615350,Cenk Özkacar,Q98091477,Konak,Türkiye,Türkiye,,,Türkiye,Türkiye,https://www.wikidata.org/wiki/Q98091477
+616369,Ander Barrenetxea,Q59823403,San Sebastián,Spain,Spain,,Spain,Spain,Spain,https://www.wikidata.org/wiki/Q59823403
+617060,Mika Mármol,Q112036077,Terrassa,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q112036077
+617074,Ilaix Moriba,Q65205090,Conakry,Guinea,Guinea;Spain,,,Guinea,Guinea,https://www.wikidata.org/wiki/Q65205090
+617081,Diego López,Q113648535,Turón,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q113648535
+61812,Yuri Berchiche,Q4118260,Zarautz,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q4118260
+618801,Alejandro Iturbe,Q117052841,Madrid,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q117052841
+618805,Iker Bachiller,Q110100669,Madrid,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q110100669
+618809,Manu Sánchez,Q78515852,Madrid,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q78515852
+618813,Carlos Martín,Q109654631,Madrid,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q109654631
+622988,Fran Pérez,Q113690540,Valencia,Spain,Spain,Spain,,Spain,Spain,https://www.wikidata.org/wiki/Q113690540
+623024,Jesús Vázquez,Q107585775,Mérida,Spain,,,,Spain,Spain,https://www.wikidata.org/wiki/Q107585775
+623521,Juanmi Latasa,Q112036549,Madrid,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q112036549
+624942,Raúl Moro,Q97573236,Abrera,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q97573236
+625014,Julen Agirrezabala,Q106637226,Errenteria,Spain,Spain,Spain,,Spain,Spain,https://www.wikidata.org/wiki/Q106637226
+625047,Beñat Prados,Q106694910,Pamplona,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q106694910
+625651,Urko González de Zárate,Q99514820,Vitoria-Gasteiz,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q99514820
+625655,Jon Magunazelaia,Q108665872,Eibar,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q108665872
+625657,Unai Marrero,Q108861032,San Sebastián,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q108861032
+625660,Jon Ander Olasagasti,Q107035459,San Sebastián,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q107035459
+628487,Ángel Fortuño,Q131319730,Barcelona,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q131319730
+628498,Jofre Carreras,Q99675666,Girona,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q99675666
+629511,Pablo Ramón,Q58100368,Palma de Mallorca,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q58100368
+630995,Rodri Sánchez,Q101251126,Talayuela,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q101251126
+631002,Raúl García,Q68499016,Olesa de Montserrat,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q68499016
+631693,Jesús Owono,Q58821194,Bata,Equatorial Guinea,Equatorial Guinea,,,Equatorial Guinea,Equatorial Guinea,https://www.wikidata.org/wiki/Q58821194
+632741,Iker Losada,Q66499365,Catoira,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q66499365
+632896,Alejandro Francés,Q83687842,Zaragoza,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q83687842
+632913,Pere García,,,,,,,Spain,Spain,
+633056,Tamás Nikitscher,Q130256806,Zalaegerszeg,Hungary,Hungary,,,Hungary,Hungary,https://www.wikidata.org/wiki/Q130256806
+634105,Alberto Marí,Q117838928,Alicante,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q117838928
+634117,Pablo Valencia,Q115582103,Q12254781,Spain,,,,Spain,Spain,https://www.wikidata.org/wiki/Q115582103
+634131,Aimar Oroz,Q64735295,Aratzuri,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q64735295
+634431,Beñat Turrientes,Q106930407,Beasain,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q106930407
+636093,Carlos Domínguez,Q106774599,Vigo,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q106774599
+636686,Arnau Rafús,Q116791083,Vic,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q116791083
+636688,Alejandro Balde,Q105681392,Barcelona,Spain,Dominican Republic;Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q105681392
+636695,Marc Casadó,Q114085673,Sant Pere de Vilamajor,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q114085673
+636697,Arnau Solà,Q113125894,Amposta,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q113125894
+636703,Fermín López,Q117312887,El Campillo,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q117312887
+638793,Tajon Buchanan,Q62016194,Brampton,Canada,Canada,,,Canada,Canada,https://www.wikidata.org/wiki/Q62016194
+639733,Peque Fernández,Q110275927,L'Hospitalet de Llobregat,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q110275927
+640428,Eduardo Camavinga,Q62960177,Cabinda,Q916,DR Congo;France;Q916,,,Angola,France,https://www.wikidata.org/wiki/Q62960177
+64399,Vicente Guaita,Q19365,Torrent,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q19365
+646698,Gabriel Misehouy,Q110991987,Amsterdam,Netherlands,Netherlands,,,Netherlands,Netherlands,https://www.wikidata.org/wiki/Q110991987
+646735,Aitor Gismera,Q131429240,Getafe,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q131429240
+646740,Gavi,Q108111889,Los Palacios y Villafranca,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q108111889
+646741,César Fernández,Q129421885,O Barco de Valdeorras,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q129421885
+646750,Cristhian Mosquera,Q110458872,Alicante,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q110458872
+657430,Samú Costa,Q97441426,Aveiro,Portugal,Portugal,,,Portugal,Portugal,https://www.wikidata.org/wiki/Q97441426
+658115,Abel Bretones,Q113576903,Langreo,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q113576903
+658269,Víctor Meseguer,Q99302847,Alguazas,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q99302847
+660438,Orri Óskarsson,Q111488644,Reykjavík,Iceland,Iceland,Iceland,,Iceland,Iceland,https://www.wikidata.org/wiki/Q111488644
+66100,Oriol Romeu,Q274523,Q995682,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q274523
+661145,Jon Aramburu,Q113400106,Caracas,Venezuela,Venezuela,,,Venezuela,Venezuela,https://www.wikidata.org/wiki/Q113400106
+668177,Javi Serrano,Q109380452,Madrid,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q109380452
+668183,Nico Serrano,Q106644525,Orkoien,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q106644525
+668210,Ferran Ruiz,Q131145302,Olot,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q131145302
+668212,Rubén Iranzo,Q110220403,Picanya,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q110220403
+668276,Hugo Novoa,Q99430844,Bertamiráns,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q99430844
+668313,Aitor Fraga,,,,,,,Spain,Spain,
+670717,Dário Essugo,Q106091717,Odivelas,Portugal,Portugal,,,Portugal,Portugal,https://www.wikidata.org/wiki/Q106091717
+671649,Álvaro Djaló,Q113688253,Madrid,Spain,Guinea-Bissau;Spain,,,Spain,Guinea-Bissau,https://www.wikidata.org/wiki/Q113688253
+671915,Enzo Barrenechea,Q102045930,Villa María,Argentina,Argentina,,,Argentina,Argentina,https://www.wikidata.org/wiki/Q102045930
+672803,Bertuğ Yıldırım,Q108304158,Kağıthane,Türkiye,Türkiye,,,Türkiye,Türkiye,https://www.wikidata.org/wiki/Q108304158
+676042,Juanlu Sánchez,Q110164175,Seville,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q110164175
+678406,Sergi Cardona,Q64747242,Lloret de Mar,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q64747242
+682588,Mateo Mejía,Q113662166,Zaragoza,Spain,Colombia;Spain,,,Spain,Colombia,https://www.wikidata.org/wiki/Q113662166
+683840,Pedri,Q66606355,Tegueste,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q66606355
+687609,Isaac Romero,Q124256126,Lebrija,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q124256126
+689505,Johnny Cardoso,Q72219351,Denville,United States,Brazil;Italy;United States,,,United States,United States,https://www.wikidata.org/wiki/Q72219351
+692208,Pelayo Fernández,Q116481497,Vigo,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q116481497
+694509,Moussa Diarra,Q66586585,Stains,France,France;Mali,,,France,Mali,https://www.wikidata.org/wiki/Q66586585
+694928,Samuel Lino,Q67222776,Santo André,Brazil,Brazil,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q67222776
 695454,Chiquinho,Q105334359,Cascais,Portugal,Portugal,,,Portugal,Portugal,https://www.wikidata.org/wiki/Q105334359
-69633,Christian Eriksen,Q294951,Middelfart,Denmark,Denmark,,,Denmark,Denmark,https://www.wikidata.org/wiki/Q294951
-696346,Jay Stansfield,Q81053047,Tiverton,United Kingdom,United Kingdom,United Kingdom,,England,England,https://www.wikidata.org/wiki/Q81053047
-696589,Tim Iroegbunam,Q111027477,Great Barr,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q111027477
-700106,Brajan Gruda,Q116432094,Q6829,Germany,Germany,,,Germany,Germany,https://www.wikidata.org/wiki/Q116432094
-701021,Ruairi McConville,Q130942212,Belfast,United Kingdom,United Kingdom,,,Northern Ireland,Northern Ireland,https://www.wikidata.org/wiki/Q130942212
-701057,Rico Lewis,Q113509374,Bury,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q113509374
-706815,Harvey Davies,Q115145113,Liverpool,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q115145113
-709767,Ji-soo Kim,Q117277515,Bucheon,"Korea, South","Korea, South",,,"Korea, South","Korea, South",https://www.wikidata.org/wiki/Q117277515
-711337,Evanilson,Q69975567,Fortaleza,Brazil,Brazil,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q69975567
-711544,Jake O'Brien,Q110565461,Cork,Ireland,Ireland,,,Ireland,Ireland,https://www.wikidata.org/wiki/Q110565461
-711999,Lesley Ugochukwu,Q106366721,Rennes,France,France,,,France,France,https://www.wikidata.org/wiki/Q106366721
-714458,Ben Nelson,Q112304183,Northampton,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q112304183
-716276,Yerson Mosquera,Q104834787,Apartadó,Colombia,Colombia,,,Colombia,Colombia,https://www.wikidata.org/wiki/Q104834787
-717411,Yegor Yarmolyuk,Q97630957,Verkhnodniprovsk,Ukraine,Ukraine,,,Ukraine,Ukraine,https://www.wikidata.org/wiki/Q97630957
-72476,Bernd Leno,Q309966,Bietigheim-Bissingen,Germany,Germany,,,Germany,Germany,https://www.wikidata.org/wiki/Q309966
-724783,Tawanda Chirewa,Q75178807,Chelmsford,United Kingdom,United Kingdom,,,England,Zimbabwe,https://www.wikidata.org/wiki/Q75178807
-725912,Antonín Kinský,Q124647398,Prague,Czech Republic,Czech Republic,Czech Republic,,Czech Republic,Czech Republic,https://www.wikidata.org/wiki/Q124647398
-728734,Alfie Devine,Q104772508,Warrington,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q104772508
-729264,Welington,Q104840356,São Paulo,Brazil,Brazil,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q104840356
-730861,Milos Kerkez,Q110874376,Vrbas,Serbia,Hungary;Serbia,,,Serbia and Montenegro,Hungary,https://www.wikidata.org/wiki/Q110874376
-730893,Tyrick Mitchell,Q96943831,London Borough of Brent,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q96943831
-732165,Ronnie Edwards,Q98971989,Harlow,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q98971989
-735570,João Gomes,Q103312425,Rio de Janeiro,Brazil,Brazil,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q103312425
-735571,Rodrigo Muniz,Q97097982,São Domingos do Prata,Brazil,Brazil,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q97097982
-73564,Jason Steele,Q509809,Newton Aycliffe,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q509809
-738269,Dante Cassanova,Q132068350,London,United Kingdom,,,,England,Jamaica,https://www.wikidata.org/wiki/Q132068350
-739443,Igor Thiago,Q83639138,Gama,Brazil,Brazil,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q83639138
-741228,Joe O'Brien-Whitmarsh,Q130053366,Dublin,Ireland,,,,Ireland,Ireland,https://www.wikidata.org/wiki/Q130053366
-741238,Omari Hutchinson,Q111145131,Redhill,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q111145131
-74230,Pablo Sarabia,Q510165,Madrid,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q510165
-742451,Carlos Forbs,Q114652561,Sintra,Portugal,Portugal,,,Portugal,Portugal,https://www.wikidata.org/wiki/Q114652561
-742943,Michał Rosiak,Q134454865,Białogard,Poland,Poland,,,Poland,Poland,https://www.wikidata.org/wiki/Q134454865
-743413,Nico O'Reilly,Q118645253,Manchester,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q118645253
-743498,Wilson Odobert,Q113464781,Meaux,France,France,,,France,France,https://www.wikidata.org/wiki/Q113464781
-743591,Savinho,Q99485542,São Mateus,Brazil,Brazil,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q99485542
-743597,Matheus França,Q109318489,Rio de Janeiro,Brazil,Brazil,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q109318489
-744149,Adam Wharton,Q113488911,Blackburn,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q113488911
-745191,Ramón Sosa,Q110160871,Maracaná,Paraguay,Paraguay,,,Paraguay,Paraguay,https://www.wikidata.org/wiki/Q110160871
-745716,Killian Cahill,,,,,,,Ireland,Ireland,
-746695,Kamaldeen Sulemana,Q86269576,Techiman,Ghana,Ghana,,,Ghana,Ghana,https://www.wikidata.org/wiki/Q86269576
-746740,Daniel Jebbison,Q106766809,Oakville,Canada,Canada;United Kingdom,,,Canada,Canada,https://www.wikidata.org/wiki/Q106766809
-747009,Justin Devenny,Q122089959,Irvine,United Kingdom,United Kingdom,,,Scotland,Northern Ireland,https://www.wikidata.org/wiki/Q122089959
-747153,Dan Gore,Q122835167,Manchester,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q122835167
-74810,Ben Mee,Q3637942,Sale,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q3637942
-748319,Carlos Alcaraz,Q88130791,La Plata,Argentina,Argentina,,,Argentina,Argentina,https://www.wikidata.org/wiki/Q88130791
-74960,Martin Dúbravka,Q510401,Žilina,Slovakia,Slovakia,,,CSSR,Slovakia,https://www.wikidata.org/wiki/Q510401
-75458,Robin Olsen,Q6799321,Malmö,Sweden,Sweden,,,Sweden,Sweden,https://www.wikidata.org/wiki/Q6799321
-75489,Niclas Füllkrug,Q326159,Hanover,Germany,Germany,,,Germany,Germany,https://www.wikidata.org/wiki/Q326159
-763079,Abdukodir Khusanov,Q111479885,Tashkent,Uzbekistan,Uzbekistan,Uzbekistan,,Uzbekistan,Uzbekistan,https://www.wikidata.org/wiki/Q111479885
-776890,Nicolas Jackson,Q100144350,Senegal,Senegal,Senegal,,,The Gambia,Senegal,https://www.wikidata.org/wiki/Q100144350
-777308,Zain Silcott-Duberry,Q123003862,London Borough of Hackney,United Kingdom,,,,England,England,https://www.wikidata.org/wiki/Q123003862
-796024,Jack Henry-Francis,Q130619915,London,United Kingdom,England;Ireland,,,England,Ireland,https://www.wikidata.org/wiki/Q130619915
-796300,Alfie Dorrington,Q123353679,Enfield,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q123353679
-800176,André,Q103876000,Algodões,Brazil,Brazil,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q103876000
-801734,Mathys Tel,Q108106700,Sarcelles,France,France,,,France,France,https://www.wikidata.org/wiki/Q108106700
-805714,Renato Veiga,Q116700351,Lisbon,Portugal,Portugal,,,Portugal,Portugal,https://www.wikidata.org/wiki/Q116700351
-808509,Danilo,Q99557093,Salvador,Brazil,Brazil,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q99557093
-811779,Alejandro Garnacho,Q111366053,Arroyomolinos,Spain,Argentina;Spain,,,Spain,Argentina,https://www.wikidata.org/wiki/Q111366053
-820374,Kobbie Mainoo,Q114703020,Stockport,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q114703020
-821522,Alfie Pond,Q110069543,Exeter,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q110069543
-823231,Dango Ouattara,Q108000402,Ouagadougou,Burkina Faso,Burkina Faso,,,Burkina Faso,Burkina Faso,https://www.wikidata.org/wiki/Q108000402
-823486,Michael Kayode,Q120668096,Borgomanero,Italy,Italy,,,Italy,Italy,https://www.wikidata.org/wiki/Q120668096
-827435,Max Merrick,Q132128998,High Wycombe,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q132128998
-840640,Sammy Braybrooke,Q115088341,Leicester,United Kingdom,,,,England,England,https://www.wikidata.org/wiki/Q115088341
-843595,Max Alleyne,Q123789134,Bristol,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q123789134
-845289,James McConnell,Q118767830,Newcastle upon Tyne,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q118767830
-845321,Kaelan Casey,Q115048295,Brentwood,United Kingdom,United Kingdom,,,,England,https://www.wikidata.org/wiki/Q115048295
-845809,Lewis Orford,Q123585123,London Borough of Havering,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q123585123
-847579,Isaac Heath,,,,,,,England,England,
-848682,Kosta Nedeljkovic,Q119719443,Smederevo,Serbia,Serbia,,,Serbia and Montenegro,Serbia,https://www.wikidata.org/wiki/Q119719443
-848753,Tommy Setford,Q123512560,Haarlem,Netherlands,United Kingdom,,,Netherlands,England,https://www.wikidata.org/wiki/Q123512560
+699771,Pedro Alemañ,Q115958019,Q10509,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q115958019
+702662,Adrián Verde,,,,,,,Spain,Spain,
+705395,Gerard Martín,Q121943745,Esplugues de Llobregat,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q121943745
+706138,Javi Llabrés,Q110234656,Inca,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q110234656
+707274,César Tárrega,Q110268348,Aldaia,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q110268348
+707359,Etienne Eto'o,Q123203539,Palma de Mallorca,Spain,,,,Spain,Cameroon,https://www.wikidata.org/wiki/Q123203539
+707572,Pau Víctor,Q97585789,Sant Cugat del Vallès,Spain,,,,Spain,Spain,https://www.wikidata.org/wiki/Q97585789
+708370,Juanpe Gil,,,,,,,Spain,Spain,
+708534,Alejandro Jay,,,,,,,Spain,Spain,
+709187,Nico Williams,Q104414736,Pamplona,Spain,Ghana;Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q104414736
+709215,Mikel Goti,Q107297844,Gorliz,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q107297844
+709336,Rubén Gómez,Q124478799,Alzira,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q124478799
+709372,Carlos Romero,Q113653321,Torrent,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q113653321
+709955,Ander Astralaga,Q116458410,Berango,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q116458410
+709957,Álex Valle,Q116681161,Badalona,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q116681161
+709969,Ilias Akhomach,Q100300095,Igualada,Spain,Morocco,,,Spain,Morocco,https://www.wikidata.org/wiki/Q100300095
+709971,Xavi Moreno,Q134513252,Torrelles de Llobregat,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q134513252
+709997,Lorenzo Aguado,Q121422716,Madrid,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q121422716
+709998,Lucas Alcázar,Q115492322,Leganés,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q115492322
+710004,Peter Federico,Q110244018,Madrid,Spain,Dominican Republic,,,Spain,Dominican Republic,https://www.wikidata.org/wiki/Q110244018
+710007,Fer Rodríguez,,,,,,,Spain,Spain,
+710474,Álvaro Aceves,Q116827418,Valladolid,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q116827418
+710484,Mario Maroto,Q131747895,Valladolid,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q131747895
+710671,Adama Boiro,Q124356417,Dakar,Senegal,Senegal;Spain,,,Senegal,Spain,https://www.wikidata.org/wiki/Q124356417
+710677,Iker Muñoz,Q116603156,Villafranca,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q116603156
+710679,Iker Benito,Q110624180,Miranda de Ebro,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q110624180
+711367,Egoitz Arana,Q114991881,Zarautz,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q114991881
+711380,Jon Balda,Q116671894,Anoeta,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q116671894
+711394,Javi Martón,Q107605559,Villafranca,Spain,,,,Spain,Spain,https://www.wikidata.org/wiki/Q107605559
+711625,José Ángel Carmona,Q111220958,El Viso del Alcor,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q111220958
+711626,Darío Benavides,Q123271700,Q5717072,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q123271700
+712107,Luiz Júnior,Q102410529,Picos,Brazil,Brazil,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q102410529
+71271,Adrián San Miguel,Q3557182,Seville,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q3557182
+713644,Bryan Zaragoza,Q109853508,Málaga,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q109853508
+715628,Damián Rodríguez,Q123282091,Ponteareas,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q123282091
+715679,Lalo Aguilar,Q117327682,Madrid,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q117327682
+715683,Naim García,Q108101354,Madrid,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q108101354
+718034,Abde Rebbach,Q112805598,Blida,Algeria,Algeria,,,Algeria,Algeria,https://www.wikidata.org/wiki/Q112805598
+718195,Ismael Sierra,Q140855461,Huesca,Spain,,,,Spain,Spain,https://www.wikidata.org/wiki/Q140855461
+718581,Lulo Dasilva,Q123934344,Seville,Spain,,,,Spain,Spain,https://www.wikidata.org/wiki/Q123934344
+719720,David Argüelles,Q111941542,Gijón,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q111941542
+719999,Andrés Castrín,Q110156344,Riotorto,Spain,,,,Spain,Spain,https://www.wikidata.org/wiki/Q110156344
+720038,Pablo Torre,Q111097366,Soto de la Marina,Spain,Spain,Spain,,Spain,Spain,https://www.wikidata.org/wiki/Q111097366
+72047,Iago Aspas,Q26380,Moaña,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q26380
+720518,Roberto Fernández,Q108120357,Puente Genil,Spain,,,,Spain,Spain,https://www.wikidata.org/wiki/Q108120357
+721660,Mikel Rodriguez,Q131295855,Getaria,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q131295855
+722351,Sergio Arribas,Q131905182,Burgos,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q131905182
+724520,Abde Ezzalzouli,Q109327842,Beni Mellal,Morocco,Morocco;Spain,,,Morocco,Morocco,https://www.wikidata.org/wiki/Q109327842
+730581,Loïc Badé,Q81741599,Sèvres,France,France,,,France,France,https://www.wikidata.org/wiki/Q81741599
+733576,Alberto Moleiro,Q108108918,Santa Cruz de Tenerife,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q108108918
+73517,Ørjan Nyland,Q869214,Volda Municipality,Norway,Norway,,,Norway,Norway,https://www.wikidata.org/wiki/Q869214
+735568,Natan,Q99738875,Itapecerica da Serra,Brazil,Brazil,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q99738875
+741251,Vicent Abril,,,,,,,Spain,Spain,
+741258,Sergi Domínguez,Q116866394,Barcelona,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q116866394
+741289,Youssef Enríquez,Q122188589,Madrid,Spain,Morocco;Spain,,,Spain,Morocco,https://www.wikidata.org/wiki/Q122188589
+741293,Pol Fortuny,Q116954262,Tarragona,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q116954262
+742201,Giuliano Simeone,Q111672750,Buenos Aires,Argentina,Argentina,Argentina,,Italy,Argentina,https://www.wikidata.org/wiki/Q111672750
+74229,Koke,Q276091,Madrid,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q276091
+742521,Jhon Solís,Q120639603,Guacarí,Colombia,Colombia,,,Colombia,Colombia,https://www.wikidata.org/wiki/Q120639603
+74294,Nemanja Gudelj,Q644989,Belgrade,Serbia,Serbia,Yugoslavia,,Jugoslawien (SFR),Serbia,https://www.wikidata.org/wiki/Q644989
+743387,Stanis Idumbo,Q114650493,Melun,France,DR Congo;France,,,France,Belgium,https://www.wikidata.org/wiki/Q114650493
+74857,Marc-André ter Stegen,Q160472,Mönchengladbach,Germany,Germany,,,Germany,Germany,https://www.wikidata.org/wiki/Q160472
+76467,Kiko Femenía,Q2269948,Sanet y Negrals,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q2269948
+764859,Williot Swedberg,Q107485012,Stockholm,Sweden,Sweden,Sweden,Sweden,Sweden,Sweden,https://www.wikidata.org/wiki/Q107485012
+766552,Alberto Flores,Q116810845,Fuentes de Andalucía,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q116810845
+766583,Kike Salas,Q113894431,Morón de la Frontera,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q113894431
+766723,Manu Bueno,Q118744483,Jerez de la Frontera,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q118744483
+767229,Diego Hormigo,Q119062858,Seville,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q119062858
+767255,Matías Árbol,,,,,,,Spain,Spain,
+769063,Luka Romero,Q96335553,Durango,Mexico,Argentina;Mexico;Spain,Argentina,,Mexico,Argentina,https://www.wikidata.org/wiki/Q96335553
+775605,Pablo Barrios,Q114924158,Madrid,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q114924158
+780630,Willy Kambwala,Q116821409,Kinshasa,DR Congo,DR Congo;France,,,DR Congo,France,https://www.wikidata.org/wiki/Q116821409
+783396,Ramón Terrats,Q101156112,Barcelona,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q101156112
+785353,Pablo Ibáñez,Q112237324,Pamplona,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q112237324
+799682,Warren Madrigal,Q99314924,San José,Costa Rica,Costa Rica,,,Costa Rica,Costa Rica,https://www.wikidata.org/wiki/Q99314924
+822331,Omar El Hilali,Q106368588,L'Hospitalet de Llobregat,Spain,Morocco,,,Spain,Morocco,https://www.wikidata.org/wiki/Q106368588
+82503,Aridane Hernández,Q5703986,Tuineje,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q5703986
+826224,Arnau Martínez,Q104439000,Premià de Dalt,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q104439000
+833884,Rafa Romero,,,,,,,Spain,Spain,
+834463,Iker Córdoba,Q131436813,Els Pallaresos,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q131436813
+834470,Dani Rodríguez,Q114834401,Astigarraga,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q114834401
+834483,Álex Padilla,Q114271394,Zarautz,Spain,Mexico;Spain,,,Spain,Mexico,https://www.wikidata.org/wiki/Q114271394
+834485,Unai Egiluz,Q114627806,Durango,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q114627806
+834486,Raúl Chasco,Q114221151,Burlada/Burlata,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q114221151
+834488,Aimar Duñabeitia,Q121364104,Guernica,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q121364104
+834491,Alejandro Rego,Q114628070,Bilbao,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q114628070
+834492,Iker Varela,Q115676564,Barakaldo,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q115676564
+834744,Antoniu Roca,Q122426118,Q15623,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q122426118
+834752,Unai Gómez,Q115186979,Bermeo,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q115186979
+834756,Julen Lartitegi,Q127664288,Busturia,Spain,,,,Spain,Spain,https://www.wikidata.org/wiki/Q127664288
+834764,Javi Guerra,Q110603901,Valencia,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q110603901
+841121,John Patrick,Q103845969,Madrid,Spain,Ireland;Spain,,,Spain,Ireland,https://www.wikidata.org/wiki/Q103845969
 849410,Valentín Barco,Q107542811,Buenos Aires,Argentina,Argentina,,,Argentina,Argentina,https://www.wikidata.org/wiki/Q107542811
-85177,Nathaniel Clyne,Q714067,Stockwell,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q714067
-854721,Ben Winterburn,Q131593074,,,United Kingdom,,,,England,https://www.wikidata.org/wiki/Q131593074
-854930,Jacob Slater,Q136357983,Sefton,United Kingdom,,,,,Ireland,https://www.wikidata.org/wiki/Q136357983
-855256,Alex Scott,Q106778648,Guernsey,Guernsey;United Kingdom,United Kingdom,,,Guernsey,England,https://www.wikidata.org/wiki/Q106778648
-855890,Jenson Metcalfe,Q129256414,Wigan,United Kingdom,,,,England,England,https://www.wikidata.org/wiki/Q129256414
-856479,Roman Dixon,Q129689290,Stafford,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q129689290
-857792,Ted Curd,Q123286149,Kingston upon Thames,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q123286149
-85941,Stefan Ortega,Q821646,Hofgeismar,Germany,Germany,,,Germany,Germany,https://www.wikidata.org/wiki/Q821646
-860078,Kaden Rodney,Q113586426,London Borough of Lambeth,United Kingdom,,,,England,England,https://www.wikidata.org/wiki/Q113586426
-862297,Nasser Djiga,Q108419463,Bobo-Dioulasso,Burkina Faso,Burkina Faso,,,Burkina Faso,Burkina Faso,https://www.wikidata.org/wiki/Q108419463
-864121,Abdul Fatawu,Q105812639,Tamale,Ghana,Ghana,,,Ghana,Ghana,https://www.wikidata.org/wiki/Q105812639
-864788,Habeeb Ogunneye,,,,,,,England,England,
-866246,Lucas Bergvall,Q115371638,Stockholm,Sweden,Sweden,,,Sweden,Sweden,https://www.wikidata.org/wiki/Q115371638
-866651,Henry Cartwright,Q136412327,,,United Kingdom,,,,England,https://www.wikidata.org/wiki/Q136412327
-866655,Tyler Dibling,Q115973966,Exeter,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q115973966
-867688,Jack Hinshelwood,Q118791841,Worthing,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q118791841
-867710,Tom Wilson-Brown,,,,,,,,England,
-867711,Will Alves,Q110479672,Leicester,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q110479672
-868920,Richard Olise,Q128797475,London,United Kingdom,United Kingdom,Nigeria;United Kingdom,France,England,England,https://www.wikidata.org/wiki/Q128797475
-874538,Ryan Trevitt,Q113586549,Guildford,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q113586549
-874902,Travis Patterson,Q130360244,Wolverhampton,United Kingdom,,,,,England,https://www.wikidata.org/wiki/Q130360244
-878151,Josh Robinson,Q137848843,London,United Kingdom,Jamaica;Malaysia;United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q137848843
-879768,Will Lankshear,Q123001113,Welwyn Garden City,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q123001113
-880245,Mateus Fernandes,Q114870703,Olhão,Portugal,Portugal,,,Portugal,Portugal,https://www.wikidata.org/wiki/Q114870703
-882172,Rio Kyerematen,Q140472017,,,Ghana;United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q140472017
-887433,Kadan Young,Q118870489,Worcester,United Kingdom,United Kingdom,,,,England,https://www.wikidata.org/wiki/Q118870489
-88755,Kevin De Bruyne,Q357984,Drongen,Belgium,Belgium,,,Belgium,Belgium,https://www.wikidata.org/wiki/Q357984
-888639,Ethan Wheatley,Q125585047,Stockport,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q125585047
-890290,Dean Huijsen,Q112184628,Amsterdam,Netherlands,Spain,Netherlands,,Netherlands,Spain,https://www.wikidata.org/wiki/Q112184628
-890718,Jimi Gower,Q134029256,Harold Wood,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q134029256
-890719,Ethan Nwaneri,Q114027518,Enfield,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q114027518
-890721,Myles Lewis-Skelly,Q118571844,Islington,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q118571844
-897481,Eric da Silva Moreira,Q118611497,Hamburg,Germany,Germany,,,Germany,Germany,https://www.wikidata.org/wiki/Q118611497
-900601,Alex Murphy,Q120868357,Galway,Ireland,Ireland,,,Ireland,Ireland,https://www.wikidata.org/wiki/Q120868357
-903189,Maldini Kacurri,Q130305495,Lewisham,United Kingdom,Albania;United Kingdom,,,England,Albania,https://www.wikidata.org/wiki/Q130305495
-906214,Sam Rak-Sakyi,Q122977589,London,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q122977589
-911424,Tyler Fredricson,Q132454617,Manchester,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q132454617
-91845,Heung-min Son,Q439722,Chuncheon,"Korea, South","Korea, South","Korea, South",,"Korea, South","Korea, South",https://www.wikidata.org/wiki/Q439722
-921662,Charlie Tasker,Q136032454,Brighton and Hove,United Kingdom,United Kingdom,,,,England,https://www.wikidata.org/wiki/Q136032454
-922472,Somto Boniface,Q123003333,United Kingdom,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q123003333
-922563,Oliver Scarles,Q115043822,Bromley,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q115043822
-922693,Archie Gray,Q114826394,Durham,United Kingdom,United Kingdom,United Kingdom,,England,England,https://www.wikidata.org/wiki/Q114826394
-922695,Martin Sherif,Q132160407,Liberia,Liberia,,,,,Netherlands,https://www.wikidata.org/wiki/Q132160407
-922698,Ishé Samuels-Smith,Q118854236,Manchester,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q118854236
-922769,Lewis Miley,Q118780753,Stanley,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q118780753
-923831,Leny Yoro,Q112039295,Saint-Maurice,France,France,,,France,France,https://www.wikidata.org/wiki/Q112039295
-92571,Aaron Cresswell,Q3603066,Liverpool,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q3603066
-92572,Joel Ward,Q2621755,Emsworth,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q2621755
-926952,Patrick Dorgu,Q121903982,Copenhagen,Denmark,Denmark,,,Denmark,Denmark,https://www.wikidata.org/wiki/Q121903982
-933017,Zach Abbott,Q113586764,London,United Kingdom,United Kingdom,,,,England,https://www.wikidata.org/wiki/Q113586764
-933900,Samuel Amo-Ameyaw,Q118869958,London Borough of Hackney,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q118869958
-936841,Kaiden Wilson,Q128797472,Bristol,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q128797472
-936842,Michael Golding,Q118870051,Kingston upon Thames,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q118870051
-936874,Tyrique George,Q123002942,London,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q123002942
-936901,Dominic Sadi,Q113588628,London Borough of Enfield,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q113588628
-938158,Marc Guiu,Q118472572,Granollers,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q118472572
-939290,Jayden Danns,Q118724922,Liverpool,United Kingdom,United Kingdom,Guyana;United Kingdom,,England,England,https://www.wikidata.org/wiki/Q118724922
-939615,Max Kinsey,Q131737337,Guildford,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q131737337
-940858,Leo Shahar,Q119522327,Tettenhall,United Kingdom,England;Israel;United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q119522327
-942497,Jahmai Simpson-Pusey,Q130740691,Manchester,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q130740691
-943549,Mark O'Mahony,Q121463467,Carrigaline,Ireland,,,,Ireland,Ireland,https://www.wikidata.org/wiki/Q121463467
-943560,Franco Umeh,,,,,,,,Ireland,
-944140,Trent Koné-Doherty,Q115208014,Derry,United Kingdom,United Kingdom,,,Northern Ireland,Ireland,https://www.wikidata.org/wiki/Q115208014
-953933,Jack Moorhouse,Q132454703,Manchester,United Kingdom,Ireland;United Kingdom,,,England,Ireland,https://www.wikidata.org/wiki/Q132454703
-954104,Jayden Meghoma,Q121307507,Slough,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q121307507
-954105,Jamaldeen Jimoh-Aloba,Q136338210,Birmingham,United Kingdom,United Kingdom,,,,England,https://www.wikidata.org/wiki/Q136338210
-954125,Kiano Dyer,Q123002504,Sutton Coldfield,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q123002504
-95424,Kyle Walker,Q59108,Sheffield,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q59108
-955253,Bastien Meupiyou,Q118876868,12th arrondissement of Paris,France,France,,,France,France,https://www.wikidata.org/wiki/Q118876868
-95810,Kieran Trippier,Q1083432,Bury,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q1083432
-95976,Alex McCarthy,Q887695,Guildford,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q887695
-963878,Daniel Adu-Adjei,Q124171260,Hammersmith,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q124171260
-963879,Archie Harris,Q140954980,Liverpool,United Kingdom,,,,England,Wales,https://www.wikidata.org/wiki/Q140954980
-964554,Josh Nichols,Q130668046,London Borough of Newham,United Kingdom,England;Nigeria,,,England,England,https://www.wikidata.org/wiki/Q130668046
-964561,Ismeal Kabia,Q130304859,Hengelo,Netherlands,,,,Netherlands,Netherlands,https://www.wikidata.org/wiki/Q130304859
-964690,Jayce Fitzgerald,,,,,,,,England,
-966671,Iwan Morgan,Q137752876,Cardiff,United Kingdom,,,,,Wales,https://www.wikidata.org/wiki/Q137752876
-967319,Romain Esse,Q116284933,Lambeth,Kingdom of England;United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q116284933
-973085,Carlos Baleba,Q113472432,Douala,Cameroon,Cameroon,,,Cameroon,Cameroon,https://www.wikidata.org/wiki/Q113472432
-978668,Joe Knight,,,,,,,,England,
-979064,Tony Yogane,Q130316133,Croydon,United Kingdom,,,,England,England,https://www.wikidata.org/wiki/Q130316133
-982097,Shumaira Mheuka,Q114907868,Birmingham,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q114907868
-983248,Callan McKenna,,,,,,,Scotland,Scotland,
-983702,Jacob Wright,Q124218890,Manchester,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q124218890
-983989,Facundo Buonanotte,Q113028093,Pérez,Argentina,Argentina;Italy,,,Argentina,Argentina,https://www.wikidata.org/wiki/Q113028093
-984593,Triston Rowe,Q136542147,Sandwell,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q136542147
-985544,Ben Broggio,Q130360133,Sutton Coldfield,United Kingdom,United Kingdom,,,,England,https://www.wikidata.org/wiki/Q130360133
-985546,Callum Olusesi,Q131573499,Lambeth,Kingdom of England;United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q131573499
-985691,Harrison Murray-Campbell,Q122978065,Luton,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q122978065
-986298,Joachim Kayi Sanda,Q118859388,Antony,France,France,,,France,France,https://www.wikidata.org/wiki/Q118859388
-991800,Luís Guilherme,Q114825343,Aracaju,Brazil,Brazil,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q114825343
-992686,Martial Godo,Q113586419,London,United Kingdom,Cote d'Ivoire;United Kingdom,,,England,Cote d'Ivoire,https://www.wikidata.org/wiki/Q113586419
-99331,Jannik Vestergaard,Q66358,Copenhagen,Denmark,Denmark,,,Denmark,Denmark,https://www.wikidata.org/wiki/Q66358
-994536,Claudio Echeverri,Q116463164,Resistencia,Argentina,Argentina,,,Argentina,Argentina,https://www.wikidata.org/wiki/Q116463164
-994604,Matai Akinmboni,Q111711024,Annapolis,United States,United States,,,United States,United States,https://www.wikidata.org/wiki/Q111711024
-996897,Diego Gómez,Q115978703,San Juan Bautista,Paraguay,Paraguay,,,Paraguay,Paraguay,https://www.wikidata.org/wiki/Q115978703
-999745,Damola Ajayi,Q131953986,London Borough of Lambeth,United Kingdom,United Kingdom,,,England,England,https://www.wikidata.org/wiki/Q131953986
+852727,Diego García,Q107014245,Madrid,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q107014245
+85288,Isco,Q80892,Benalmádena,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q80892
+85295,Iván Balliu,Q972933,Caldes de Malavella,Spain,Albania;Spain,Spain,,Spain,Albania,https://www.wikidata.org/wiki/Q972933
+856136,Carlos Giménez,Q115282309,Sedaví,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q115282309
+857818,Yáser Asprilla,Q108922253,Bajo Baudó,Colombia,Colombia,,,Colombia,Colombia,https://www.wikidata.org/wiki/Q108922253
+857830,Daniel Luna,Q63043278,Cali,Colombia,Colombia,,,Colombia,Colombia,https://www.wikidata.org/wiki/Q63043278
+857832,David Torres,Q115209745,Valladolid,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q115209745
+861410,Arda Güler,Q108159340,Altındağ,Türkiye,Türkiye,,,Türkiye,Türkiye,https://www.wikidata.org/wiki/Q108159340
+86202,Antonio Rüdiger,Q96755,Berlin,Germany,Germany,,,Germany,Germany,https://www.wikidata.org/wiki/Q96755
+864799,Stefan Bajcetic,Q113433814,Vigo,Spain,Spain,Serbia,,Spain,Spain,https://www.wikidata.org/wiki/Q113433814
+866541,Joao Urbáez,Q112259123,Móstoles,Spain,Dominican Republic;Spain,,,Spain,Dominican Republic,https://www.wikidata.org/wiki/Q112259123
+86784,Ricardo Rodríguez,Q666506,Zurich,Switzerland,Switzerland,,,Switzerland,Switzerland,https://www.wikidata.org/wiki/Q666506
+869458,Omar Sadik,Q123699497,Beni Mellal,Morocco,,,,Morocco,Morocco,https://www.wikidata.org/wiki/Q123699497
+872184,Tadeo Allende,Q117833940,Mina Clavero,Argentina,Argentina,,,Argentina,Argentina,https://www.wikidata.org/wiki/Q117833940
+88103,James Rodríguez,Q368441,Q216847,Colombia,Colombia;Spain,,,Colombia,Colombia,https://www.wikidata.org/wiki/Q368441
+882710,Ramón Martínez,Q132485549,Mula,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q132485549
+886047,Antonio Espigares,Q118809292,Granada,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q118809292
+888493,Alejo Veliz,Q112877211,Gödeken,Argentina,Argentina,,,Argentina,Argentina,https://www.wikidata.org/wiki/Q112877211
+890817,Dimitrios Stamatakis,Q118867749,Keratsini,Greece,,,,Greece,Greece,https://www.wikidata.org/wiki/Q118867749
+891923,Dawda Camara,Q109497337,Banyoles,Spain,Mali,,,Spain,Mauritania,https://www.wikidata.org/wiki/Q109497337
+892217,Eneko Ortiz,,,,,,,Spain,Spain,
+892221,Hugo Sotelo,Q106867353,Vigo,Spain,,,,Spain,Spain,https://www.wikidata.org/wiki/Q106867353
+892926,Leandro Antonetti,Q112107744,Murcia,Spain,United States,United States,,Spain,Puerto Rico,https://www.wikidata.org/wiki/Q112107744
+892929,Hugo Álvarez,Q109250855,Ourense,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q109250855
+892932,Miguel Román,Q124377511,Gondomar,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q124377511
+895326,Joel Roca,Q113628690,Camprodon,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q113628690
+895331,Dani Pérez,Q115157246,Seville,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q115157246
+895333,Koke Iglesias,Q125930118,Valladolid,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q125930118
+895334,Yarek Gasiorowski,Q114270349,Polinyà de Xúquer,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q114270349
+895458,Adrián Pica,Q130053390,Alba de Tormes,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q130053390
+895480,Adu Ares,Q112108197,Bilbao,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q112108197
+895591,Lander Pinillos,Q135635713,Pamplona,Spain,Spain,,,,Spain,https://www.wikidata.org/wiki/Q135635713
+897480,Noah Darvich,Q118465124,Bad Krozingen,Germany,Germany,,,Germany,Germany,https://www.wikidata.org/wiki/Q118465124
+904712,Justin Smith,Q113429986,16th arrondissement of Paris,France,Canada;France,,,France,Canada,https://www.wikidata.org/wiki/Q113429986
+905997,Pablo Durán,Q114906705,Tomiño,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q114906705
+906025,Ricard Artero,Q109424808,La Bisbal d'Empordà,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q109424808
+907813,Pablo Marín,Q110652731,Logroño,Spain,Spain,Spain,,Spain,Spain,https://www.wikidata.org/wiki/Q110652731
+908234,Oriol Comas,,,,,,,,Spain,
+908621,Nabil Aberdin,Q126000202,Paris,France,France,,,France,Morocco,https://www.wikidata.org/wiki/Q126000202
+916014,Isra Domínguez,,,,,,,Spain,Spain,
+917101,Rudy Kohon,Q141494289,,,Cote d'Ivoire;France,,,France,France,https://www.wikidata.org/wiki/Q141494289
+923915,Antal Yaakobishvili,Q124312643,Budapest,Hungary,Hungary,,,Hungary,Hungary,https://www.wikidata.org/wiki/Q124312643
+924610,Álvaro Cortés,Q121944083,Zaragoza,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q121944083
+926694,Arthur Vermeeren,Q113499581,Lier,Belgium,Belgium,,,Belgium,Belgium,https://www.wikidata.org/wiki/Q113499581
+926763,Chuki,Q130223651,Valladolid,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q130223651
+926849,Adrián Niño,Q117847874,Rota,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q117847874
+92947,Sergi Gómez,Q125945,Arenys de Mar,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q125945
+929864,Rafa Fernández,Q134884122,Pamplona,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q134884122
+930415,Antonio Gomis,Q119092118,Q10509,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q119092118
+932349,Diego Méndez,Q116196823,Móstoles,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q116196823
+932350,Álex Gil,Q124615213,Pedro Bernardo,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q124615213
+933350,Tincho Conde,Q131737599,Ourense,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q131737599
+933908,Ángel Ortiz,Q131905954,Almendralejo,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q131905954
+934169,Pablo Rivera,,,,,,,Spain,Spain,
+935230,Gonzalo García,Q118869601,Madrid,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q118869601
+935231,Víctor Muñoz,Q121422889,Barcelona,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q121422889
+935245,Raúl Asencio,Q122583363,Telde,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q122583363
+935281,David Jiménez,Q120511978,Madrid,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q120511978
+935300,Piri,,,,,,,Spain,Spain,
+935342,Alberto Collado,,,,,,,Spain,Spain,
+937941,Thierno Barry,Q116860945,Lyon,France,France,,,France,France,https://www.wikidata.org/wiki/Q116860945
+937945,Dani Díaz,Q128140004,Torrelavega,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q128140004
+937955,Héctor Fort,Q118876190,Barcelona,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q118876190
+937958,Lamine Yamal,Q113704154,Esplugues de Llobregat,Spain,Equatorial Guinea;Morocco;Spain,Morocco,Equatorial Guinea,Spain,Spain,https://www.wikidata.org/wiki/Q113704154
+938144,Diego Kochen,Q114842082,Miami,United States,Peru;United States;Venezuela,,,United States,United States,https://www.wikidata.org/wiki/Q114842082
+938145,Áron Yaakobishvili,Q114842546,Budapest,Hungary,Hungary,,,Hungary,Hungary,https://www.wikidata.org/wiki/Q114842546
+938146,Adam Aznou,Q117288501,Barcelona,Spain,Morocco;Spain,,,Spain,Morocco,https://www.wikidata.org/wiki/Q117288501
+938148,Landry Farré,,,,,,,Cote d'Ivoire,Spain,
+938150,Alexis Olmedo,Q122152586,Manresa,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q122152586
+938722,Oier Gastesi,Q120558534,Altsasu – Alsasua,Spain,,,,Spain,Spain,https://www.wikidata.org/wiki/Q120558534
+938729,Mikel Jauregizar,Q123698330,Bermeo,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q123698330
+93936,Kike García,Q1748315,Motilla del Palancar,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q1748315
+939374,Yoel Lago,Q126143747,Mondariz,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q126143747
+941080,Jon García,Q120697345,Pamplona,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q120697345
+941869,Yellu Santiago,Q111717577,El Estrecho de San Ginés,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q111717577
+941883,Martín Tejón,Q129259801,Vilamarxant,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q129259801
+94308,Marko Dmitrovic,Q4162928,Subotica,Serbia,Serbia,,,Jugoslawien (SFR),Serbia,https://www.wikidata.org/wiki/Q4162928
+943837,Vitor Roque,Q111016177,Timóteo,Brazil,Brazil,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q111016177
+945500,Rayane Belaid,Q124911780,Orihuela,Spain,Morocco;Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q124911780
+945702,Sebas Wade,Q140627098,Palma de Mallorca,Spain,United Kingdom,,,Spain,England,https://www.wikidata.org/wiki/Q140627098
+945709,Dani Requena,Q118903035,Cenes de la Vega,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q118903035
+945767,Hugo Solozábal,,,,,,,Spain,Spain,
+946269,Alex Almansa,Q140453756,Sant Cugat del Vallès,Spain,,,,Spain,Spain,https://www.wikidata.org/wiki/Q140453756
+947431,David López,Q124338531,Palma de Mallorca,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q124338531
+948254,Marco de las Sías,,,,,,,Spain,Spain,
+948260,Hugo de Llanos,Q124684552,Ciempozuelos,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q124684552
+948273,Mario Martín,Q115152735,Sonseca,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q115152735
+948275,Álvaro Rodríguez,Q114901851,Palamós i Sant Joan,Spain,Spain;Uruguay,Uruguay,,Spain,Uruguay,https://www.wikidata.org/wiki/Q114901851
+948278,Jacobo Ramón,Q121817143,Madrid,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q121817143
+948279,Chema Andrés,Q127932393,Valencia,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q127932393
+949116,Ro Abajas,,,,,,,Spain,Spain,
+949489,Abdoulaye Keita,Q110142659,Toledo,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q110142659
+953901,Santiago Mouriño,Q116863669,Montevideo,Uruguay,Uruguay,,,Uruguay,Uruguay,https://www.wikidata.org/wiki/Q116863669
+95641,Darko Brasanac,Q3702760,Čajetina,Serbia,Serbia,,,Jugoslawien (SFR),Serbia,https://www.wikidata.org/wiki/Q3702760
+960571,Jones El-Abdellaoui,Q113574233,Veitvet,Norway,Morocco;Norway,,,Norway,Morocco,https://www.wikidata.org/wiki/Q113574233
+961087,Pablo García,Q131905115,Seville,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q131905115
+961948,Marcos Fernández,Q135089855,Cambrils,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q135089855
+962110,Pau Cubarsí,Q118473161,Estanyol,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q118473161
+962111,Andrés Cuenca,Q123186203,Adamuz,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q123186203
+962124,Daniel Yáñez,Q123527672,Cádiz,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q123527672
+962145,Arkaitz Mariezkurrena,Q131295995,Astigarraga,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q131295995
+964190,Luken Beitia,Q124218201,Elgoibar,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q124218201
+96718,Óscar de Marcos,Q286981,Elciego,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q286981
+971570,Endrick,Q110644260,Taguatinga,Brazil,Brazil,,,Brazil,Brazil,https://www.wikidata.org/wiki/Q110644260
+971774,Xavi Pleguezuelo,Q124645979,Palma de Mallorca,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q124645979
+973314,Sergio Mestre,Q131005151,Boadilla del Monte,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q131005151
+973690,Luca Lohr,,,,,,,Spain,Spain,
+982007,Ekain Orobengoa,Q131296162,Oiartzun,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q131296162
+982848,Raúl Jiménez,Q118876497,Catral,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q118876497
+991158,Guillermo Ruiz,,,,,,,Spain,Spain,
+99343,Ander Herrera,Q1639968,Bilbao,Spain,Spain,Spain,,Spain,Spain,https://www.wikidata.org/wiki/Q1639968
+99353,Portu,Q15917247,Beniel,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q15917247
+99922,Marc Bartra,Q310625,Sant Jaume dels Domenys,Spain,Spain,,,Spain,Spain,https://www.wikidata.org/wiki/Q310625
