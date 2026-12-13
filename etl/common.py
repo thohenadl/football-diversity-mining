@@ -13,7 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / "data" / "raw"
 REVIEW = ROOT / "data" / "review"
-DB_PATH = ROOT / "data" / "football.db"
+DB_PATH = Path(os.environ.get("FDM_DB", ROOT / "data" / "football.db"))  # FDM_DB z.B. für Tests an einer Kopie
 SCHEMA = ROOT / "db" / "schema.sql"
 
 DATASET_BASE = "https://pub-e682421888d945d684bcae8890b0ec20.r2.dev/data"

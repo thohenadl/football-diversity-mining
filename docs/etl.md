@@ -5,15 +5,17 @@ Zurück zur [Übersicht](README.md)
 ## Inhalt
 | Datei | Aufgabe | liest | schreibt |
 |---|---|---|---|
-| `common.py` | Pfade, DB-Verbindung, `get_or_create`, `country` (Ländernamen-Aliase), `source`, `http_get` | – | – |
+| `migrate.py` | Schema anlegen bzw. offene Migrationen anwenden (ruft `load.py` automatisch auf) | `db/` | DB-Schema |
+| `backup.py` | konsistente Sicherung nach `data/backup/`, behält die letzten 10 | DB | `data/backup/` |
+| `common.py` | Pfade (`FDM_DB` überschreibt den DB-Pfad), DB-Verbindung, `get_or_create`, `country` (Ländernamen-Aliase), `source`, `http_get` | – | – |
 | `download.py` | Rohdaten von transfermarkt-datasets herunterladen | Web | `data/raw/` |
-| `load.py` | Datenbank neu aufbauen (`--club`/`--league`, `--season`) | `data/raw/`, `data/review/` | `data/football.db` |
-| `enrich_youth.py` | Jugendvereine aus Wikipedia, Länder aus Wikidata; mit Cache | Web, DB, `data/cache/` | `youth_career`, `data/cache/youth.json` |
+| `load.py` | Datenbank inkrementell ergänzen (`--club`/`--league`, `--season`) | `data/raw/`, `data/review/` | `data/football.db` |
+| `enrich_youth.py` | Jugendvereine aus Wikipedia, Länder aus Wikidata; nur Spieler ohne Einträge | Web, DB | `youth_career` |
 | `suggest_migration.py` | Migrationsvorschläge für neue Kaderspieler anhängen | DB, `data/raw/` | `data/review/migration.csv` |
 | `import_review.py` | geprüfte Zeilen (`verified=1`) importieren; `load.py` ruft es automatisch auf | `data/review/` | `migration_background` |
 | `checks.py` | Konsistenzprüfungen; Exit-Code 1 bei Fehlern | DB, `data/raw/` | – |
 
-Reihenfolge: `download` → `load` → `suggest_migration` → `enrich_youth` → `checks`
+Reihenfolge: `backup` → `download` → `load` → `suggest_migration` → `enrich_youth` → `backup` → `checks`
 
 ## Contracts
 - **Nur die Standardbibliothek.** Neue Abhängigkeiten nur nach Absprache.
@@ -23,9 +25,14 @@ Reihenfolge: `download` → `load` → `suggest_migration` → `enrich_youth` �
 - **Länder nur über `common.country()`.** Neue Namensvarianten kommen als Eintrag in `COUNTRY_ALIASES`;
   kanonisch sind die Transfermarkt-Namen.
 - **Anlegen über `get_or_create`** mit externem Schlüssel, damit Läufe idempotent bleiben.
-- **`load.py` löscht die Datenbank.** Daten aus `enrich_*` gehen dabei verloren. Deshalb cachen `enrich_*`-Skripte
-  ihre Web-Ergebnisse in `data/cache/`, damit ein erneuter Lauf sie ohne Web-Anfragen wieder einträgt.
-- **Mehrere Ligen immer gemeinsam laden** (`--league L1 --league IT1 ...`), sonst fehlen die anderen Ligen in der neuen Datenbank.
+- **Inkrementell, nie löschen:** Kein Skript löscht die Datenbank oder vorhandene Daten aus Quellen.
+  `load.py` überspringt vorhandene Spiele (`tm_game_id`) samt Aufstellung und Ereignissen und ergänzt bei
+  bestehenden Zeilen nur leere Felder. Ligen und Vereine können einzeln nachgeladen werden.
+- **Was recherchiert ist, wird nicht erneut recherchiert:** `enrich_*`-Skripte verarbeiten nur Datensätze
+  ohne Ergebnis.
+- **Ausnahme Review-Daten:** `import_review.py` ersetzt `migration_background` vollständig aus `data/review/`,
+  weil dort die Quelle liegt.
+- **Nicht parallel schreiben:** `load.py` nicht laufen lassen, während ein `enrich_*`-Lauf schreibt (SQLite-Sperre).
 - **Anreicherungen sind fortsetzbar:** Ein `enrich_*`-Skript verarbeitet nur, was noch fehlt, und committet
   nach jedem Datensatz. Ein Abbruch verliert dann nichts.
 - **Jede recherchierte Zeile bekommt eine `source`** (URL und Publisher).

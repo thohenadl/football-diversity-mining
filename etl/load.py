@@ -1,5 +1,9 @@
-"""Baut data/football.db neu auf: Pflichtspiele, Aufstellungen, Wechsel, Ereignisse,
+"""Ergänzt data/football.db inkrementell: Pflichtspiele, Aufstellungen, Wechsel, Ereignisse,
 Spieler, Nationalitäten und Marktwertverlauf aus transfermarkt-datasets.
+
+Die Datenbank wird nie gelöscht. Spiele, die schon in der DB sind (tm_game_id), werden samt
+Aufstellung und Ereignissen übersprungen; neue Spiele, Spieler und Marktwerte kommen dazu.
+Bestehende Werte werden nicht überschrieben (nur leere Felder ergänzt).
 
   python etl/load.py --club 27 --season 2024        # MVP: FC Bayern 2024/25
   python etl/load.py --league L1 --season 2024      # Stufe 2: alle Bundesliga-Vereine
@@ -8,8 +12,9 @@ Spieler, Nationalitäten und Marktwertverlauf aus transfermarkt-datasets.
 import argparse
 import collections
 
-from common import DATASET_HOME, DB_PATH, SCHEMA, connect, country, get_or_create, read_csv, source
+from common import DATASET_HOME, DB_PATH, country, get_or_create, read_csv, source
 import import_review
+from migrate import ensure_schema
 
 # Pflichtspiele: alles außer Länderspielen (Testspiele enthält der Datensatz nicht)
 COMPETITION_TYPES = {"domestic_league": "Liga", "domestic_cup": "Pokal",
@@ -78,10 +83,8 @@ def main():
     comps = {c["competition_id"]: c for c in read_csv("competitions")}
     clubs_raw = {c["club_id"]: c for c in read_csv("clubs")}
 
-    DB_PATH.parent.mkdir(parents=True, exist_ok=True)
-    DB_PATH.unlink(missing_ok=True)
-    con = connect()
-    con.executescript(SCHEMA.read_text())
+    con = ensure_schema()
+    existing_games = dict(con.execute("SELECT CAST(tm_game_id AS TEXT), match_id FROM match"))
 
     for code, is_goal in EVENT_TYPES.items():
         get_or_create(con, "event_type", {"code": code}, {"is_goal": is_goal})
@@ -129,6 +132,7 @@ def main():
 
     # ---------- Spiele ----------
     match_id, club_id = {}, {}
+    new_games = set()
     for gid, g in sorted(games.items(), key=lambda kv: kv[1]["date"]):
         for side in ("home", "away"):
             tm = g[f"{side}_club_id"]
@@ -138,6 +142,10 @@ def main():
             for side in ("home", "away"):
                 con.execute("INSERT OR IGNORE INTO league_membership VALUES (?,?,?)",
                             (club_id[g[f"{side}_club_id"]], season_id, comp_id))
+        if gid in existing_games:  # schon geladen: Spiel, Aufstellung und Ereignisse bleiben unverändert
+            match_id[gid] = existing_games[gid]
+            continue
+        new_games.add(gid)
         match_id[gid] = con.execute(
             "INSERT INTO match (season_id, competition_id, round, kickoff, home_club_id, away_club_id,"
             " venue, penalties_home, penalties_away, awarded_home, awarded_away, tm_game_id, source_id)"
@@ -171,7 +179,7 @@ def main():
     app_id = {}  # (game_id, tm_player_id) -> appearance_id
     for l in read_csv("game_lineups"):
         gid = l["game_id"]
-        if gid not in games:
+        if gid not in new_games:
             continue
         key = (gid, l["player_id"])
         if key in app_id:
@@ -200,7 +208,7 @@ def main():
     # ---------- Ereignisse ----------
     for e in read_csv("game_events"):
         gid = e["game_id"]
-        if gid not in games or not e["player_id"]:
+        if gid not in new_games or not e["player_id"]:
             continue
         minute = as_int(e["minute"])
         if e["type"] == "Substitutions":
@@ -231,7 +239,7 @@ def main():
     # ---------- Kader der Fokus-Vereine ----------
     focus_ids = [club_id[c] for c in focus if c in club_id]
     con.execute(f"""
-        INSERT INTO squad_membership (player_id, club_id, season_id, shirt_number)
+        INSERT OR IGNORE INTO squad_membership (player_id, club_id, season_id, shirt_number)
         SELECT a.player_id, a.club_id, ?,
                (SELECT a2.shirt_number FROM appearance a2 JOIN match m2 ON m2.match_id = a2.match_id
                 WHERE a2.player_id = a.player_id AND a2.club_id = a.club_id AND m2.season_id = ?
@@ -241,7 +249,9 @@ def main():
         WHERE m.season_id = ? AND a.club_id IN ({','.join('?' * len(focus_ids))})
         GROUP BY a.player_id, a.club_id""", (season_id, season_id, season_id, *focus_ids))
 
-    # ---------- Marktwertverlauf (gesamte Karriere) ----------
+    # ---------- Marktwertverlauf (gesamte Karriere), für alle Spieler der DB ----------
+    player_id.update({str(t): p for t, p in con.execute("SELECT tm_player_id, player_id FROM player")})
+    before = con.execute("SELECT COUNT(*) FROM market_value").fetchone()[0]
     for v in read_csv("player_valuations"):
         if v["player_id"] not in player_id:
             continue
@@ -254,13 +264,13 @@ def main():
                     " VALUES (?,?,?,?,?)",
                     (player_id[v["player_id"]], v["date"][:10], as_int(v["market_value_in_eur"]),
                      vclub, dataset_src))
-        stats["Marktwerte"] += 1
+    stats["Marktwerte neu"] = con.execute("SELECT COUNT(*) FROM market_value").fetchone()[0] - before
 
     con.commit()
     stats["Migrationseinträge aus Review"] = import_review.run(con)
     con.commit()
 
-    print(f"{len(match_id)} Spiele, {len(player_id)} Spieler, {len(app_id)} Appearances -> {DB_PATH}")
+    print(f"{len(match_id)} Spiele ausgewählt, davon {len(new_games)} neu; {len(app_id)} neue Appearances -> {DB_PATH}")
     for k, v in sorted(stats.items()):
         print(f"  {k}: {v}")
 

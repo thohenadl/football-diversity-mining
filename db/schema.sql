@@ -1,6 +1,14 @@
 -- Football Diversity Mining – normalisiertes Schema (3NF), SQLite-Dialekt
 PRAGMA foreign_keys = ON;
 
+-- ---------- Verwaltung ----------
+-- Angewendete Migrationen aus db/migrations/ (Dateiname). Eine neue DB aus diesem Schema gilt als
+-- auf dem Stand aller vorhandenen Migrationen.
+CREATE TABLE schema_migration (
+  version     TEXT PRIMARY KEY,                -- z.B. '002_add_column.sql'
+  applied_at  TEXT NOT NULL
+);
+
 -- ---------- Stammdaten ----------
 CREATE TABLE country (
   country_id   INTEGER PRIMARY KEY,

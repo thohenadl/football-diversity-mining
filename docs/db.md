@@ -5,7 +5,8 @@ Zurück zur [Übersicht](README.md)
 ## Inhalt
 | Datei | Inhalt |
 |---|---|
-| `schema.sql` | Alle Tabellen, Constraints und Views (SQLite-Dialekt) |
+| `schema.sql` | Alle Tabellen, Constraints und Views (SQLite-Dialekt): Stand für neue Datenbanken |
+| `migrations/NNN_<beschreibung>.sql` | Schemaänderungen für bestehende Datenbanken, in Namensreihenfolge angewendet |
 
 ## Contracts
 - **Einzige Quelle für die Struktur:** Tabellen, Spalten und Views stehen nur in `schema.sql`. Skripte legen keine Tabellen an.
@@ -20,10 +21,16 @@ Zurück zur [Übersicht](README.md)
   Ausnahme ist `GROUP_CONCAT` in den Views; das hieße dort `STRING_AGG`.
 - **Kommentare:** Jede nicht selbsterklärende Spalte bekommt einen Kommentar in `schema.sql`.
 
+- **Migrationen:** Die Datenbank wird nicht neu aufgebaut. Jede Schemaänderung kommt deshalb in beide Dateien:
+  in `schema.sql` und als neue Migration. `etl/migrate.py` wendet offene Migrationen an und vermerkt sie in
+  `schema_migration`; `load.py` ruft das automatisch auf. Migrationen werden nie nachträglich geändert.
+
 ## Erweitern
 1. Tabelle, Spalte oder View in `schema.sql` ergänzen und prüfen: `sqlite3 :memory: < db/schema.sql`
+   Dieselbe Änderung als `db/migrations/NNN_<beschreibung>.sql` anlegen (nächste freie Nummer), vorher
+   `python3 etl/backup.py`, dann `python3 etl/migrate.py`.
 2. Befüllung in `etl/load.py` oder einem `etl/enrich_*.py` ergänzen.
 3. Bei Bedarf einen Check in `etl/checks.py` ergänzen.
 4. Den Datenmodell-Abschnitt in der Root-[README](../README.md) anpassen, wenn sich das Modell ändert.
 
-Eine Migration gibt es nicht: `load.py` baut die Datenbank bei jedem Lauf neu aus `schema.sql` auf.
+Beim Ändern einer View: In der Migration `DROP VIEW IF EXISTS ...` und danach `CREATE VIEW ...`.

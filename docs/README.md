@@ -25,8 +25,10 @@ einer eigenen Datei in `docs/`. Neue Ordner werden hier eingetragen und bekommen
 ## Globale Contracts
 
 1. **Das Schema ist die Wahrheit.** Jede Tabelle, Spalte und View steht in `db/schema.sql`, und nirgends sonst.
-2. **Die Datenbank ist reproduzierbar.** `data/football.db` lässt sich jederzeit aus `data/raw/` und
-   `data/review/` neu erzeugen. Darin steht nichts, das es nur dort gibt.
+2. **Die Datenbank ist dauerhaft und wächst inkrementell.** `data/football.db` wird nie gelöscht. Was einmal
+   geladen oder recherchiert ist (Spiele, Spieler, Jugendvereine), bleibt bestehen und wird nicht erneut
+   geholt. Neue Läufe ergänzen nur, was fehlt. Weil die Datenbank damit Daten enthält, die es nur dort gibt,
+   wird sie mit `etl/backup.py` gesichert.
 3. **Handarbeit wird versioniert.** Alles, was ein Mensch oder ein Research-Lauf prüft oder korrigiert,
    liegt in `data/review/`, nie nur in der Datenbank.
 4. **Jede Angabe hat eine Herkunft.** Recherchierte Werte verweisen auf eine Zeile in `source`.
@@ -38,7 +40,7 @@ einer eigenen Datei in `docs/`. Neue Ordner werden hier eingetragen und bekommen
 
 | Vorhaben | Wohin |
 |---|---|
-| neue Tabelle, Spalte oder View | `db/schema.sql`, Regeln in [db.md](db.md) |
+| neue Tabelle, Spalte oder View | `db/schema.sql` **und** Migration in `db/migrations/`, Regeln in [db.md](db.md) |
 | neue Datenquelle oder Anreicherung | neues Skript `etl/enrich_<thema>.py`, Regeln in [etl.md](etl.md) |
 | neue manuell geprüfte Daten | neue CSV in `data/review/`, Regeln in [data-review.md](data-review.md) |
 | neue Konsistenzprüfung | `etl/checks.py` (`ERRORS` oder `HINTS`) |

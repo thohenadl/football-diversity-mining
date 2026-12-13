@@ -27,7 +27,8 @@
   20 Vereine mit 380 Ligaspielen plus Coppa Italia, Supercoppa und europäischen Spielen; alle Checks grün.
 - [x] Sonderfall Fiorentina – Inter (fortgesetzt ab Minute 16, Wiedereinwechslungen) im Check berücksichtigt
 - [x] Historische Geburtsstaaten der Serie-A-Kader zugeordnet (18 Spieler)
-- [ ] Jugendvereine Serie A (läuft; Bundesliga kommt aus `data/cache/youth.json`)
+- [ ] Jugendvereine Serie A (läuft)
+- [x] Datenbank dauerhaft und inkrementell: kein Neuaufbau, keine erneute Recherche, Migrationen und Backups
 - [ ] 793 Migrationsvorschläge Serie A (Bezugsland Italien) prüfen → Research-Prüfung
 - [ ] Premier League, LaLiga, Ligue 1
 `python3 etl/load.py --league L1 --league GB1 --league ES1 --league IT1 --league FR1 --season 2024`

@@ -21,8 +21,9 @@ Jede recherchierte Angabe verweist auf einen Eintrag in der Tabelle `source`.
 Python ≥ 3.10, nur Standardbibliothek. Die Befehle laufen im Repo-Root.
 
 ```bash
+python3 etl/backup.py                           # Datenbank sichern (data/backup/)
 python3 etl/download.py                         # Rohdaten nach data/raw/ (~190 MB)
-python3 etl/load.py --club 27 --season 2024     # baut data/football.db neu (FC Bayern = TM-ID 27)
+python3 etl/load.py --league L1 --league IT1 --season 2024   # ergänzt data/football.db inkrementell
 python3 etl/enrich_youth.py                     # Jugendvereine (Wikipedia, gedrosselt, ~10–20 min)
 python3 etl/suggest_migration.py                # Vorschläge -> data/review/migration.csv
 #   ... CSV prüfen, ergänzen, verified=1 setzen ...
@@ -30,9 +31,10 @@ python3 etl/import_review.py                    # geprüfte Einträge importiere
 python3 etl/checks.py                           # Konsistenzchecks, Exit-Code 1 bei Fehlern
 ```
 
-`load.py` baut die Datenbank jedes Mal komplett neu auf. Geprüfte Migrationsdaten bleiben in
-`data/review/migration.csv` erhalten und werden automatisch wieder eingespielt. Jugendvereine
-musst du nach jedem `load.py` mit `enrich_youth.py` neu laden.
+Die Datenbank ist dauerhaft: `load.py` ergänzt nur neue Spiele, Spieler und Marktwerte, und
+`enrich_youth.py` recherchiert nur Spieler ohne Jugendvereine. Schemaänderungen laufen über
+`db/migrations/` (siehe [docs/db.md](docs/db.md)). Weil die Datenbank Recherchen enthält, die es nur dort
+gibt, regelmäßig `etl/backup.py` ausführen.
 
 Optional: `FDM_CONTACT="name@example.org"` setzt eine Kontaktangabe im User-Agent, wie es die
 Wikimedia-Richtlinie empfiehlt. Das verringert die Drosselung durch Wikipedia.

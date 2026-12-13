@@ -9,7 +9,7 @@ in `docs/`. Befehle, Quellen und bekannte Lücken stehen in
 
 ## Befehle
 ```bash
-python3 etl/download.py && python3 etl/load.py --club 27 --season 2024 && python3 etl/checks.py
+python3 etl/backup.py && python3 etl/load.py --league L1 --league IT1 --season 2024 && python3 etl/checks.py
 ```
 Es gibt keine Test-Suite. `etl/checks.py` ist der Abnahmetest: Er muss mit Exit-Code 0 enden. Ad-hoc-Abfragen
 laufen über `sqlite3 data/football.db`.
@@ -18,9 +18,9 @@ laufen über `sqlite3 data/football.db`.
 - **Das Schema [db/schema.sql](db/schema.sql) ist die einzige Wahrheit.** Es muss in 3NF bleiben: Abgeleitetes
   (Ergebnis, Saison eines Datums, Ausbildungsland) gehört in Views, nicht in Spalten. Spieler und Verein eines
   Ereignisses ergeben sich immer über `appearance`, nie über eigene Spalten in `match_event` oder `substitution`.
-- **`load.py` baut die Datenbank bei jedem Lauf neu auf** (löscht `data/football.db`). Was manuell kuratiert wird,
-  lebt deshalb außerhalb der Datenbank in `data/review/*.csv` und wird beim Laden wieder eingespielt
-  (`import_review.run`). Daten aus Web-Anreicherung (`enrich_youth.py`) müssen nach jedem Load neu geholt werden.
+- **Die Datenbank ist dauerhaft und wird nie gelöscht.** `load.py` ergänzt inkrementell, `enrich_*` recherchiert
+  nur Fehlendes. Schemaänderungen immer in `schema.sql` und als Migration in `db/migrations/`. Vor riskanten
+  Schritten `python3 etl/backup.py`. Kuratiertes liegt in `data/review/*.csv` (`import_review.run`).
 - **Externe IDs** (`tm_club_id`, `tm_player_id`, `tm_game_id`, `competition.tm_code`) dienen als natürliche
   Schlüssel für Upserts über `common.get_or_create`. Interne IDs sind Surrogatschlüssel.
 - **Herkunft belegen:** Jede recherchierte Angabe bekommt eine `source`-Zeile.
