@@ -6,6 +6,7 @@ Zurück zur [Übersicht](README.md) · [data/](data.md)
 | Datei | Inhalt | Import |
 |---|---|---|
 | `migration.csv` | Migrationshintergrund je Spieler und Bezugsland (Destatis-Definition) | `etl/import_review.py`, automatisch bei `load.py` |
+| `player_birth.csv` | Geburtsort/-land und weitere Staatsangehörigkeiten, wo die Quelle sie nicht liefert | `etl/import_review.py`, automatisch bei `load.py` |
 
 ### `migration.csv`
 | Spalte | Bedeutung |
@@ -18,13 +19,25 @@ Zurück zur [Übersicht](README.md) · [data/](data.md)
 | `source_url` | Beleg, z.B. ein Wikipedia-Artikel |
 | `verified` | `1` = geprüft; nur diese Zeilen werden importiert |
 
+### `player_birth.csv`
+| Spalte | Bedeutung |
+|---|---|
+| `tm_player_id`, `player_name` | Spieler |
+| `birth_place`, `birth_country` | überschreiben die Werte aus transfermarkt-datasets; leer = unverändert |
+| `extra_citizenship` | weitere Staatsangehörigkeiten, getrennt mit `;` (nicht die Verbandsnationalität) |
+| `source_url` | Beleg, falls vorhanden; leer bei manueller Angabe (dann in `description` vermerkt) |
+| `description` | Herkunft der Angabe |
+| `verified` | `1` = übernehmen |
+
 ## Contracts
 - **Diese Dateien sind die Quelle, die Datenbank ist die Kopie.** Korrekturen immer hier.
 - **Format:** UTF-8-CSV mit Kopfzeile. Ländernamen kanonisch wie in `etl/common.py`
   (z.B. `Cote d'Ivoire`, `Bosnia-Herzegovina`).
 - **Eine Zeile je Spieler, Bezugsland und Herkunftsland.** Mehrere Zeilen pro Spieler sind erlaubt, zum Beispiel
   `self` mit Geburtsland und `parent` mit der Herkunft der Eltern.
-- **`verified=1` nur mit Beleg:** `source_url` muss die Aussage in `description` stützen.
+- **Ausnahme `player_birth.csv`:** Geburtsort und -land sind nicht sensibel. Eine manuelle Angabe ohne URL ist
+  erlaubt, wenn `description` sie als „Manuelle Angabe“ kennzeichnet.
+- **`verified=1` nur mit Beleg** (für `migration.csv`): `source_url` muss die Aussage in `description` stützen.
   Unbelegtes wie Wissen aus dem Gedächtnis oder ein Hinweis aus einem Review bleibt `verified=0` und wird in
   `description` als „PRÜFEN“ markiert.
 - **Maßstab für `verified=1`** (festgelegt nach der Research-Prüfung von Stufe 2):
