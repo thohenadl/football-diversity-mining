@@ -22,7 +22,14 @@
 - Aufwand liegt vor allem in der Migrationsprüfung (~500 Kaderspieler) und in der Laufzeit von
   `enrich_youth.py` wegen der Wikipedia-Drosselung.
 
-## Stufe 3 – Top-5-Ligen Europas
+## Stufe 3 – Top-5-Ligen Europas (in Arbeit)
+- [x] Serie A geladen: `python3 etl/load.py --league L1 --league IT1 --season 2024`.
+  20 Vereine mit 380 Ligaspielen plus Coppa Italia, Supercoppa und europäischen Spielen; alle Checks grün.
+- [x] Sonderfall Fiorentina – Inter (fortgesetzt ab Minute 16, Wiedereinwechslungen) im Check berücksichtigt
+- [x] Historische Geburtsstaaten der Serie-A-Kader zugeordnet (18 Spieler)
+- [ ] Jugendvereine Serie A (läuft; Bundesliga kommt aus `data/cache/youth.json`)
+- [ ] 793 Migrationsvorschläge Serie A (Bezugsland Italien) prüfen → Research-Prüfung
+- [ ] Premier League, LaLiga, Ligue 1
 `python3 etl/load.py --league L1 --league GB1 --league ES1 --league IT1 --league FR1 --season 2024`
 - Der Migrationshintergrund wird je Spieler relativ zum Land seines Vereins bestimmt. Das Schema
   unterstützt dafür mehrere Bezugsländer.

@@ -1,7 +1,8 @@
 """Ergänzt Jugendvereine (youth_career) der Kaderspieler aus der englischen Wikipedia-Infobox.
 Das Land des Jugendvereins kommt aus Wikidata (P17); daraus ergibt sich das Ausbildungsland
 (View v_player_training_country). Ein Artikel wird nur übernommen, wenn das Geburtsjahr
-in der Infobox zum Spieler passt.
+in der Infobox zum Spieler passt. Ergebnisse landen in data/cache/youth.json; nach einem neuen
+load.py werden gecachte Spieler ohne Web-Anfrage wieder eingetragen.
 
   python etl/enrich_youth.py
 """
@@ -10,11 +11,12 @@ import re
 import time
 import urllib.parse
 
-from common import connect, http_get, country, get_or_create, source
+from common import ROOT, connect, http_get, country, get_or_create, source
 
 WIKI_API = "https://en.wikipedia.org/w/api.php"
 WIKIDATA_API = "https://www.wikidata.org/w/api.php"
 _country_cache = {}
+CACHE = ROOT / "data" / "cache" / "youth.json"  # Ergebnisse je tm_player_id; spart Wikipedia-Anfragen nach load.py
 
 
 def api(url, **params):
@@ -120,40 +122,68 @@ def club_country(title):
     return _country_cache[title]
 
 
+def load_cache():
+    return json.loads(CACHE.read_text(encoding="utf-8")) if CACHE.exists() else {}
+
+
+def save_cache(cache):
+    CACHE.parent.mkdir(parents=True, exist_ok=True)
+    tmp = CACHE.with_suffix(".tmp")
+    tmp.write_text(json.dumps(cache, ensure_ascii=False, indent=0), encoding="utf-8")
+    tmp.replace(CACHE)
+
+
+def lookup(name, year):
+    """Recherchiert einen Spieler: {'url', 'clubs': [[Name, Land, von, bis], ...]} oder None."""
+    title, text = find_article(name, year)
+    clubs = youth_clubs(text) if text else []
+    if not clubs:
+        return None
+    out = []
+    for target, label, frm, to in clubs:
+        try:
+            land = club_country(target)
+        except Exception as ex:
+            print(f"  Land unbekannt für {label}: {ex!r}", flush=True)
+            land = None
+        out.append([label, land, frm, to])
+    return {"url": f"https://en.wikipedia.org/wiki/{urllib.parse.quote(title.replace(' ', '_'))}", "clubs": out}
+
+
 def main():
     con = connect()
+    cache = load_cache()
     players = con.execute("""
-        SELECT DISTINCT p.player_id, p.full_name, CAST(substr(p.birth_date, 1, 4) AS INTEGER)
+        SELECT DISTINCT p.player_id, p.tm_player_id, p.full_name, CAST(substr(p.birth_date, 1, 4) AS INTEGER)
         FROM squad_membership sm JOIN player p USING (player_id)
         WHERE p.player_id NOT IN (SELECT player_id FROM youth_career)""").fetchall()
-    found = missing = 0
-    failed = 0
-    for pid, name, year in players:
-        try:
-            title, text = find_article(name, year)
-        except Exception as ex:  # einzelner Fehler bricht den Lauf nicht ab; Spieler bleibt offen
-            failed += 1
-            print(f"  FEHLER bei {name}: {ex!r}", flush=True)
-            continue
-        clubs = youth_clubs(text) if text else []
-        if not clubs:
-            missing += 1
-            print(f"  ohne Ergebnis: {name}", flush=True)
-            continue
-        src = source(con, f"https://en.wikipedia.org/wiki/{urllib.parse.quote(title.replace(' ', '_'))}",
-                     "wikipedia")
-        for target, label, frm, to in clubs:
+    found = missing = failed = cached = 0
+    for pid, tm_id, name, year in players:
+        entry = cache.get(str(tm_id))
+        if entry:
+            cached += 1
+        else:
             try:
-                land = club_country(target)
-            except Exception as ex:
-                print(f"  Land unbekannt für {label}: {ex!r}", flush=True)
-                land = None
+                entry = lookup(name, year)
+            except Exception as ex:  # einzelner Fehler bricht den Lauf nicht ab; Spieler bleibt offen
+                failed += 1
+                print(f"  FEHLER bei {name}: {ex!r}", flush=True)
+                continue
+            if not entry:
+                missing += 1
+                print(f"  ohne Ergebnis: {name}", flush=True)
+                continue
+            cache[str(tm_id)] = entry
+            save_cache(cache)
+            found += 1
+        src = source(con, entry["url"], "wikipedia")
+        for label, land, frm, to in entry["clubs"]:
             cid = get_or_create(con, "club", {"name": label}, {"country_id": country(con, land)})
             con.execute("INSERT OR IGNORE INTO youth_career (player_id, club_id, from_year, to_year, source_id)"
                         " VALUES (?,?,?,?,?)", (pid, cid, frm, to, src))
         con.commit()
-        found += 1
-    print(f"{found} Spieler mit Jugendvereinen, {missing} ohne Ergebnis, {failed} mit Fehler (beim nächsten Lauf erneut)")
+    print(f"{found} neu recherchiert, {cached} aus Cache, {missing} ohne Ergebnis, "
+          f"{failed} mit Fehler (beim nächsten Lauf erneut)")
 
 
 if __name__ == "__main__":

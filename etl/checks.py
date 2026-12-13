@@ -8,9 +8,12 @@ ERRORS = {
     "Team mit ungleich 11 Startern": """
         SELECT m.match_id, a.club_id, SUM(a.is_starter) FROM match m JOIN appearance a USING (match_id)
         GROUP BY m.match_id, a.club_id HAVING SUM(a.is_starter) <> 11""",
-    "Einwechselspieler steht in der Startelf": """
+    # Ausnahme: Wiedereinwechslung, z.B. bei fortgesetzten Spielen (Fiorentina - Inter 2024/25, ab Minute 16)
+    "Einwechselspieler steht in der Startelf (ohne vorherige Auswechslung)": """
         SELECT s.substitution_id FROM substitution s JOIN appearance a ON a.appearance_id = s.player_on_app_id
-        WHERE a.is_starter = 1""",
+        WHERE a.is_starter = 1 AND NOT EXISTS (
+            SELECT 1 FROM substitution s0 WHERE s0.match_id = s.match_id
+              AND s0.player_off_app_id = s.player_on_app_id AND s0.minute <= s.minute)""",
     "Wechsel/Ereignis verweist auf Appearance eines anderen Spiels": """
         SELECT s.substitution_id FROM substitution s
         JOIN appearance a1 ON a1.appearance_id = s.player_off_app_id

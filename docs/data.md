@@ -7,6 +7,7 @@ Zurück zur [Übersicht](README.md)
 |---|---|---|---|
 | `raw/*.csv.gz` | Rohdaten von transfermarkt-datasets (~190 MB) | nein | `etl/download.py` |
 | `football.db` | SQLite-Datenbank | nein | `etl/load.py`, `etl/enrich_*.py` |
+| `cache/youth.json` | Wikipedia-Ergebnisse der Jugendvereine je `tm_player_id` | nein | `etl/enrich_youth.py` |
 | `*.log` | Protokolle längerer Läufe | nein | Aufrufer (Umleitung der Ausgabe) |
 | `review/` ([Contract](data-review.md)) | manuell kuratierte Daten | **ja** | Menschen, Research-Läufe, `suggest_*` |
 
@@ -16,6 +17,8 @@ Zurück zur [Übersicht](README.md)
 - **`raw/` wird nur von `download.py` geschrieben** und nie von Hand geändert.
 - **`football.db` ist ein Ergebnis und keine Quelle.** Korrekturen gehören nach `review/` oder in die Skripte,
   nie direkt in die Datenbank.
+- **`cache/`** spart Web-Anfragen nach einem Neuaufbau. Er darf gelöscht werden; die Daten werden dann neu
+  recherchiert, was bei der Wikipedia-Drosselung Stunden dauert.
 - **Logs** heißen `<skript>.log` und dürfen jederzeit gelöscht werden.
 
 ## Erweitern
