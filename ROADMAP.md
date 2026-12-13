@@ -13,7 +13,10 @@
 - [x] 18 Vereine, 434 Pflichtspiele (306 Bundesliga, 45 DFB-Pokal, 1 Supercup, 82 europäisch), alle Checks grün
 - [x] Elfmeterschießen und Wertung am grünen Tisch (Union gegen Bochum) als eigene Spalten in `match`
 - [x] Jugendvereine: 543 von 599 Kaderspielern (1.426 Stationen); 56 ohne passenden Wikipedia-Artikel
-- [ ] 588 Migrationsvorschläge prüfen → Research-Prüfung mit Claude Fable
+- [x] Research-Prüfung mit Claude Opus (6 parallele Agenten): 707 Zeilen für 599 Spieler, 420 belegt importiert.
+  353 Spieler haben mindestens eine geprüfte Zeile.
+- [ ] 287 ungeprüfte Zeilen: 196 `none` ohne Angaben zu den Eltern, 88 `parent` nur mit Abstammung belegt,
+  3 `self`. Sie brauchen bessere Quellen, z.B. Interviews, Vereins- oder Verbandsseiten oder die deutschsprachige Presse.
 - Lädt alle 18 Vereine samt Pflichtspielen. Der Code bleibt unverändert, die Vereine der Liga
   stehen in `league_membership`.
 - Aufwand liegt vor allem in der Migrationsprüfung (~500 Kaderspieler) und in der Laufzeit von

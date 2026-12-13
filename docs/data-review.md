@@ -27,6 +27,19 @@ Zurück zur [Übersicht](README.md) · [data/](data.md)
 - **`verified=1` nur mit Beleg:** `source_url` muss die Aussage in `description` stützen.
   Unbelegtes wie Wissen aus dem Gedächtnis oder ein Hinweis aus einem Review bleibt `verified=0` und wird in
   `description` als „PRÜFEN“ markiert.
+- **Maßstab für `verified=1`** (festgelegt nach der Research-Prüfung von Stufe 2):
+  - `self`: Die Quelle nennt ein Geburtsland außerhalb des Bezugslands, und der Spieler hatte bei Geburt nicht die
+    Staatsangehörigkeit des Bezugslands. Wer im Ausland geboren ist, aber über einen Elternteil von Geburt an
+    Deutscher war, ist `parent`, nicht `self` (z.B. Jung, Wanner, Ramming).
+  - `parent`: Die Quelle nennt **ausdrücklich einen Elternteil** und dessen Herkunft. Nur „of X descent“ oder eine
+    Kategorie reicht nicht, denn die Herkunft kann auch von den Großeltern stammen. Solche Zeilen bekommen
+    `verified=0` und den Vermerk „PRÜFEN: nur Abstammung/Kategorie belegt“.
+  - `none`: Die Quelle sagt etwas über die Eltern. Eine Biografie ohne Hinweis reicht nicht und bekommt
+    `verified=0` mit dem Vermerk „PRÜFEN: Biografie ohne Angaben zu den Eltern“.
+  - Herkunftsland ist das heutige Land, nicht die Volkszugehörigkeit (z.B. Bosnien-Herzegowina für bosnische Kroaten).
+    Historische Geburtsstaaten (Jugoslawien, ČSSR) werden auf das heutige Land abgebildet; der damalige Staat
+    kommt in `description`.
+  - `description` enthält nur, was die Quelle sagt, und ist nicht genauer als diese.
 - **Keine Ableitung aus Name oder Aussehen.**
 - **Vorschlagsskripte hängen nur an** und überschreiben nie bestehende Zeilen.
 - **Research-Läufe** (z.B. mit Claude Fable) ändern Zeilen hier und begründen jede Änderung in `description`.

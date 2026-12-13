@@ -93,6 +93,7 @@ COUNTRY_ALIASES = {
     "People's Republic of China": "China",
     "Gambia": "The Gambia",
     "Cape Verde": "Cape Verde", "Cabo Verde": "Cape Verde",
+    "Curaçao": "Curacao",
 }
 
 
