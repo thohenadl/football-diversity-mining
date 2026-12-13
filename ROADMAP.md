@@ -12,7 +12,7 @@
 `python3 etl/load.py --league L1 --season 2024`
 - [x] 18 Vereine, 434 Pflichtspiele (306 Bundesliga, 45 DFB-Pokal, 1 Supercup, 82 europäisch), alle Checks grün
 - [x] Elfmeterschießen und Wertung am grünen Tisch (Union gegen Bochum) als eigene Spalten in `match`
-- [ ] Jugendvereine für ~600 Kaderspieler (`enrich_youth.py`, läuft)
+- [x] Jugendvereine: 543 von 599 Kaderspielern (1.426 Stationen); 56 ohne passenden Wikipedia-Artikel
 - [ ] 588 Migrationsvorschläge prüfen → Research-Prüfung mit Claude Fable
 - Lädt alle 18 Vereine samt Pflichtspielen. Der Code bleibt unverändert, die Vereine der Liga
   stehen in `league_membership`.
