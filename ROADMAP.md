@@ -22,6 +22,14 @@
 - Aufwand liegt vor allem in der Migrationsprüfung (~500 Kaderspieler) und in der Laufzeit von
   `enrich_youth.py` wegen der Wikipedia-Drosselung.
 
+## Stufe 2b – Bundesliga der letzten 20 Jahre
+- [x] 2012/13–2025/26 aus transfermarkt-datasets (alle Pflichtspiele der Bundesliga-Vereine); 2012/13 ohne Aufstellungen
+- [x] 2006/07–2011/12 aus OpenLigaDB: 1.836 Spiele mit Ergebnis (`match_score`), Torschützen ab 2009/10
+- [x] Zuordnung OpenLigaDB → Transfermarkt: 394 von 522 Torschützen über Saison + Nachname
+- [ ] 128 Torschützen ohne Treffer von Hand zuordnen (`match_method = 'manuell'`)
+- [ ] Aufstellungen, Wechsel und Karten vor 2012/13 (keine freie Quelle bekannt)
+- Recherche (Jugendvereine, Migration) nur für den aktuellen Kader (`v_current_squad`)
+
 ## Stufe 3 – Top-5-Ligen Europas (in Arbeit)
 - [x] Serie A geladen: `python3 etl/load.py --league L1 --league IT1 --season 2024`.
   20 Vereine mit 380 Ligaspielen plus Coppa Italia, Supercoppa und europäischen Spielen; alle Checks grün.

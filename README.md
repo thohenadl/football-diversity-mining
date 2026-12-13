@@ -11,6 +11,7 @@ Aufbau und Regeln des Repos in [docs/](docs/README.md).
 | Daten | Quelle |
 |---|---|
 | Spiele, Aufstellungen, Ereignisse, Spieler, Marktwerte | [transfermarkt-datasets](https://github.com/dcaribou/transfermarkt-datasets) (CC0, wöchentlich aktualisiert). Transfermarkt selbst wird nicht gescrapt. |
+| Bundesliga 2006/07–2011/12 | [OpenLigaDB](https://www.openligadb.de) (frei, API): Spiele, Ergebnisse, ab 2009/10 Torschützen; keine Aufstellungen |
 | Jugendvereine | englische Wikipedia (Infobox) |
 | Land der Jugendvereine | Wikidata (P17) |
 | Migrationshintergrund | Vorschläge aus den Strukturdaten, jede Zeile manuell geprüft und mit Quelle belegt |
@@ -24,6 +25,8 @@ Python ≥ 3.10, nur Standardbibliothek. Die Befehle laufen im Repo-Root.
 python3 etl/backup.py                           # Datenbank sichern (data/backup/)
 python3 etl/download.py                         # Rohdaten nach data/raw/ (~190 MB)
 python3 etl/load.py --league L1 --league IT1 --season 2024   # ergänzt data/football.db inkrementell
+python3 etl/load_openligadb.py --season 2006 --season 2007   # Bundesliga vor 2012/13
+python3 etl/enrich_wikidata.py --country Italy  # Geburtsdaten aus Wikidata -> data/review/wikidata_birth.csv
 python3 etl/enrich_youth.py                     # Jugendvereine (Wikipedia, gedrosselt, ~10–20 min)
 python3 etl/suggest_migration.py                # Vorschläge -> data/review/migration.csv
 #   ... CSV prüfen, ergänzen, verified=1 setzen ...
@@ -66,6 +69,12 @@ Wikimedia-Richtlinie empfiehlt. Das verringert die Drosselung durch Wikipedia.
   (Grundlage des Dashboards).
 
 ## Bekannte Lücken
+- **Bundesliga vor 2012/13:** 2006/07–2011/12 nur aus OpenLigaDB. Das Ergebnis steht in `match_score`;
+  Torschützen gibt es erst ab 2009/10, nur mit Nachnamen. `openligadb_player` ordnet sie über Saison und
+  Nachname (bei Namensgleichheit Verein) Transfermarkt-Spielern zu: 394 Treffer, 128 ohne Treffer als eigene
+  Spieler ohne `tm_player_id`. Aufstellungen, Wechsel und Karten fehlen; 2012/13 hat ebenfalls keine Aufstellungen.
+- **Recherche nur für den aktuellen Kader** (`v_current_squad`): Jugendvereine und Migrationshintergrund
+  werden nur für die jüngste geladene Saison je Land recherchiert.
 - **Klub-WM 2025 fehlt im Quelldatensatz** (5 Bayern-Spiele). Für 2024/25 sind damit 51 von 56
   Pflichtspielen enthalten.
 - Die Quelle liefert nur **eine Staatsangehörigkeit** je Spieler. Zweitstaatsangehörigkeiten kommen

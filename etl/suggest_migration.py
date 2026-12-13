@@ -19,7 +19,7 @@ SELECT DISTINCT p.tm_player_id, p.full_name, p.birth_place, bc.name AS birth_cou
        rc.name AS reference_country,
        (SELECT GROUP_CONCAT(n.name, '; ') FROM player_nationality pn
           JOIN country n ON n.country_id = pn.country_id WHERE pn.player_id = p.player_id) AS citizenship
-FROM squad_membership sm
+FROM v_current_squad sm
 JOIN player p  ON p.player_id = sm.player_id
 JOIN club cl   ON cl.club_id = sm.club_id
 JOIN country rc ON rc.country_id = cl.country_id

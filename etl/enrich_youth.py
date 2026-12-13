@@ -142,7 +142,7 @@ def main():
     con = connect()
     players = con.execute("""
         SELECT DISTINCT p.player_id, p.full_name, CAST(substr(p.birth_date, 1, 4) AS INTEGER)
-        FROM squad_membership sm JOIN player p USING (player_id)
+        FROM v_current_squad sm JOIN player p USING (player_id)
         WHERE p.player_id NOT IN (SELECT player_id FROM youth_career)""").fetchall()
     found = missing = failed = 0
     for pid, name, year in players:

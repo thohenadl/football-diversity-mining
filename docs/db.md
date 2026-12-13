@@ -16,6 +16,9 @@ Zurück zur [Übersicht](README.md)
 - **Spieler und Verein eines Ereignisses** ergeben sich immer über `appearance`. Ereignistabellen speichern sie nicht noch einmal.
 - **Schlüssel:** Interne IDs sind Surrogatschlüssel (`<tabelle>_id`). Externe IDs (`tm_*`) sind `UNIQUE`
   und dienen dem Abgleich beim Laden.
+- **Zweite Quelle OpenLigaDB:** Zuordnungen in `openligadb_club`, `openligadb_match`, `openligadb_player`
+  (`match_method` sagt, wie ein Torschütze zugeordnet wurde). Fehlen Ereignisse in der Quelle, steht das
+  offizielle Ergebnis in `match_score` und hat in `v_match_result` Vorrang.
 - **Herkunft:** Tabellen mit recherchierten Werten haben eine Spalte `source_id`, die auf `source` verweist.
 - **Kompatibilität:** Nur SQL, das auch in PostgreSQL funktioniert, damit eine spätere Migration möglich bleibt.
   Ausnahme ist `GROUP_CONCAT` in den Views; das hieße dort `STRING_AGG`.

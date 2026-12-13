@@ -49,7 +49,7 @@ def main():
     sql = """SELECT DISTINCT p.tm_player_id, COALESCE(p.known_as, p.full_name), bc.name,
                     (SELECT group_concat(c.name, ';') FROM player_nationality pn JOIN country c USING (country_id)
                      WHERE pn.player_id = p.player_id)
-             FROM squad_membership sm JOIN player p USING (player_id) JOIN club cl USING (club_id)
+             FROM v_current_squad sm JOIN player p USING (player_id) JOIN club cl USING (club_id)
              LEFT JOIN country cc ON cc.country_id = cl.country_id
              LEFT JOIN country bc ON bc.country_id = p.birth_country_id
              WHERE p.tm_player_id IS NOT NULL""" + (" AND cc.name = ?" if a.country else "")

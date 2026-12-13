@@ -10,6 +10,7 @@ Zurück zur [Übersicht](README.md)
 | `common.py` | Pfade (`FDM_DB` überschreibt den DB-Pfad), DB-Verbindung, `get_or_create`, `country` (Ländernamen-Aliase), `source`, `http_get` | – | – |
 | `download.py` | Rohdaten von transfermarkt-datasets herunterladen | Web | `data/raw/` |
 | `load.py` | Datenbank inkrementell ergänzen (`--club`/`--league`, `--season`) | `data/raw/`, `data/review/` | `data/football.db` |
+| `load_openligadb.py` | Bundesliga vor 2012/13 aus OpenLigaDB (`--season`), Spielerabgleich über Saison + Nachname | Web, `data/raw/` | DB, `data/raw/openligadb/` |
 | `enrich_youth.py` | Jugendvereine aus Wikipedia, Länder aus Wikidata; nur Spieler ohne Einträge | Web, DB | `youth_career` |
 | `enrich_wikidata.py` | Sammelabfrage Wikidata (über Transfermarkt-ID P2446): Geburtsort, Staatsbürgerschaften, Eltern-Staatsbürgerschaften; nur Recherchehilfe (`--country`) | DB, Web | `data/review/wikidata_birth.csv` |
 | `suggest_migration.py` | Migrationsvorschläge für neue Kaderspieler anhängen | DB, `data/raw/` | `data/review/migration.csv` |
@@ -29,6 +30,8 @@ Reihenfolge: `backup` → `download` → `load` → `suggest_migration` → `enr
 - **Inkrementell, nie löschen:** Kein Skript löscht die Datenbank oder vorhandene Daten aus Quellen.
   `load.py` überspringt vorhandene Spiele (`tm_game_id`) samt Aufstellung und Ereignissen und ergänzt bei
   bestehenden Zeilen nur leere Felder. Ligen und Vereine können einzeln nachgeladen werden.
+- **Recherche nur für den aktuellen Kader:** `enrich_*` und `suggest_migration.py` arbeiten auf `v_current_squad`
+  (jüngste geladene Saison je Land), nicht auf allen historischen Kadern.
 - **Was recherchiert ist, wird nicht erneut recherchiert:** `enrich_*`-Skripte verarbeiten nur Datensätze
   ohne Ergebnis.
 - **Ausnahme Review-Daten:** `import_review.py` ersetzt `migration_background` vollständig aus `data/review/`,
