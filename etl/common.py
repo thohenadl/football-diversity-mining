@@ -105,12 +105,15 @@ HISTORICAL_STATES = {"UdSSR", "CSSR", "Jugoslawien (SFR)", "Yugoslavia (Republic
 # Landesteile eines Staates gelten untereinander als Inland (Regel für den Migrationshintergrund, Destatis
 # stellt auf die Staatsangehörigkeit ab): England, Scotland, Wales und Northern Ireland sind das Vereinigte
 # Königreich mit britischer Staatsangehörigkeit. Irland ist eigener Staat und bleibt Ausland.
+# Ebenso sind die französischen Überseedepartements Teil Frankreichs (französische Staatsangehörigkeit).
 UK_NATIONS = {"England", "Scotland", "Wales", "Northern Ireland", "United Kingdom"}
+FRANCE_PARTS = {"France", "Guadeloupe", "Martinique", "French Guiana", "Réunion", "Reunion", "Mayotte"}
+STATES = (UK_NATIONS, FRANCE_PARTS)
 
 
 def same_state(a, b):
-    """True, wenn a und b derselbe Staat sind (auch verschiedene Landesteile des Vereinigten Königreichs)."""
-    return a == b or (a in UK_NATIONS and b in UK_NATIONS)
+    """True, wenn a und b derselbe Staat sind (Landesteile des Vereinigten Königreichs, Frankreich mit Übersee)."""
+    return a == b or any(a in s and b in s for s in STATES)
 
 
 def country(con, name):

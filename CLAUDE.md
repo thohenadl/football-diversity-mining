@@ -32,7 +32,7 @@ laufen über `sqlite3 data/football.db`.
 ## Regeln für die Daten
 - Transfermarkt nicht scrapen (AGB). Grundlage ist transfermarkt-datasets (CC0).
 - Migrationshintergrund nach Destatis-Definition, relativ zum Land des Vereins. Landesteile des Vereinigten
-  Königreichs (England, Scotland, Wales, Northern Ireland) gelten untereinander als Inland, Irland nicht. Nur öffentlich belegte
+  Königreichs (England, Scotland, Wales, Northern Ireland) gelten untereinander als Inland, Irland nicht; ebenso Frankreich und seine Überseedepartements. Nur öffentlich belegte
   Angaben, nie aus Name oder Aussehen abgeleitet. Importiert werden nur manuell geprüfte Zeilen
   (`verified=1`) mit Quelle.
 - Ins Repo kommen keine persönlichen Kontaktdaten; die Wikimedia-Kontaktangabe kommt aus `FDM_CONTACT`.

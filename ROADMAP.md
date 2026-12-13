@@ -46,11 +46,14 @@
 - [x] Regel: Landesteile des Vereinigten Königreichs gelten untereinander als Inland
 - [x] Wikidata-Methode Premier League: 350 von 368 `self`-Zeilen belegt (Geburtsort im Ausland, keine britische Staatsbürgerschaft)
 - [ ] Premier League offen: 18 `self` (britisch seit Geburt?/widersprüchlich), 313 `none`, 44 `parent` (Eltern unbelegt)
-- [ ] EFL Cup 2024/25 fehlt im Ergebnis (prüfen)
+- [ ] EFL Cup und Coupe de France fehlen im Quelldatensatz (transfermarkt-datasets führt sie nicht)
 - [x] LaLiga 2024/25 geladen (503 Spiele, Barcelona 88 Punkte), 761 Migrationsvorschläge (Bezugsland Spain)
 - [x] Wikidata-Methode LaLiga: 224 von 249 `self`-Zeilen belegt
 - [ ] LaLiga offen: 25 `self`, 477 `none`, 35 `parent`
-- [ ] Ligue 1
+- [x] Ligue 1 2024/25 geladen (344 Spiele, PSG 84 Punkte), 659 Migrationsvorschläge (Bezugsland France)
+- [x] Regel: französische Überseedepartements gelten als Inland Frankreichs
+- [x] Wikidata-Methode Ligue 1: 248 von 299 `self`-Zeilen belegt
+- [ ] Ligue 1 offen: 51 `self`, 257 `none`, 103 `parent`
 `python3 etl/load.py --league L1 --league GB1 --league ES1 --league IT1 --league FR1 --season 2024`
 - Der Migrationshintergrund wird je Spieler relativ zum Land seines Vereins bestimmt. Das Schema
   unterstützt dafür mehrere Bezugsländer.

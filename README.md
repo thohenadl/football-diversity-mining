@@ -55,6 +55,7 @@ Wikimedia-Richtlinie empfiehlt. Das verringert die Drosselung durch Wikipedia.
   Vereins, Definition von Destatis; „kein Migrationshintergrund“ ist eine eigene geprüfte Zeile mit
   `basis='none'` und Herkunftsland = Vereinsland), `market_value`, `youth_career`, `squad_membership`.
   Landesteile des Vereinigten Königreichs gelten untereinander als Inland (britische Staatsangehörigkeit),
+  ebenso Frankreich und seine Überseedepartements,
   siehe Regel in [docs/data-review.md](docs/data-review.md).
 - **Herkunft in drei Angaben** (Sicht `v_player_origin`):
   - Geburtsland (`player.birth_country_id`)
@@ -77,6 +78,7 @@ Wikimedia-Richtlinie empfiehlt. Das verringert die Drosselung durch Wikipedia.
   Spieler ohne `tm_player_id`. Aufstellungen, Wechsel und Karten fehlen; 2012/13 hat ebenfalls keine Aufstellungen.
 - **Recherche nur für den aktuellen Kader** (`v_current_squad`): Jugendvereine und Migrationshintergrund
   werden nur für die jüngste geladene Saison je Land recherchiert.
+- **EFL Cup und Coupe de France fehlen im Quelldatensatz** (transfermarkt-datasets führt sie nicht).
 - **Klub-WM 2025 fehlt im Quelldatensatz** (5 Bayern-Spiele). Für 2024/25 sind damit 51 von 56
   Pflichtspielen enthalten.
 - Die Quelle liefert nur **eine Staatsangehörigkeit** je Spieler. Zweitstaatsangehörigkeiten kommen
