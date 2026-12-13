@@ -54,6 +54,8 @@
 - [x] Regel: französische Überseedepartements gelten als Inland Frankreichs
 - [x] Wikidata-Methode Ligue 1: 248 von 299 `self`-Zeilen belegt
 - [ ] Ligue 1 offen: 51 `self`, 257 `none`, 103 `parent`
+- [x] Opus-Recherche Wikipedia (11 von 12 Batches): 166 weitere Zeilen belegt (England 416, Spain 265, France 304 belegt)
+- [ ] Nachlauf mit wenigen parallelen Agenten: Ligue-1-Batches 5/6 (Wikipedia-Drosselung), Batch 4 (PL/FR) ausstehend
 `python3 etl/load.py --league L1 --league GB1 --league ES1 --league IT1 --league FR1 --season 2024`
 - Der Migrationshintergrund wird je Spieler relativ zum Land seines Vereins bestimmt. Das Schema
   unterstützt dafür mehrere Bezugsländer.
