@@ -24,6 +24,7 @@ Zurück zur [Übersicht](README.md) · [data/](data.md)
 |---|---|
 | `tm_player_id`, `player_name` | Spieler |
 | `birth_place`, `birth_country` | überschreiben die Werte aus transfermarkt-datasets; leer = unverändert |
+| `birth_country_today` | heutiges Land des Geburtsorts, nur bei historischem Geburtsstaat (UdSSR, ČSSR, Jugoslawien, DDR, Serbien und Montenegro) |
 | `extra_citizenship` | weitere Staatsangehörigkeiten, getrennt mit `;` (nicht die Verbandsnationalität) |
 | `source_url` | Beleg, falls vorhanden; leer bei manueller Angabe (dann in `description` vermerkt) |
 | `description` | Herkunft der Angabe |

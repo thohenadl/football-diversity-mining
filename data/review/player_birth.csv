@@ -1,8 +1,19 @@
-tm_player_id,player_name,birth_place,birth_country,extra_citizenship,source_url,description,verified
-905404,Jonathan Akaegbobi,,Germany,Nigeria,,"Manuelle Angabe: geboren in Deutschland, zusätzlich nigerianische Staatsangehörigkeit.",1
-915071,Ronny Seibt,,Germany,,,Manuelle Angabe: geboren in Deutschland.,1
-1003534,Marwin Schmitz,Hamburg,Germany,,,Manuelle Angabe: geboren in Hamburg.,1
-662808,Rodney Elongo-Yombo,Augsburg,Germany,,,Manuelle Angabe: geboren in Augsburg.,1
-730486,Mahmut Kücüksahin,München,Germany,,https://de.wikipedia.org/wiki/Mahmut_K%C3%BC%C3%A7%C3%BCk%C5%9Fahin,Manuelle Angabe laut Wikipedia: geboren in München.,1
-1153314,Mika Walther,Leipzig,Germany,,,Manuelle Angabe: geboren in Leipzig.,1
-1009446,Tyler Meiser,Illingen,Germany,,https://www.saarbruecker-zeitung.de/sport/sz-sport/tyler-meiser-aus-illingen-ist-nachwuchs-bei-borussia-dortmund_aid-90907681,Manuelle Angabe laut Saarbrücker Zeitung: aus Illingen.,1
+tm_player_id,player_name,birth_place,birth_country,birth_country_today,extra_citizenship,source_url,description,verified
+905404,Jonathan Akaegbobi,,Germany,,Nigeria,,"Manuelle Angabe: geboren in Deutschland, zusätzlich nigerianische Staatsangehörigkeit.",1
+915071,Ronny Seibt,,Germany,,,,Manuelle Angabe: geboren in Deutschland.,1
+1003534,Marwin Schmitz,Hamburg,Germany,,,,Manuelle Angabe: geboren in Hamburg.,1
+662808,Rodney Elongo-Yombo,Augsburg,Germany,,,,Manuelle Angabe: geboren in Augsburg.,1
+730486,Mahmut Kücüksahin,München,Germany,,,https://de.wikipedia.org/wiki/Mahmut_K%C3%BC%C3%A7%C3%BCk%C5%9Fahin,Manuelle Angabe laut Wikipedia: geboren in München.,1
+1153314,Mika Walther,Leipzig,Germany,,,,Manuelle Angabe: geboren in Leipzig.,1
+1009446,Tyler Meiser,Illingen,Germany,,,https://www.saarbruecker-zeitung.de/sport/sz-sport/tyler-meiser-aus-illingen-ist-nachwuchs-bei-borussia-dortmund_aid-90907681,Manuelle Angabe laut Saarbrücker Zeitung: aus Illingen.,1
+343959,Erhan Masovic,,,Serbia,,,Geburtsort Novi Pazar liegt heute in Serbia; historischer Geburtsstaat bleibt erhalten.,1
+46580,Andrej Kramaric,,,Croatia,,,Geburtsort Zagreb liegt heute in Croatia; historischer Geburtsstaat bleibt erhalten.,1
+143798,Pavel Kaderabek,,,Czech Republic,,,Geburtsort Praha liegt heute in Czech Republic; historischer Geburtsstaat bleibt erhalten.,1
+31599,Norman Theuerkauf,,,Germany,,,Geburtsort Nordhausen liegt heute in Germany; historischer Geburtsstaat bleibt erhalten.,1
+346499,Danel Sinani,,,Serbia,,,Geburtsort Belgrad liegt heute in Serbia; historischer Geburtsstaat bleibt erhalten.,1
+280575,Elvis Rexhbecaj,,,Kosovo,,,Geburtsort Prizren liegt heute in Kosovo; historischer Geburtsstaat bleibt erhalten.,1
+706024,Marko Ivezic,,,Serbia,,,Geburtsort Belgrade liegt heute in Serbia; historischer Geburtsstaat bleibt erhalten.,1
+48015,Lukas Hradecky,,,Slovakia,,,Geburtsort Bratislava liegt heute in Slovakia; historischer Geburtsstaat bleibt erhalten.,1
+51977,Pavao Pervan,,,Bosnia-Herzegovina,,,Geburtsort Livno liegt heute in Bosnia-Herzegovina; historischer Geburtsstaat bleibt erhalten.,1
+583699,Andrej Ilic,,,Serbia,,,Geburtsort Belgrade liegt heute in Serbia; historischer Geburtsstaat bleibt erhalten.,1
+848682,Kosta Nedeljkovic,,,Serbia,,,Geburtsort Smederevo liegt heute in Serbia; historischer Geburtsstaat bleibt erhalten.,1

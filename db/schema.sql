@@ -65,7 +65,9 @@ CREATE TABLE player (
   known_as         TEXT,
   birth_date       TEXT,
   birth_place      TEXT,
-  birth_country_id INTEGER REFERENCES country,
+  birth_country_id INTEGER REFERENCES country,  -- Staat zum Zeitpunkt der Geburt (auch historisch, z.B. CSSR)
+  birth_country_today_id INTEGER REFERENCES country, -- heutiges Land des Geburtsorts; nur gesetzt, wenn
+                                                     -- birth_country_id ein historischer Staat ist
   tm_player_id     INTEGER UNIQUE
 );
 
@@ -230,6 +232,7 @@ FROM youth_career yc JOIN club cl ON cl.club_id = yc.club_id;
 CREATE VIEW v_player_origin AS
 SELECT p.player_id, p.full_name,
        bc.name AS birth_country,
+       COALESCE(bt.name, bc.name) AS birth_country_today,
        (SELECT GROUP_CONCAT(oc.name, '; ') FROM migration_background mb
           JOIN country oc ON oc.country_id = mb.origin_country_id
          WHERE mb.player_id = p.player_id AND mb.basis = 'parent') AS parents_origin,
@@ -238,4 +241,5 @@ SELECT p.player_id, p.full_name,
        (SELECT GROUP_CONCAT(DISTINCT mb.basis) FROM migration_background mb
          WHERE mb.player_id = p.player_id) AS migration_basis
 FROM player p
-LEFT JOIN country bc ON bc.country_id = p.birth_country_id;
+LEFT JOIN country bc ON bc.country_id = p.birth_country_id
+LEFT JOIN country bt ON bt.country_id = p.birth_country_today_id;

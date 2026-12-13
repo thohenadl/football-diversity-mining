@@ -1,7 +1,7 @@
 """Konsistenzprüfungen auf data/football.db. Exit-Code 1 bei Fehlern, Hinweise nur informativ."""
 import sys
 
-from common import COUNTRY_ALIASES, connect, read_csv
+from common import COUNTRY_ALIASES, HISTORICAL_STATES, connect, read_csv
 
 ERRORS = {
     "Ergebnis aus Ereignissen weicht vom offiziellen Ergebnis ab": None,  # Sonderfall unten
@@ -30,6 +30,11 @@ HINTS = {
     "Vereine ohne Land": "SELECT name FROM club WHERE country_id IS NULL",
     "Appearances ohne Position (meist Bank ohne Einsatz)": "SELECT appearance_id FROM appearance WHERE position_id IS NULL",
     "Land 'United Kingdom' (Landesteil nicht ermittelbar)": "SELECT 1 FROM club c JOIN country co USING (country_id) WHERE co.name = 'United Kingdom'",
+    "Kaderspieler mit historischem Geburtsstaat ohne heutiges Land": """
+        SELECT DISTINCT p.player_id FROM squad_membership sm JOIN player p USING (player_id)
+        JOIN country c ON c.country_id = p.birth_country_id
+        WHERE p.birth_country_today_id IS NULL AND c.name IN ({})""".format(
+        ", ".join("'" + h + "'" for h in HISTORICAL_STATES)),
     "Kaderspieler ohne geprüften Migrationseintrag": """
         SELECT DISTINCT sm.player_id FROM squad_membership sm
         WHERE sm.player_id NOT IN (SELECT player_id FROM migration_background)""",

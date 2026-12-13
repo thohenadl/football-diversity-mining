@@ -97,6 +97,11 @@ COUNTRY_ALIASES = {
 }
 
 
+# Historische Staaten (Transfermarkt-Namen): Für Auswertungen braucht der Spieler birth_country_today
+HISTORICAL_STATES = {"UdSSR", "CSSR", "Jugoslawien (SFR)", "Yugoslavia (Republic)", "East Germany (GDR)",
+                     "Serbia and Montenegro"}
+
+
 def country(con, name):
     if not name:
         return None

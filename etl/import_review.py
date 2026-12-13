@@ -28,6 +28,9 @@ def run_birth(con):
                 continue
             if r["birth_country"]:
                 con.execute("UPDATE player SET birth_country_id = ? WHERE player_id = ?", (country(con, r["birth_country"]), pid[0]))
+            if r.get("birth_country_today"):
+                con.execute("UPDATE player SET birth_country_today_id = ? WHERE player_id = ?",
+                            (country(con, r["birth_country_today"]), pid[0]))
             if r["birth_place"]:
                 con.execute("UPDATE player SET birth_place = ? WHERE player_id = ?", (r["birth_place"], pid[0]))
             for c in filter(None, (x.strip() for x in r["extra_citizenship"].split(";"))):

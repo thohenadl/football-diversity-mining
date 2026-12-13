@@ -67,7 +67,8 @@ Wikimedia-Richtlinie empfiehlt. Das verringert die Drosselung durch Wikipedia.
 - Ländernamen: Die Transfermarkt-Namen sind Standard, Varianten werden über `COUNTRY_ALIASES` in
   [etl/common.py](etl/common.py) abgebildet. Bei britischen Vereinen ermittelt das Skript über Wikidata
   den Landesteil (England, Scotland, Wales, Northern Ireland). Historische Staaten wie UdSSR, ČSSR,
-  DDR und Jugoslawien bleiben als Geburtsland zum Zeitpunkt der Geburt erhalten.
+  DDR und Jugoslawien bleiben als Geburtsland zum Zeitpunkt der Geburt erhalten. Das heutige Land des
+  Geburtsorts steht in `player.birth_country_today_id`, die Sicht `v_player_origin` zeigt es als `birth_country_today`.
 - Jugendvereine ohne Wikipedia-Link (kleine Amateurvereine) haben kein Land.
 - Für Vereine außerhalb der erfassten Ligen (z.B. frühere Vereine aus dem Marktwertverlauf) ist
   das Land oft unbekannt.
