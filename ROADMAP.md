@@ -42,7 +42,10 @@
 - [x] Datenbank dauerhaft und inkrementell: kein Neuaufbau, keine erneute Recherche, Migrationen und Backups
 - [x] Research-Prüfung Serie A: 7 Opus-Batches + Wikidata-Sammelabfrage, 537 belegte Zeilen für 454 Spieler
 - [ ] 449 ungeprüfte Serie-A-Zeilen (Eltern unbelegt, Italiener seit Geburt unklar)
-- [ ] Premier League, LaLiga, Ligue 1
+- [x] Premier League 2024/25 geladen (499 Spiele), 725 Migrationsvorschläge (Bezugsland England)
+- [x] Regel: Landesteile des Vereinigten Königreichs gelten untereinander als Inland
+- [ ] EFL Cup 2024/25 fehlt im Ergebnis (prüfen)
+- [ ] LaLiga, Ligue 1
 `python3 etl/load.py --league L1 --league GB1 --league ES1 --league IT1 --league FR1 --season 2024`
 - Der Migrationshintergrund wird je Spieler relativ zum Land seines Vereins bestimmt. Das Schema
   unterstützt dafür mehrere Bezugsländer.

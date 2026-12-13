@@ -102,6 +102,17 @@ HISTORICAL_STATES = {"UdSSR", "CSSR", "Jugoslawien (SFR)", "Yugoslavia (Republic
                      "Serbia and Montenegro"}
 
 
+# Landesteile eines Staates gelten untereinander als Inland (Regel für den Migrationshintergrund, Destatis
+# stellt auf die Staatsangehörigkeit ab): England, Scotland, Wales und Northern Ireland sind das Vereinigte
+# Königreich mit britischer Staatsangehörigkeit. Irland ist eigener Staat und bleibt Ausland.
+UK_NATIONS = {"England", "Scotland", "Wales", "Northern Ireland", "United Kingdom"}
+
+
+def same_state(a, b):
+    """True, wenn a und b derselbe Staat sind (auch verschiedene Landesteile des Vereinigten Königreichs)."""
+    return a == b or (a in UK_NATIONS and b in UK_NATIONS)
+
+
 def country(con, name):
     if not name:
         return None

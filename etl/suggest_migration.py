@@ -11,7 +11,7 @@ Bereits vorhandene Spieler in der Datei werden nicht erneut vorgeschlagen.
 """
 import csv
 
-from common import REVIEW, connect, read_csv
+from common import REVIEW, connect, read_csv, same_state
 from import_review import FIELDS, REVIEW_FILE
 
 QUERY = """
@@ -40,11 +40,11 @@ def main():
     for tm_id, name, place, birth, ref, cit in connect().execute(QUERY):
         if (str(tm_id), ref) in existing:
             continue
-        others = [c for c in (cit or "").split("; ") if c and c != ref]
+        others = [c for c in (cit or "").split("; ") if c and not same_state(c, ref)]
         row = {"tm_player_id": tm_id, "player_name": name, "reference_country": ref,
                "origin_country": "", "basis": "", "description": "",
                "source_url": urls.get(str(tm_id), ""), "verified": "0"}
-        if birth and birth != ref:
+        if birth and not same_state(birth, ref):
             row.update(origin_country=birth, basis="self",
                        description=f"Geboren in {place + ', ' if place else ''}{birth}. PRÜFEN: "
                                    f"bei Geburt Staatsangehörigkeit {ref}?")
@@ -54,7 +54,7 @@ def main():
                                    f"PRÜFEN: Herkunft der Eltern belegen.")
         else:
             row.update(origin_country=ref, basis="none",
-                       description=f"Kein Hinweis in Strukturdaten (geboren in {ref}, nur Staatsangehörigkeit "
+                       description=f"Kein Hinweis in Strukturdaten (geboren in {birth or ref}, nur Staatsangehörigkeit "
                                    f"{ref}). PRÜFEN: Eltern ebenfalls ohne "
                                    f"Migrationsgeschichte? Sonst basis=parent und Herkunftsland eintragen.")
         rows.append(row)

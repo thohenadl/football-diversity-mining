@@ -56,6 +56,11 @@ Zurück zur [Übersicht](README.md) · [data/](data.md)
     Historische Geburtsstaaten (Jugoslawien, ČSSR) werden auf das heutige Land abgebildet; der damalige Staat
     kommt in `description`.
   - `description` enthält nur, was die Quelle sagt, und ist nicht genauer als diese.
+- **Regel Vereinigtes Königreich** (festgelegt bei Stufe 3, Premier League): England, Scotland, Wales und
+  Northern Ireland gelten untereinander als Inland, weil Destatis auf die Staatsangehörigkeit abstellt und diese
+  überall britisch ist. Ein in Schottland geborener Spieler eines englischen Vereins hat also `basis=none`
+  (Herkunftsland = Bezugsland); dasselbe gilt für Eltern aus einem anderen Landesteil. Irland ist ein eigener
+  Staat und bleibt Ausland. Umgesetzt in `etl/common.py` (`UK_NATIONS`, `same_state`).
 - **Keine Ableitung aus Name oder Aussehen.**
 - **Vorschlagsskripte hängen nur an** und überschreiben nie bestehende Zeilen.
 - **Research-Läufe** (z.B. mit Claude Fable) ändern Zeilen hier und begründen jede Änderung in `description`.
