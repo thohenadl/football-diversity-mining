@@ -61,6 +61,7 @@
 - [x] Serie A 2012/13–2025/26 geladen (5.320 Spiele); Migrationsvorschläge und Wikidata-Methode für alle 3.929 Spieler italienischer Vereine (`--all-seasons --country Italy`): 1.939 Zeilen belegt
 - [x] LaLiga 2012/13–2025/26 geladen (5.320 Spiele); Migrationsvorschläge und Wikidata-Methode für alle 3.440 Spieler spanischer Vereine: 1.259 Zeilen belegt
 - [x] Premier League 2012/13–2025/26 geladen (5.320 Spiele); Migrationsvorschläge und Wikidata-Methode für alle 3.396 Spieler englischer Vereine: 1.718 Zeilen belegt
+- [x] Nachweise Premier League: offene `self`-/`parent`-Vorschläge (360 Spieler, PL01–PL09) recherchiert, Belege nur mit im Lauf abgerufener Quelle
 - [x] Ligue 1 2012/13–2025/26 geladen (4.997 Spiele, 2019/20 abgebrochen); Migrationsvorschläge und Wikidata-Methode für alle 3.481 Spieler französischer Vereine: 1.321 Zeilen belegt
 - [ ] Jugendvereine für alle Spieler der Top-5-Ligen seit 2012/13 (`enrich_youth.py --all-seasons --country …`)
 `python3 etl/load.py --league L1 --league GB1 --league ES1 --league IT1 --league FR1 --season 2024`
