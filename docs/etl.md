@@ -31,7 +31,10 @@ Reihenfolge: `backup` → `download` → `load` → `suggest_migration` → `enr
   `load.py` überspringt vorhandene Spiele (`tm_game_id`) samt Aufstellung und Ereignissen und ergänzt bei
   bestehenden Zeilen nur leere Felder. Ligen und Vereine können einzeln nachgeladen werden.
 - **Recherche nur für den aktuellen Kader:** `enrich_*` und `suggest_migration.py` arbeiten auf `v_current_squad`
-  (jüngste geladene Saison je Land), nicht auf allen historischen Kadern.
+  (jüngste geladene Saison je Land), nicht auf allen historischen Kadern. Ausnahme per Option:
+  `--all-seasons` nimmt alle geladenen Saisons (`squad_membership`), `--country` schränkt auf die Vereine
+  eines Landes ein, z.B. `python3 etl/suggest_migration.py --all-seasons --country Italy` (so für die
+  Serie A seit 2012/13 angewendet).
 - **Was recherchiert ist, wird nicht erneut recherchiert:** `enrich_*`-Skripte verarbeiten nur Datensätze
   ohne Ergebnis.
 - **Ausnahme Review-Daten:** `import_review.py` ersetzt `migration_background` vollständig aus `data/review/`,

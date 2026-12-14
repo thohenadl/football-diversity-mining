@@ -66,6 +66,7 @@ HINTS = {
 # Bekannte Fehler in transfermarkt-datasets (offizielles Ergebnis stimmt, Ereignis ist falsch zugeordnet)
 KNOWN_SOURCE_ERRORS = {
     2231441,  # Nürnberg - Hoffenheim 4:2 (2012/13): Tor von Per Nilsson (Nürnberg) im Datensatz Hoffenheim zugeordnet
+    2251315,  # Cagliari - Pescara 1:2 (2012/13): Tor von Christian Terlizzi (Pescara) im Datensatz Cagliari zugeordnet
 }
 
 

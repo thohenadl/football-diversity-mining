@@ -13,7 +13,7 @@ import time
 import urllib.parse
 
 sys.path.insert(0, str(__import__("pathlib").Path(__file__).parent))
-from common import REVIEW, COUNTRY_ALIASES, connect, http_get
+from common import REVIEW, COUNTRY_ALIASES, connect, http_get, scope_args, scope_sql
 
 ENDPOINT = "https://query.wikidata.org/sparql"
 OUT = REVIEW / "wikidata_birth.csv"
@@ -42,18 +42,17 @@ def fetch(tm_ids):
 
 
 def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--country", help="nur Kader von Vereinen dieses Landes")
-    a = ap.parse_args()
+    a = scope_args(argparse.ArgumentParser()).parse_args()
+    src, cond, params = scope_sql(a)
     con = connect()
     sql = """SELECT DISTINCT p.tm_player_id, COALESCE(p.known_as, p.full_name), bc.name,
                     (SELECT group_concat(c.name, ';') FROM player_nationality pn JOIN country c USING (country_id)
                      WHERE pn.player_id = p.player_id)
-             FROM v_current_squad sm JOIN player p USING (player_id) JOIN club cl USING (club_id)
+             FROM {src} sm JOIN player p USING (player_id) JOIN club cl USING (club_id)
              LEFT JOIN country cc ON cc.country_id = cl.country_id
              LEFT JOIN country bc ON bc.country_id = p.birth_country_id
-             WHERE p.tm_player_id IS NOT NULL""" + (" AND cc.name = ?" if a.country else "")
-    players = {str(r[0]): r[1:] for r in con.execute(sql, (a.country,) if a.country else ())}
+             WHERE p.tm_player_id IS NOT NULL""".format(src=src) + cond
+    players = {str(r[0]): r[1:] for r in con.execute(sql, params)}
     data = {}
     ids = sorted(players)
     for i in range(0, len(ids), CHUNK):

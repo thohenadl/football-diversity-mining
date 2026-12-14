@@ -218,11 +218,14 @@ def main():
             if not e["player_in_id"]:
                 stats["Wechsel ohne Einwechselspieler übersprungen"] += 1
                 continue
+            off, on = appearance(gid, e["player_id"], e["club_id"]), appearance(gid, e["player_in_id"], e["club_id"])
+            # Quellfehler: Spieler für sich selbst eingewechselt oder zweimal eingewechselt
+            if off == on or con.execute("SELECT 1 FROM substitution WHERE player_on_app_id = ?", (on,)).fetchone():
+                stats["Fehlerhafter Wechsel in der Quelle übersprungen"] += 1
+                continue
             con.execute(
                 "INSERT INTO substitution (match_id, minute, player_off_app_id, player_on_app_id)"
-                " VALUES (?,?,?,?)",
-                (match_id[gid], minute, appearance(gid, e["player_id"], e["club_id"]),
-                 appearance(gid, e["player_in_id"], e["club_id"])))
+                " VALUES (?,?,?,?)", (match_id[gid], minute, off, on))
         elif e["type"] in ("Goals", "Cards"):
             code = event_code(e)
             # Eigentor: der Torschütze spielt für den Gegner des begünstigten Vereins

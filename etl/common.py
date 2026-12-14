@@ -116,6 +116,24 @@ FRANCE_PARTS = {"France", "Guadeloupe", "Martinique", "French Guiana", "Réunion
 STATES = (UK_NATIONS, FRANCE_PARTS)
 
 
+def scope_args(ap):
+    """Gemeinsame Optionen der Anreicherungsskripte: Umfang der Spieler."""
+    ap.add_argument("--all-seasons", action="store_true",
+                    help="alle geladenen Saisons (squad_membership) statt nur aktueller Kader")
+    ap.add_argument("--country", help="nur Kader von Vereinen dieses Landes, z.B. Italy")
+    return ap
+
+
+def scope_sql(a):
+    """FROM-Quelle und Länderfilter für scope_args. Liefert (Tabelle, Bedingung, Parameter);
+    die Bedingung nutzt den Alias sm für die Kadertabelle."""
+    src = "squad_membership" if a.all_seasons else "v_current_squad"
+    if not a.country:
+        return src, "", ()
+    return (src, " AND sm.club_id IN (SELECT club_id FROM club JOIN country USING (country_id) WHERE country.name = ?)",
+            (a.country,))
+
+
 def same_state(a, b):
     """True, wenn a und b derselbe Staat sind (Landesteile des Vereinigten Königreichs, Frankreich mit Übersee)."""
     return a == b or any(a in s and b in s for s in STATES)

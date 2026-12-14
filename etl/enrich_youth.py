@@ -6,12 +6,13 @@ werden nur Kaderspieler, die noch keine Jugendvereine haben.
 
   python etl/enrich_youth.py
 """
+import argparse
 import json
 import re
 import time
 import urllib.parse
 
-from common import connect, http_get, country, get_or_create, source
+from common import connect, http_get, country, get_or_create, scope_args, scope_sql, source
 
 WIKI_API = "https://en.wikipedia.org/w/api.php"
 WIKIDATA_API = "https://www.wikidata.org/w/api.php"
@@ -139,11 +140,13 @@ def lookup(name, year):
 
 
 def main():
+    a = scope_args(argparse.ArgumentParser()).parse_args()
+    src, cond, params = scope_sql(a)
     con = connect()
     players = con.execute("""
         SELECT DISTINCT p.player_id, p.full_name, CAST(substr(p.birth_date, 1, 4) AS INTEGER)
-        FROM v_current_squad sm JOIN player p USING (player_id)
-        WHERE p.player_id NOT IN (SELECT player_id FROM youth_career)""").fetchall()
+        FROM {src} sm JOIN player p USING (player_id)
+        WHERE p.player_id NOT IN (SELECT player_id FROM youth_career)""".format(src=src) + cond, params).fetchall()
     found = missing = failed = 0
     for pid, name, year in players:
         try:
