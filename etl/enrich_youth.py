@@ -1,10 +1,13 @@
 """Ergänzt Jugendvereine (youth_career) der Kaderspieler aus der englischen Wikipedia-Infobox.
+Der Artikel wird über die Transfermarkt-ID gefunden (Wikidata P2446 -> Sitelink enwiki, je 200 Spieler
+eine SPARQL-Abfrage); die Artikeltexte kommen in Paketen zu 50. Spieler ohne Wikidata-Eintrag oder
+ohne enwiki-Artikel werden nur mit --name-search über die Namenssuche versucht (langsam).
 Das Land des Jugendvereins kommt aus Wikidata (P17); daraus ergibt sich das Ausbildungsland
 (View v_player_training_country). Ein Artikel wird nur übernommen, wenn das Geburtsjahr
-in der Infobox zum Spieler passt. Die Ergebnisse bleiben dauerhaft in der Datenbank; recherchiert
-werden nur Kaderspieler, die noch keine Jugendvereine haben.
+in der Infobox zum Spieler passt. Recherchiert werden nur Spieler ohne Jugendvereine; Fehltreffer
+merkt sich data/cache/youth_miss.json und überspringt sie (erneut versuchen: --retry-misses).
 
-  python etl/enrich_youth.py
+  python etl/enrich_youth.py [--all-seasons] [--country Italy] [--name-search] [--retry-misses]
 """
 import argparse
 import json
@@ -18,14 +21,27 @@ WIKI_API = "https://en.wikipedia.org/w/api.php"
 WIKIDATA_API = "https://www.wikidata.org/w/api.php"
 # Land je Wikipedia-Vereinsartikel; bleibt über Läufe hinweg erhalten (Arbeitscache, keine Fachdaten)
 CACHE_PATH = DB_PATH.parent / "cache" / "club_country.json"
-_country_cache = json.loads(CACHE_PATH.read_text()) if CACHE_PATH.exists() else {}
+MISS_PATH = DB_PATH.parent / "cache" / "youth_miss.json"  # tm_player_id -> Grund des Fehltreffers
+SPARQL = "https://query.wikidata.org/sparql"
+SPARQL_CHUNK, TEXT_CHUNK = 200, 50
+
+
+def _load(path):
+    return json.loads(path.read_text()) if path.exists() else {}
+
+
+def _save(path, data):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(".tmp")
+    tmp.write_text(json.dumps(data, ensure_ascii=False, sort_keys=True))
+    tmp.replace(path)
+
+
+_country_cache = _load(CACHE_PATH)
 
 
 def _save_cache():
-    CACHE_PATH.parent.mkdir(parents=True, exist_ok=True)
-    tmp = CACHE_PATH.with_suffix(".tmp")
-    tmp.write_text(json.dumps(_country_cache, ensure_ascii=False, sort_keys=True))
-    tmp.replace(CACHE_PATH)
+    _save(CACHE_PATH, _country_cache)
 
 
 def api(url, **params):
@@ -34,16 +50,63 @@ def api(url, **params):
     return json.loads(http_get(f"{url}?{urllib.parse.urlencode(params)}"))
 
 
+def year_matches(text, birth_year):
+    m = re.search(r"birth[ _]date[^|}]*\|\s*(?:df=\w+\|\s*|mf=\w+\|\s*)?(\d{4})", text, re.I)
+    return bool(m and birth_year and int(m.group(1)) == birth_year)
+
+
 def find_article(name, birth_year):
-    """Sucht den Wikipedia-Artikel und gibt (Titel, Wikitext) zurück, wenn das Geburtsjahr passt."""
+    """Namenssuche (Rückfall): gibt (Titel, Wikitext) zurück, wenn das Geburtsjahr passt."""
     hits = api(WIKI_API, action="query", list="search", srsearch=f"{name} footballer", srlimit=3)
     for hit in hits["query"]["search"]:
         page = api(WIKI_API, action="parse", page=hit["title"], prop="wikitext", redirects=1)
         text = page.get("parse", {}).get("wikitext", {}).get("*", "")
-        m = re.search(r"birth[ _]date[^|}]*\|\s*(?:df=\w+\|\s*|mf=\w+\|\s*)?(\d{4})", text, re.I)
-        if m and birth_year and int(m.group(1)) == birth_year:
+        if year_matches(text, birth_year):
             return page["parse"]["title"], text
     return None, None
+
+
+def enwiki_titles(tm_ids):
+    """{tm_player_id: enwiki-Titel} über Wikidata P2446, eine SPARQL-Abfrage je 200 IDs."""
+    out = {}
+    for i in range(0, len(tm_ids), SPARQL_CHUNK):
+        q = """SELECT ?tm ?title WHERE { VALUES ?tm { %s } ?item wdt:P2446 ?tm .
+          ?art schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> ; schema:name ?title . }""" % \
+            " ".join(f'"{t}"' for t in tm_ids[i:i + SPARQL_CHUNK])
+        url = SPARQL + "?" + urllib.parse.urlencode({"query": q, "format": "json"})
+        for b in json.loads(http_get(url, timeout=120))["results"]["bindings"]:
+            out[b["tm"]["value"]] = b["title"]["value"]
+        time.sleep(1.0)
+    return out
+
+
+def wikitexts(titles):
+    """{angefragter Titel: (endgültiger Titel, Wikitext)}, 50 Artikel je Anfrage, Weiterleitungen aufgelöst."""
+    out = {}
+    for i in range(0, len(titles), TEXT_CHUNK):
+        chunk = titles[i:i + TEXT_CHUNK]
+        params = dict(action="query", prop="revisions", rvprop="content", rvslots="main",
+                      titles="|".join(chunk), redirects=1, formatversion=2)
+        pages, redirect, cont = {}, {}, {}
+        while True:
+            r = api(WIKI_API, **params, **cont)
+            q = r.get("query", {})
+            for n in q.get("normalized", []) + q.get("redirects", []):
+                redirect[n["from"]] = n["to"]
+            for pg in q.get("pages", []):
+                revs = pg.get("revisions")
+                if revs:
+                    pages[pg["title"]] = revs[0]["slots"]["main"]["content"]
+            if "continue" not in r:
+                break
+            cont = r["continue"]
+        for t in chunk:
+            final = t
+            for _ in range(3):
+                final = redirect.get(final, final)
+            if final in pages:
+                out[t] = (final, pages[final])
+    return out
 
 
 def youth_clubs(wikitext):
@@ -132,9 +195,8 @@ def club_country(title):
     return _country_cache[title]
 
 
-def lookup(name, year):
-    """Recherchiert einen Spieler: {'url', 'clubs': [[Name, Land, von, bis], ...]} oder None."""
-    title, text = find_article(name, year)
+def entry_from(title, text):
+    """{'url', 'clubs': [[Name, Land, von, bis], ...]} aus einem Artikel oder None."""
     clubs = youth_clubs(text) if text else []
     if not clubs:
         return None
@@ -149,35 +211,65 @@ def lookup(name, year):
     return {"url": f"https://en.wikipedia.org/wiki/{urllib.parse.quote(title.replace(' ', '_'))}", "clubs": out}
 
 
+def store(con, pid, entry):
+    src = source(con, entry["url"], "wikipedia")
+    for label, land, frm, to in entry["clubs"]:
+        cid = get_or_create(con, "club", {"name": label}, {"country_id": country(con, land)})
+        con.execute("INSERT OR IGNORE INTO youth_career (player_id, club_id, from_year, to_year, source_id)"
+                    " VALUES (?,?,?,?,?)", (pid, cid, frm, to, src))
+    con.commit()
+
+
 def main():
-    a = scope_args(argparse.ArgumentParser()).parse_args()
+    ap = scope_args(argparse.ArgumentParser())
+    ap.add_argument("--name-search", action="store_true", help="Spieler ohne enwiki-Sitelink über die Namenssuche versuchen")
+    ap.add_argument("--retry-misses", action="store_true", help="gemerkte Fehltreffer erneut versuchen")
+    a = ap.parse_args()
     src, cond, params = scope_sql(a)
     con = connect()
-    players = con.execute("""
-        SELECT DISTINCT p.player_id, p.full_name, CAST(substr(p.birth_date, 1, 4) AS INTEGER)
+    misses = {} if a.retry_misses else _load(MISS_PATH)
+    players = [r for r in con.execute("""
+        SELECT DISTINCT p.player_id, CAST(p.tm_player_id AS TEXT), p.full_name, CAST(substr(p.birth_date, 1, 4) AS INTEGER)
         FROM {src} sm JOIN player p USING (player_id)
-        WHERE p.player_id NOT IN (SELECT player_id FROM youth_career)""".format(src=src) + cond, params).fetchall()
-    found = missing = failed = 0
-    for pid, name, year in players:
+        WHERE p.player_id NOT IN (SELECT player_id FROM youth_career)""".format(src=src) + cond, params)
+        if (r[1] or f"id{r[0]}") not in misses]
+    print(f"{len(players)} Spieler offen", flush=True)
+    titles = enwiki_titles([p[1] for p in players if p[1]])
+    print(f"{len(titles)} mit enwiki-Artikel laut Wikidata", flush=True)
+    texts = wikitexts(sorted(set(titles.values())))
+    stats = dict(found=0, no_article=0, wrong_year=0, no_youth=0, failed=0)
+    for n, (pid, tm, name, year) in enumerate(players, 1):
+        key = tm or f"id{pid}"
         try:
-            entry = lookup(name, year)
+            title, text = texts.get(titles.get(tm), (None, None))
+            if text and not year_matches(text, year):
+                reason, title, text = "wrong_year", None, None
+            else:
+                reason = "no_article" if not text else None
+            if not text and a.name_search:
+                title, text = find_article(name, year)
+                reason = None if text else reason or "no_article"
+            entry = entry_from(title, text) if text else None
         except Exception as ex:  # einzelner Fehler bricht den Lauf nicht ab; Spieler bleibt offen
-            failed += 1
+            stats["failed"] += 1
             print(f"  FEHLER bei {name}: {ex!r}", flush=True)
             continue
         if not entry:
-            missing += 1
-            print(f"  ohne Ergebnis: {name}", flush=True)
+            reason = reason or "no_youth"
+            stats[reason] += 1
+            misses[key] = reason
+            if n % 100 == 0:
+                _save(MISS_PATH, misses)
             continue
-        src = source(con, entry["url"], "wikipedia")
-        for label, land, frm, to in entry["clubs"]:
-            cid = get_or_create(con, "club", {"name": label}, {"country_id": country(con, land)})
-            con.execute("INSERT OR IGNORE INTO youth_career (player_id, club_id, from_year, to_year, source_id)"
-                        " VALUES (?,?,?,?,?)", (pid, cid, frm, to, src))
-        con.commit()
-        found += 1
-    print(f"{found} Spieler mit Jugendvereinen, {missing} ohne Ergebnis, "
-          f"{failed} mit Fehler (beim nächsten Lauf erneut)")
+        store(con, pid, entry)
+        stats["found"] += 1
+        if n % 100 == 0:
+            print(f"  {n}/{len(players)}: {stats}", flush=True)
+            _save(MISS_PATH, misses)
+    _save(MISS_PATH, misses)
+    print(f"{stats['found']} Spieler mit Jugendvereinen; ohne Ergebnis: {stats['no_article']} ohne Artikel, "
+          f"{stats['wrong_year']} Geburtsjahr passt nicht, {stats['no_youth']} ohne Jugendvereine in der Infobox; "
+          f"{stats['failed']} mit Fehler (beim nächsten Lauf erneut)")
 
 
 if __name__ == "__main__":
