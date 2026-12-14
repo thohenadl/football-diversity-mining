@@ -38,7 +38,7 @@
   20 Vereine mit 380 Ligaspielen plus Coppa Italia, Supercoppa und europäischen Spielen; alle Checks grün.
 - [x] Sonderfall Fiorentina – Inter (fortgesetzt ab Minute 16, Wiedereinwechslungen) im Check berücksichtigt
 - [x] Historische Geburtsstaaten der Serie-A-Kader zugeordnet (18 Spieler)
-- [ ] Jugendvereine Serie A (läuft)
+- [x] Jugendvereine Serie A: 3.134 von 3.769 Ligaspielern
 - [x] Datenbank dauerhaft und inkrementell: kein Neuaufbau, keine erneute Recherche, Migrationen und Backups
 - [x] Research-Prüfung Serie A: 7 Opus-Batches + Wikidata-Sammelabfrage, 537 belegte Zeilen für 454 Spieler
 - [ ] 449 ungeprüfte Serie-A-Zeilen (Eltern unbelegt, Italiener seit Geburt unklar)
@@ -63,7 +63,7 @@
 - [x] Premier League 2012/13–2025/26 geladen (5.320 Spiele); Migrationsvorschläge und Wikidata-Methode für alle 3.396 Spieler englischer Vereine: 1.718 Zeilen belegt
 - [x] Nachweise Premier League: offene `self`-/`parent`-Vorschläge (360 Spieler, PL01–PL09) recherchiert, Belege nur mit im Lauf abgerufener Quelle
 - [x] Ligue 1 2012/13–2025/26 geladen (4.997 Spiele, 2019/20 abgebrochen); Migrationsvorschläge und Wikidata-Methode für alle 3.481 Spieler französischer Vereine: 1.321 Zeilen belegt
-- [ ] Jugendvereine für alle Spieler der Top-5-Ligen seit 2012/13 (`enrich_youth.py --all-seasons --country …`)
+- [x] Jugendvereine für alle Ligaspieler der Top-5-Ligen (14.12.2026, Zuordnung über Transfermarkt-ID → Wikidata → enwiki): Serie A 3.134/3.769, LaLiga 2.988/3.295, Premier League 2.976/3.146, Ligue 1 2.794/3.434, Bundesliga 2.454/2.782. Rest ohne enwiki-Artikel oder ohne Jugendvereine in der Infobox (`data/cache/youth_miss.json`); offen: andere Sprachversionen (it/es/fr/de) als zweite Quelle
 `python3 etl/load.py --league L1 --league GB1 --league ES1 --league IT1 --league FR1 --season 2024`
 - Der Migrationshintergrund wird je Spieler relativ zum Land seines Vereins bestimmt. Das Schema
   unterstützt dafür mehrere Bezugsländer.
