@@ -37,3 +37,10 @@ Zurück zur [Übersicht](README.md)
 4. Den Datenmodell-Abschnitt in der Root-[README](../README.md) anpassen, wenn sich das Modell ändert.
 
 Beim Ändern einer View: In der Migration `DROP VIEW IF EXISTS ...` und danach `CREATE VIEW ...`.
+
+## Journal-Modus
+Die Datenbank läuft im WAL-Modus (`PRAGMA journal_mode=WAL`, dauerhaft in der Datei gespeichert). Lesende
+Programme wie das Dashboard blockieren damit keine Schreibläufe (`load.py`, `enrich_*`). Neben
+`football.db` liegen deshalb `football.db-wal` und `football.db-shm`; sie gehören zur Datenbank und dürfen
+nicht einzeln gelöscht oder kopiert werden. Sicherungen nur über `etl/backup.py` (SQLite-Backup-API).
+`common.connect` wartet bei Sperren bis zu 300 Sekunden.
