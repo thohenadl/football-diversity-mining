@@ -45,7 +45,7 @@ def read_csv(name):
 
 
 def connect(path=DB_PATH):
-    con = sqlite3.connect(path)
+    con = sqlite3.connect(path, timeout=300)  # parallele Läufe (Laden, Anreicherung) warten statt abzubrechen
     con.execute("PRAGMA foreign_keys = ON")
     return con
 

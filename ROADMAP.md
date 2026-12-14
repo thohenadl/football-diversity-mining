@@ -59,7 +59,8 @@
 - [x] Zweiter Lauf mit Websuche: Spain_1, ES01, England_1, France_1–3 (England 427, France 393, Spain 270 belegt)
 - [x] Vollständige Recherche England/Spanien nach 5 Batches (EN01–02, ES02–04: 1 Beleg) beendet (Entscheidung 14.12.2026): `none`-Vorschläge im Inland Geborener bleiben ungeprüft, weil Quellen die Herkunft beider Eltern fast nie nennen. Sie werden nicht importiert.
 - [x] Serie A 2012/13–2025/26 geladen (5.320 Spiele); Migrationsvorschläge und Wikidata-Methode für alle 3.929 Spieler italienischer Vereine (`--all-seasons --country Italy`): 1.939 Zeilen belegt
-- [ ] Jugendvereine für alle Serie-A-Spieler seit 2012/13 (`enrich_youth.py --all-seasons --country Italy`)
+- [x] LaLiga 2012/13–2025/26 geladen (5.320 Spiele); Migrationsvorschläge und Wikidata-Methode für alle 3.440 Spieler spanischer Vereine: 1.259 Zeilen belegt
+- [ ] Jugendvereine für alle Serie-A- und LaLiga-Spieler seit 2012/13 (`enrich_youth.py --all-seasons --country Italy|Spain`)
 `python3 etl/load.py --league L1 --league GB1 --league ES1 --league IT1 --league FR1 --season 2024`
 - Der Migrationshintergrund wird je Spieler relativ zum Land seines Vereins bestimmt. Das Schema
   unterstützt dafür mehrere Bezugsländer.

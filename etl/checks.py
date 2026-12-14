@@ -7,7 +7,10 @@ ERRORS = {
     "Ergebnis aus Ereignissen weicht vom offiziellen Ergebnis ab": None,  # Sonderfall unten
     "Team mit ungleich 11 Startern": """
         SELECT m.match_id, a.club_id, SUM(a.is_starter) FROM match m JOIN appearance a USING (match_id)
+        WHERE m.tm_game_id IS NULL OR m.tm_game_id NOT IN (2767519, 3451032, 3451476)
         GROUP BY m.match_id, a.club_id HAVING SUM(a.is_starter) NOT IN (0, 11)""",
+    # Ausnahmen: Startelf schon im Quelldatensatz unvollständig/überzählig (LaLiga: Eibar 12 am 29.11.2016,
+    # Elche 9 am 13.12.2020, Granada 5 am 23.05.2021)
     # Ausnahme: Wiedereinwechslung, z.B. bei fortgesetzten Spielen (Fiorentina - Inter 2024/25, ab Minute 16)
     "Einwechselspieler steht in der Startelf (ohne vorherige Auswechslung)": """
         SELECT s.substitution_id FROM substitution s JOIN appearance a ON a.appearance_id = s.player_on_app_id
@@ -66,6 +69,7 @@ HINTS = {
 # Bekannte Fehler in transfermarkt-datasets (offizielles Ergebnis stimmt, Ereignis ist falsch zugeordnet)
 KNOWN_SOURCE_ERRORS = {
     2231441,  # Nürnberg - Hoffenheim 4:2 (2012/13): Tor von Per Nilsson (Nürnberg) im Datensatz Hoffenheim zugeordnet
+    2242959,  # Real Sociedad - Real Madrid 3:3 (2012/13): Tor von Sami Khedira (Real Madrid) im Datensatz Real Sociedad zugeordnet
     2251315,  # Cagliari - Pescara 1:2 (2012/13): Tor von Christian Terlizzi (Pescara) im Datensatz Cagliari zugeordnet
 }
 

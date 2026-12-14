@@ -77,8 +77,8 @@ Wikimedia-Richtlinie empfiehlt. Das verringert die Drosselung durch Wikipedia.
   Nachname (bei Namensgleichheit Verein) Transfermarkt-Spielern zu: 394 Treffer, 128 ohne Treffer als eigene
   Spieler ohne `tm_player_id`. Aufstellungen, Wechsel und Karten fehlen; 2012/13 hat ebenfalls keine Aufstellungen.
 - **Recherche nur für den aktuellen Kader** (`v_current_squad`): Jugendvereine und Migrationshintergrund
-  werden nur für die jüngste geladene Saison je Land recherchiert. Ausnahme: Serie A, dort für alle
-  Spieler seit 2012/13 (`--all-seasons --country Italy`).
+  werden nur für die jüngste geladene Saison je Land recherchiert. Ausnahme: Serie A und LaLiga, dort für alle
+  Spieler seit 2012/13 (`--all-seasons --country Italy` bzw. `Spain`).
 - **EFL Cup und Coupe de France fehlen im Quelldatensatz** (transfermarkt-datasets führt sie nicht).
 - **Klub-WM 2025 fehlt im Quelldatensatz** (5 Bayern-Spiele). Für 2024/25 sind damit 51 von 56
   Pflichtspielen enthalten.
