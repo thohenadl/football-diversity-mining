@@ -12,16 +12,25 @@ import re
 import time
 import urllib.parse
 
-from common import connect, http_get, country, get_or_create, scope_args, scope_sql, source
+from common import DB_PATH, connect, http_get, country, get_or_create, scope_args, scope_sql, source
 
 WIKI_API = "https://en.wikipedia.org/w/api.php"
 WIKIDATA_API = "https://www.wikidata.org/w/api.php"
-_country_cache = {}
+# Land je Wikipedia-Vereinsartikel; bleibt über Läufe hinweg erhalten (Arbeitscache, keine Fachdaten)
+CACHE_PATH = DB_PATH.parent / "cache" / "club_country.json"
+_country_cache = json.loads(CACHE_PATH.read_text()) if CACHE_PATH.exists() else {}
+
+
+def _save_cache():
+    CACHE_PATH.parent.mkdir(parents=True, exist_ok=True)
+    tmp = CACHE_PATH.with_suffix(".tmp")
+    tmp.write_text(json.dumps(_country_cache, ensure_ascii=False, sort_keys=True))
+    tmp.replace(CACHE_PATH)
 
 
 def api(url, **params):
     params["format"] = "json"
-    time.sleep(1.0)
+    time.sleep(1.0 if url == WIKI_API else 0.2)  # Wikidata drosselt deutlich weniger als Wikipedia
     return json.loads(http_get(f"{url}?{urllib.parse.urlencode(params)}"))
 
 
@@ -119,6 +128,7 @@ def club_country(title):
         if name in (None, "United Kingdom") and parent and parent.group(1) != title:
             name = club_country(parent.group(1)) or name
         _country_cache[title] = name
+        _save_cache()
     return _country_cache[title]
 
 

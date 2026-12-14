@@ -11,7 +11,7 @@ Zurück zur [Übersicht](README.md)
 | `download.py` | Rohdaten von transfermarkt-datasets herunterladen | Web | `data/raw/` |
 | `load.py` | Datenbank inkrementell ergänzen (`--club`/`--league`, `--season`) | `data/raw/`, `data/review/` | `data/football.db` |
 | `load_openligadb.py` | Bundesliga vor 2012/13 aus OpenLigaDB (`--season`), Spielerabgleich über Saison + Nachname | Web, `data/raw/` | DB, `data/raw/openligadb/` |
-| `enrich_youth.py` | Jugendvereine aus Wikipedia, Länder aus Wikidata; nur Spieler ohne Einträge | Web, DB | `youth_career` |
+| `enrich_youth.py` | Jugendvereine aus Wikipedia, Länder aus Wikidata; nur Spieler ohne Einträge; Vereinsländer dauerhaft in `data/cache/club_country.json` (Arbeitscache, darf gelöscht werden) | Web, DB, Cache | `youth_career` |
 | `enrich_wikidata.py` | Sammelabfrage Wikidata (über Transfermarkt-ID P2446): Geburtsort, Staatsbürgerschaften, Eltern-Staatsbürgerschaften; nur Recherchehilfe (`--country`) | DB, Web | `data/review/wikidata_birth.csv` |
 | `suggest_migration.py` | Migrationsvorschläge für neue Kaderspieler anhängen | DB, `data/raw/` | `data/review/migration.csv` |
 | `import_review.py` | geprüfte Zeilen (`verified=1`) importieren; `load.py` ruft es automatisch auf | `data/review/` | `migration_background` |
