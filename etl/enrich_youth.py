@@ -23,7 +23,7 @@ WIKIDATA_API = "https://www.wikidata.org/w/api.php"
 CACHE_PATH = DB_PATH.parent / "cache" / "club_country.json"
 MISS_PATH = DB_PATH.parent / "cache" / "youth_miss.json"  # tm_player_id -> Grund des Fehltreffers
 SPARQL = "https://query.wikidata.org/sparql"
-SPARQL_CHUNK, TEXT_CHUNK = 200, 50
+SPARQL_CHUNK, TEXT_CHUNK = 200, 20  # 50 große Artikel je Anfrage führten zu HTTP 502
 
 
 def _load(path):
@@ -89,7 +89,11 @@ def wikitexts(titles):
                       titles="|".join(chunk), redirects=1, formatversion=2)
         pages, redirect, cont = {}, {}, {}
         while True:
-            r = api(WIKI_API, **params, **cont)
+            try:
+                r = api(WIKI_API, **params, **cont)
+            except Exception as ex:  # Paket scheitert trotz Backoff: Artikel bleiben offen, Lauf geht weiter
+                print(f"  Paket {i // TEXT_CHUNK + 1} übersprungen: {ex!r}", flush=True)
+                break
             q = r.get("query", {})
             for n in q.get("normalized", []) + q.get("redirects", []):
                 redirect[n["from"]] = n["to"]
@@ -106,6 +110,7 @@ def wikitexts(titles):
                 final = redirect.get(final, final)
             if final in pages:
                 out[t] = (final, pages[final])
+        print(f"  Artikeltexte {min(i + TEXT_CHUNK, len(titles))}/{len(titles)}", flush=True)
     return out
 
 

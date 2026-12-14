@@ -27,14 +27,14 @@ SSL_CTX = ssl.create_default_context(cafile=_CAFILE if Path(_CAFILE).exists() el
 
 
 def http_get(url, timeout=60, retries=6):
-    """GET mit Backoff bei HTTP 429/503 (Retry-After wird beachtet)."""
+    """GET mit Backoff bei HTTP 429/502/503/504 (Retry-After wird beachtet)."""
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
     for attempt in range(retries):
         try:
             with urllib.request.urlopen(req, timeout=timeout, context=SSL_CTX) as r:
                 return r.read()
         except urllib.error.HTTPError as e:
-            if e.code not in (429, 503) or attempt == retries - 1:
+            if e.code not in (429, 502, 503, 504) or attempt == retries - 1:
                 raise
             time.sleep(max(float(e.headers.get("Retry-After") or 0), 2 ** attempt * 2))
 
