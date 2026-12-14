@@ -30,8 +30,10 @@ ERRORS = {
         WHERE a.club_id NOT IN (m.home_club_id, m.away_club_id)""",
     "Nicht vereinheitlichter Ländername": "SELECT name FROM country WHERE name IN ({})".format(
         ", ".join("'" + a.replace("'", "''") + "'" for a in COUNTRY_ALIASES if a != COUNTRY_ALIASES[a])),
+    # Ausnahme: Ligue 1 2019/20 nach 28 Spieltagen abgebrochen (Corona), PSG - Strasbourg nie nachgeholt
     "Ligatabelle: Verein mit abweichender Spielzahl": """
-        SELECT club FROM v_league_table t WHERE played <> (
+        SELECT club FROM v_league_table t WHERE NOT (t.season_id = (SELECT season_id FROM season WHERE label = '2019/20')
+            AND t.competition_id = (SELECT competition_id FROM competition WHERE tm_code = 'FR1')) AND played <> (
             SELECT MAX(played) FROM v_league_table t2
             WHERE t2.season_id = t.season_id AND t2.competition_id = t.competition_id)""",
     "Migrationseintrag ungeprüft": "SELECT player_id FROM migration_background WHERE verified = 0",
