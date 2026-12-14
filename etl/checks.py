@@ -71,6 +71,7 @@ KNOWN_SOURCE_ERRORS = {
     2231441,  # Nürnberg - Hoffenheim 4:2 (2012/13): Tor von Per Nilsson (Nürnberg) im Datensatz Hoffenheim zugeordnet
     2242959,  # Real Sociedad - Real Madrid 3:3 (2012/13): Tor von Sami Khedira (Real Madrid) im Datensatz Real Sociedad zugeordnet
     2251315,  # Cagliari - Pescara 1:2 (2012/13): Tor von Christian Terlizzi (Pescara) im Datensatz Cagliari zugeordnet
+    2287207,  # Manchester United - Fulham 4:1 (FA Cup 2012/13): Tor von Aaron Hughes (Fulham) im Datensatz Manchester United zugeordnet
 }
 
 
